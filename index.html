@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HISCO 경영실적</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b2a5b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HISCO 경영실적">
+<style>
+/* 레이아웃: 상단 네이비 바 + 스크롤 본문 + 하단 탭. 휴대폰 한 손 조작 기준 */
+:root{
+  --bg:#f1f4f9; --surface:#ffffff; --ink:#0f1b33; --muted:#5b6880; --line:#dbe1ec;
+  --navy:#0b2a5b; --accent:#1c5bbf; --tint:#e6eefb; --pos:#0a7a4b; --neg:#c22f2f;
+  --font:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1220; --surface:#131e33; --ink:#e8edf7; --muted:#9aa7bf; --line:#25334e;
+    --navy:#0b2a5b; --accent:#74a7ff; --tint:#1a2c4d; --pos:#4cc38a; --neg:#ff8078; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1220; --surface:#131e33; --ink:#e8edf7; --muted:#9aa7bf; --line:#25334e;
+  --navy:#0b2a5b; --accent:#74a7ff; --tint:#1a2c4d; --pos:#4cc38a; --neg:#ff8078; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#app{height:100%;max-width:600px;margin:0 auto;display:flex;flex-direction:column;background:var(--bg)}
+.top{background:var(--navy);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;flex:none}
+.logo{font-weight:800;font-size:22px;letter-spacing:.14em;line-height:1;padding-bottom:4px;border-bottom:3px solid #6ea3ff}
+.top .sub{font-size:12px;opacity:.8;line-height:1.3}
+.badge{margin-left:auto;font-size:12px;font-weight:700;background:rgba(255,255,255,.16);padding:4px 10px;border-radius:999px;white-space:nowrap}
+main{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px;-webkit-overflow-scrolling:touch}
+.tabs[hidden]{display:none}
+.tabs{flex:none;display:flex;background:var(--surface);border-top:1px solid var(--line)}
+.tabs button{flex:1;border:0;background:none;padding:12px 4px 14px;font-weight:700;font-size:14px;color:var(--muted);border-top:3px solid transparent}
+.tabs button[aria-current="page"]{color:var(--accent);border-top-color:var(--accent)}
+.titlecard{width:100%;text-align:left;border:0;border-radius:14px;background:var(--navy);color:#fff;padding:18px 16px;display:flex;align-items:center;gap:12px}
+.titlecard h1{margin:0;font-size:20px;line-height:1.3}
+.titlecard p{margin:2px 0 0;font-size:13px;opacity:.82}
+.titlecard .chev{margin-left:auto;font-size:18px;transition:transform .15s}
+.titlecard[aria-expanded="false"] .chev{transform:rotate(-90deg)}
+@media (prefers-reduced-motion: reduce){.titlecard .chev{transition:none}}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center}
+.item .mm{font-weight:800;font-size:20px;color:var(--accent);text-align:center;line-height:1.1}
+.item .mm small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.item .t{font-weight:700}
+.item .d{font-size:12px;color:var(--muted)}
+.item .n{text-align:right;font-variant-numeric:tabular-nums;font-size:13px;line-height:1.45;white-space:nowrap}
+.pos{color:var(--pos)} .neg{color:var(--neg)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card h2{margin:0 0 10px;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+.field{display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px}
+.field label{font-size:12px;color:var(--muted);font-weight:700}
+select{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#06122a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#06122a}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:var(--tint);border-radius:12px;padding:10px 12px;min-width:0}
+.tile .k{font-size:12px;color:var(--muted);font-weight:700}
+.tile .v{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;font-size:14px}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:12px;color:var(--muted)}
+tr.main td{font-weight:800}
+tr.sub td:first-child{padding-left:18px;color:var(--muted)}
+tr.total td{background:var(--tint);font-weight:800;border-bottom:0}
+.trend{display:grid;grid-template-columns:44px 1fr 64px 64px;gap:6px 8px;align-items:center;font-size:13px;font-variant-numeric:tabular-nums}
+.trend .h{font-size:11px;color:var(--muted);font-weight:700}
+.trend .r{text-align:right}
+.bar{height:12px;border-radius:3px;background:var(--accent);min-width:2px}
+.bartrack{background:var(--tint);border-radius:3px}
+.note{font-size:12px;color:var(--muted);margin:0}
+.msg{padding:24px 12px;text-align:center;color:var(--muted)}
+.btn{border:0;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;padding:11px 16px}
+.btn.ghost{background:var(--tint);color:var(--ink)}
+.btn:disabled{opacity:.5}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:20px 14px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.log{display:flex;flex-direction:column;gap:8px}
+.log .e{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;background:var(--surface)}
+.log .e b{display:block}
+.log .e ul{margin:6px 0 0;padding-left:18px}
+.ok{color:var(--pos)} .warn{color:var(--neg)}
+#sheet{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;z-index:10}
+#sheet[hidden]{display:none}
+.sbar{background:var(--navy);color:#fff;display:flex;align-items:center;gap:8px;padding:10px 12px;flex:none}
+.sbar .st{flex:1;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sbar button{border:0;border-radius:8px;background:rgba(255,255,255,.16);color:#fff;font-weight:700;padding:9px 12px;white-space:nowrap}
+.sbody{flex:1;overflow:auto;padding:10px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.sbody canvas{max-width:100%;height:auto;background:#fff;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.shint{flex:none;font-size:12px;color:var(--muted);padding:8px 12px;text-align:center;background:var(--surface);border-top:1px solid var(--line)}
+.shint:empty{display:none}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="logo" aria-label="HISCO">HISCO</div>
+    <div class="sub">㈜협성히스코<br>CONFIDENTIAL</div>
+    <button type="button" class="badge" id="badge" style="border:0;color:#fff"></button>
+  </header>
+  <main id="view"><div class="msg">불러오는 중입니다.</div></main>
+  <nav class="tabs" aria-label="메뉴">
+    <button type="button" id="tab-reports" data-tab="reports">보고서</button>
+    <button type="button" id="tab-pl" data-tab="pl">손익조회</button>
+    <button type="button" id="tab-admin" data-tab="admin" hidden>보고서 등록</button>
+  </nav>
+</div>
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="sbar">
+    <button type="button" id="sheet-close">닫기</button>
+    <div class="st" id="sheet-title"></div>
+    <button type="button" id="sheet-save" disabled>저장</button>
+    <button type="button" id="sheet-share" disabled hidden>공유</button>
+  </div>
+  <div class="sbody" id="sheet-body"></div>
+  <div class="shint" id="sheet-hint"></div>
+</div>
+<script src="lib/pdf.min.js"></script>
+<script src="lib/pdf.worker.min.js"></script>
+<script>
+(function(){
+"use strict";
+var SCOPE="ALL";var VAULT={"salt":"wE72PWt5P2cr4S9WVVO7WA==","iter":600000,"sets":["a","b","c","d"]};var locked=true,aesKey=null,lockMsg="",lockBusy=false;
+var SCOPES={
+  ALL:{name:"전사",divs:["ALL","FI","SI","KR2"],pages:null},
+  FI:{name:"계측기",divs:["FI"],pages:["cover","prod","goods"]},
+  SI:{name:"시스템",divs:["SI"],pages:["cover","sys"]},
+  KR2:{name:"로크웰",divs:["KR2"],pages:["cover","rw"]}
+};
+var SC=SCOPES[SCOPE];
+var UNAME={ALL:"전사 합계",FI:"계측기 전체",SI:"시스템 전체",KR2:"로크웰",PROD:"제품 계",PYC:"율촌 계",P1:"생산1팀",P3700:"3700",PGM:"공무팀",PSN:"센서팀",P3800:"3800",GOODS:"상품",ETC:"기타(교정 등)",RIE:"RIE",ENG:"엔지니어링"};
+var DNAME={ALL:"전사",FI:"계측기",SI:"시스템",KR2:"로크웰"};
+var TREE={ALL:["ALL"],FI:["FI","PROD","PYC","P1","P3700","PGM","PSN","P3800","GOODS","ETC"],SI:["SI","RIE","ENG"],KR2:["KR2"]};
+var FIELDS=["rev","cogs","mat","lab","oh","sga","sP","sE","sIP","sIE","op"];
+var ROWS=[["rev","매출액","main"],["cogs","매출원가","main"],["mat","재료비","sub"],["lab","노무비","sub"],["oh","제조경비","sub"],
+  ["sga","판관비","main"],["sP","직접인건비","sub"],["sE","직접관리비","sub"],["sIP","간접인건비","sub"],["sIE","간접관리비","sub"],["op","영업이익","total"]];
+var ALLOWED={};SC.divs.forEach(function(d){TREE[d].forEach(function(u){ALLOWED[u]=1})});
+
+var state={tab:"reports",open:true,reports:[],loaded:false,stale:false,err:"",from:null,to:null,div:SC.divs[0],unit:SC.divs[0],canEdit:false,log:[]};
+var cap={db:null,user:null,assets:null,downloads:null};
+var cur={bytes:null,name:"",token:0};
+var base=[],dbDocs=[],baseDone=false;
+function merge(){var m={};base.forEach(function(r){m[r.id]=r});dbDocs.forEach(function(r){m[r.id]=r});state.reports=Object.keys(m).map(function(k){return m[k]})}
+function clean(id,x){if(!x||typeof x!=="object")return null;var y=Number(x.year),mo=Number(x.month);if(!(y>2000&&y<2100&&mo>=1&&mo<=12))return null;
+  return {id:String(id),year:y,month:mo,date:typeof x.date==="string"?x.date.slice(0,10):"",units:(x.units&&typeof x.units==="object")?x.units:{},pdf:typeof x.pdf==="string"?x.pdf:"",file:(typeof x.file==="string"&&/^pdf\/[0-9-]+\.pdf$/.test(x.file))?x.file:""}}
+var $=function(id){return document.getElementById(id)};
+
+function el(tag,attrs){var n=document.createElement(tag);if(attrs)for(var k in attrs){var v=attrs[k];if(v==null||v===false)continue;
+  if(k==="class")n.className=v;else if(k==="text")n.textContent=v;else if(k.slice(0,2)==="on")n.addEventListener(k.slice(2),v);else n.setAttribute(k,v===true?"":v)}
+  for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;if(Array.isArray(c))c.forEach(function(x){if(x)n.appendChild(x)});else n.appendChild(typeof c==="string"?document.createTextNode(c):c)}
+  return n}
+function num(v){v=Math.round(Number(v)||0);if(v===0)return "0";return (v<0?"△":"")+Math.abs(v).toLocaleString("ko-KR")}
+function pct(a,b){if(!b)return "-";var p=a/b*100;return (p<0?"△":"")+Math.abs(p).toFixed(1)+"%"}
+function sign(v){return v<0?"neg":(v>0?"pos":"")}
+function key(r){return r.year*100+r.month}
+function label(r){return r.year+"년 "+r.month+"월"}
+function sorted(){return state.reports.slice().sort(function(a,b){return key(b)-key(a)})}
+function unitOf(r,u){var x=r.units&&r.units[u];return (x&&typeof x==="object")?x:null}
+
+function render(){
+  $("badge").textContent=locked?"잠김":(SC.name+(SCOPE==="ALL"?"":" 부문")+" · 잠금");
+  document.querySelector(".tabs").hidden=locked;
+  if(locked){var lv=$("view");lv.textContent="";renderLock(lv);return}
+  ["reports","pl","admin"].forEach(function(t){var b=$("tab-"+t);if(state.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+  $("tab-admin").hidden=true;
+  var v=$("view");v.textContent="";
+  if(state.tab==="pl")renderPL(v);else renderReports(v);
+}
+function statusMsg(){
+  if(state.err)return el("div",{class:"msg",text:state.err});
+  if(!state.loaded)return el("div",{class:"msg",text:state.stale?"데이터에 아직 연결하지 못했습니다. 네트워크 상태를 확인해 주세요.":"불러오는 중입니다."});
+  if(!state.reports.length)return el("div",{class:"msg",text:"등록된 보고서가 없습니다."+(state.canEdit?" 아래 '보고서 등록' 탭에서 PDF를 올려 주세요.":"")});
+  return null}
+
+function renderReports(v){
+  var rs=sorted();
+  var latest=rs[0];
+  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;render()}},
+    el("div",null,el("h1",{text:"경영실적보고서"}),el("p",{text:rs.length?(rs.length+"건 등록 · 최신 "+label(latest)):"월별 손익보고"})),
+    el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
+  var m=statusMsg();if(m){v.appendChild(m);return}
+  if(!state.open)return;
+  var u0=SC.divs[0];
+  v.appendChild(el("div",{class:"list",id:"rlist"},rs.map(function(r){
+    var u=unitOf(r,u0);
+    return el("button",{type:"button",class:"item",onclick:function(){openReport(r)}},
+      el("div",{class:"mm"},String(r.month)+"월",el("small",{text:String(r.year)})),
+      el("div",null,el("div",{class:"t",text:label(r)+" 손익보고"}),el("div",{class:"d",text:(r.date?"보고일 "+r.date:"")+((r.pdf||r.file)?"":" · PDF 미등록")})),
+      u?el("div",{class:"n"},el("div",{text:"매출 "+num(u.rev)}),el("div",{class:sign(u.op),text:"영업이익 "+num(u.op)})):null)})));
+  v.appendChild(el("p",{class:"note",text:"금액 단위 백만원. 월을 누르면 보고서 원문을 보고 저장하거나 공유할 수 있습니다."}));
+}
+
+function renderPL(v){
+  var m=statusMsg();if(m){v.appendChild(m);return}
+  var asc=sorted().reverse();
+  var keys=asc.map(key);
+  if(state.to==null||keys.indexOf(state.to)<0)state.to=keys[keys.length-1];
+  if(state.from==null||keys.indexOf(state.from)<0)state.from=state.to;
+  if(state.from>state.to)state.from=state.to;
+  if(SC.divs.indexOf(state.div)<0)state.div=SC.divs[0];
+  if(TREE[state.div].indexOf(state.unit)<0)state.unit=state.div;
+  function monthSel(id,val,fn){return el("select",{id:id,onchange:function(e){fn(Number(e.target.value));render()}},asc.map(function(r){var o=el("option",{value:String(key(r)),text:label(r)});if(key(r)===val)o.selected=true;return o}))}
+  var card=el("div",{class:"card"},el("h2",{text:"조회 조건"}),
+    el("div",{class:"row"},
+      el("div",{class:"field"},el("label",{for:"f-from",text:"시작 월"}),monthSel("f-from",state.from,function(x){state.from=x;if(state.to<x)state.to=x})),
+      el("div",{class:"field"},el("label",{for:"f-to",text:"종료 월"}),monthSel("f-to",state.to,function(x){state.to=x;if(state.from>x)state.from=x}))));
+  if(SC.divs.length>1)card.appendChild(el("div",{class:"field",style:"margin-top:10px"},el("label",{text:"부문"}),
+    el("div",{class:"chips"},SC.divs.map(function(d){return el("button",{type:"button",class:"chip","aria-pressed":state.div===d?"true":"false",text:DNAME[d],onclick:function(){state.div=d;state.unit=d;render()}})}))));
+  if(TREE[state.div].length>1)card.appendChild(el("div",{class:"field",style:"margin-top:10px"},el("label",{for:"f-unit",text:"부서·팀"}),
+    el("select",{id:"f-unit",onchange:function(e){state.unit=e.target.value;render()}},TREE[state.div].map(function(u){var o=el("option",{value:u,text:UNAME[u]});if(u===state.unit)o.selected=true;return o}))));
+  v.appendChild(card);
+
+  var sel=asc.filter(function(r){var k=key(r);return k>=state.from&&k<=state.to});
+  var tot={};FIELDS.forEach(function(f){tot[f]=0});var missing=[];
+  sel.forEach(function(r){var u=unitOf(r,state.unit);if(!u){missing.push(label(r));return}FIELDS.forEach(function(f){tot[f]+=Number(u[f])||0})});
+  var period=sel.length>1?(label(sel[0])+" ~ "+label(sel[sel.length-1])):(sel.length?label(sel[0]):"");
+  var title=(state.unit===state.div?DNAME[state.div]:DNAME[state.div]+" · "+UNAME[state.unit])+" 손익";
+  v.appendChild(el("div",{class:"card"},el("h2",{text:title+" ("+period+")"}),
+    el("div",{class:"tiles"},
+      el("div",{class:"tile"},el("div",{class:"k",text:"매출액"}),el("div",{class:"v",text:num(tot.rev)})),
+      el("div",{class:"tile"},el("div",{class:"k",text:"영업이익"}),el("div",{class:"v "+sign(tot.op),text:num(tot.op)})),
+      el("div",{class:"tile"},el("div",{class:"k",text:"영업이익률"}),el("div",{class:"v "+sign(tot.op),text:pct(tot.op,tot.rev)}))),
+    el("table",{style:"margin-top:12px"},
+      el("thead",null,el("tr",null,el("th",{text:"과목"}),el("th",{text:"금액"}),el("th",{text:"매출 대비"}))),
+      el("tbody",null,ROWS.map(function(r){return el("tr",{class:r[2]},el("td",{text:r[1]}),el("td",{class:r[0]==="op"?sign(tot.op):"",text:num(tot[r[0]])}),el("td",{text:r[0]==="rev"?"100.0%":pct(tot[r[0]],tot.rev)}))}))),
+    el("p",{class:"note",style:"margin-top:8px",text:"단위 백만원. 여러 달 합계는 월별 반올림 값을 더한 것이라 보고서 누계와 1~2 차이가 날 수 있습니다."+(missing.length?" 자료 없는 월: "+missing.join(", "):"")})));
+
+  var maxRev=1;asc.forEach(function(r){var u=unitOf(r,state.unit);if(u)maxRev=Math.max(maxRev,Number(u.rev)||0)});
+  var grid=el("div",{class:"trend"},el("div",{class:"h",text:"월"}),el("div",{class:"h",text:"매출액"}),el("div",{class:"h r",text:"매출"}),el("div",{class:"h r",text:"영업이익"}));
+  asc.forEach(function(r){var u=unitOf(r,state.unit);if(!u)return;var inSel=key(r)>=state.from&&key(r)<=state.to;
+    grid.appendChild(el("div",{style:inSel?"font-weight:800":"",text:r.month+"월"}));
+    grid.appendChild(el("div",{class:"bartrack"},el("div",{class:"bar",style:"width:"+Math.max(0,(Number(u.rev)||0)/maxRev*100).toFixed(1)+"%;opacity:"+(inSel?1:.45)})));
+    grid.appendChild(el("div",{class:"r",text:num(u.rev)}));
+    grid.appendChild(el("div",{class:"r "+sign(u.op),text:num(u.op)}))});
+  v.appendChild(el("div",{class:"card"},el("h2",{text:"월별 추이 · "+UNAME[state.unit]}),grid,el("p",{class:"note",style:"margin-top:8px",text:"진한 막대가 조회 기간입니다."})));
+}
+
+/* 보고서 원문 보기 */
+function openReport(r){
+  var tk=++cur.token;cur.bytes=null;cur.name="HISCO_경영실적_"+r.year+"-"+String(r.month).padStart(2,"0")+(SCOPE==="ALL"?"":"_"+SC.name)+".pdf";
+  $("sheet-title").textContent=label(r)+" 손익보고";$("sheet-save").disabled=true;$("sheet-share").disabled=true;$("sheet-hint").textContent="";
+  var body=$("sheet-body");body.textContent="";$("sheet").hidden=false;$("sheet-close").focus();
+  var url=r.file?("enc/"+encDir+"/"+r.id+".txt"):"";
+  if(!url){body.appendChild(el("div",{class:"msg",text:"이 달은 PDF가 등록되지 않았습니다."}));return}
+  body.appendChild(el("div",{class:"msg",text:"보고서를 여는 중입니다."}));
+  getEnc(url).then(function(buf){
+    if(tk!==cur.token)return;cur.bytes=buf.slice(0);$("sheet-save").disabled=false;$("sheet-share").disabled=false;$("sheet-share").hidden=!canShare();
+    return window.pdfjsLib.getDocument({data:new Uint8Array(buf),disableFontFace:true,isEvalSupported:false}).promise.then(function(doc){
+      if(tk!==cur.token)return;body.textContent="";
+      var w=Math.min(body.clientWidth-20,900),dpr=Math.min(window.devicePixelRatio||1,2.5);
+      var chain=Promise.resolve();
+      for(var p=1;p<=doc.numPages;p++)(function(p){chain=chain.then(function(){return doc.getPage(p)}).then(function(page){
+        if(tk!==cur.token)return;var vp0=page.getViewport({scale:1});var vp=page.getViewport({scale:w/vp0.width*dpr});
+        var c=el("canvas",{"aria-label":p+"쪽"});c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=w+"px";body.appendChild(c);
+        return page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise})})(p);
+      return chain})
+  }).catch(function(){if(tk!==cur.token)return;if(!cur.bytes){body.textContent="";body.appendChild(el("div",{class:"msg",text:"보고서를 불러오지 못했습니다. 잠시 후 다시 열어 주세요."}))}
+    else if(!body.querySelector("canvas")){body.textContent="";body.appendChild(el("div",{class:"msg",text:"미리보기를 표시하지 못했습니다. 저장·공유 버튼으로 파일을 받아 열어 주세요."}))}});
+}
+function closeSheet(){cur.token++;cur.bytes=null;$("sheet").hidden=true;$("sheet-body").textContent=""}
+function pdfFile(){return new File([cur.bytes],cur.name,{type:"application/pdf"})}
+function canShare(){try{return !!(navigator.canShare&&navigator.canShare({files:[new File([new Uint8Array(1)],"a.pdf",{type:"application/pdf"})]}))}catch(e){return false}}
+function saveCurrent(){
+  if(!cur.bytes)return;var u=URL.createObjectURL(pdfFile());var a=el("a",{href:u,download:cur.name});document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(u)},60000);$("sheet-hint").textContent="파일을 저장했습니다. 다운로드 폴더에서 확인해 주세요."}
+function shareCurrent(){
+  if(!cur.bytes)return;navigator.share({files:[pdfFile()],title:$("sheet-title").textContent}).catch(function(e){if(e&&e.name!=="AbortError")$("sheet-hint").textContent="공유를 열지 못했습니다. 저장 후 공유해 주세요."})}
+
+/* 시작 */
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){state.tab=b.getAttribute("data-tab");try{history.replaceState(null,"","#"+state.tab)}catch(e){}render()})});
+$("sheet-close").addEventListener("click",closeSheet);
+$("sheet-save").addEventListener("click",saveCurrent);
+$("sheet-share").addEventListener("click",shareCurrent);
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("sheet").hidden)closeSheet()});
+function fromHash(){var h=(location.hash||"").replace("#","");if(h==="pl"||h==="reports"||h==="admin")state.tab=h}
+
+render();
+
+function b64(t){var bin=atob(t),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+function dec(u8){return crypto.subtle.decrypt({name:"AES-GCM",iv:u8.slice(0,12)},aesKey,u8.slice(12))}
+function getEnc(path){return fetch(path).then(function(r){if(!r.ok)throw new Error("http");return r.text()}).then(function(t){return dec(b64(t.trim()))})}
+function unlock(pw,silent){
+  if(lockBusy)return;lockBusy=true;lockMsg=silent?"":"확인 중입니다.";render();
+  if(!(window.crypto&&crypto.subtle)){lockBusy=false;lockMsg="이 브라우저에서는 열 수 없습니다. 최신 Chrome 또는 Safari로 열어 주세요.";render();return}
+  var enc=new TextEncoder();
+  crypto.subtle.importKey("raw",enc.encode(pw.trim().toLowerCase()),"PBKDF2",false,["deriveKey"]).then(function(k){
+    return crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(VAULT.salt),iterations:VAULT.iter,hash:"SHA-256"},k,{name:"AES-GCM",length:256},false,["decrypt"])
+  }).then(function(k){aesKey=k;
+    return Promise.all(VAULT.sets.map(function(n){return fetch("enc/"+n+"/data.txt").then(function(r){if(!r.ok)throw new Error("net");return r.text()})}))
+  }).then(function(texts){
+    var chain=Promise.resolve(null);
+    texts.forEach(function(t,i){chain=chain.then(function(found){if(found)return found;return dec(b64(t.trim())).then(function(buf){return {dir:VAULT.sets[i],json:JSON.parse(new TextDecoder().decode(buf))}},function(){return null})})});
+    return chain
+  }).then(function(found){
+    lockBusy=false;
+    if(!found||!SCOPES[found.json.scope]){aesKey=null;lockMsg=silent?"":"비밀번호가 맞지 않습니다.";try{localStorage.removeItem("hisco-pw")}catch(e){}render();return}
+    SCOPE=found.json.scope;SC=SCOPES[SCOPE];encDir=found.dir;state.div=SC.divs[0];state.unit=SC.divs[0];state.from=null;state.to=null;
+    var l=[];Object.keys(found.json.reports||{}).forEach(function(k){var c=clean(k,found.json.reports[k]);if(c)l.push(c)});
+    state.reports=l;state.loaded=true;locked=false;lockMsg="";state.tab="reports";render();
+  }).catch(function(e){lockBusy=false;aesKey=null;lockMsg=(e&&e.message==="net")?"데이터를 불러오지 못했습니다. 네트워크를 확인하고 다시 시도해 주세요.":"열지 못했습니다. 다시 시도해 주세요.";render()});
+}
+function relock(){locked=true;aesKey=null;state.reports=[];cur.bytes=null;try{localStorage.removeItem("hisco-pw")}catch(e){}lockMsg="";render()}
+function renderLock(v){
+  var pw=el("input",{type:"password",id:"pw",autocomplete:"current-password",autocapitalize:"off",spellcheck:"false",style:"width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)"});
+  var keep=el("input",{type:"checkbox",id:"keep"});
+  var form=el("form",{class:"card",style:"display:flex;flex-direction:column;gap:12px",onsubmit:function(e){e.preventDefault();var val=pw.value;if(!val.trim())return;try{if(keep.checked)localStorage.setItem("hisco-pw",val.trim())}catch(x){}unlock(val)}},
+    el("h2",{style:"margin:0",text:"경영실적보고서"}),
+    el("p",{class:"note",text:"열람 권한자에게 안내된 비밀번호를 입력해 주세요. 비밀번호에 따라 전사 또는 해당 부문 자료가 열립니다."}),
+    el("div",{class:"field"},el("label",{for:"pw",text:"비밀번호"}),pw),
+    el("label",{for:"keep",style:"display:flex;gap:8px;align-items:center;font-size:13px"},keep,"이 기기에서 비밀번호 기억 (본인 휴대폰에서만)"),
+    el("button",{type:"submit",class:"btn",disabled:lockBusy,text:lockBusy?"확인 중":"열기"}),
+    lockMsg?el("p",{class:"note "+(lockBusy?"":"warn"),role:"status",text:lockMsg}):null);
+  v.appendChild(form);
+  v.appendChild(el("p",{class:"note",text:"CONFIDENTIAL. 비밀번호와 자료를 외부에 전달하지 마십시오."}));
+}
+var encDir="";
+function boot(){
+  $("badge").addEventListener("click",function(){if(!locked)relock()});
+  var saved=null;try{saved=localStorage.getItem("hisco-pw")}catch(e){}
+  if(saved)unlock(saved,true);
+}
+boot();
+})();
+</script>
+</body>
+</html>
