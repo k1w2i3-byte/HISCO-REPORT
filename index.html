@@ -87,6 +87,11 @@ tr.total td{background:var(--tint);font-weight:800;border-bottom:0}
 .bar{height:12px;border-radius:3px;background:var(--accent);min-width:2px}
 .bartrack{background:var(--tint);border-radius:3px}
 .note{font-size:12px;color:var(--muted);margin:0}
+.chart svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+.scroll{overflow-x:auto}
+ul.facts{margin:0;padding-left:18px;font-size:13px;display:flex;flex-direction:column;gap:6px}
 .msg{padding:24px 12px;text-align:center;color:var(--muted)}
 .btn{border:0;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;padding:11px 16px}
 .btn.ghost{background:var(--tint);color:var(--ink)}
@@ -119,6 +124,7 @@ tr.total td{background:var(--tint);font-weight:800;border-bottom:0}
   <nav class="tabs" aria-label="메뉴">
     <button type="button" id="tab-reports" data-tab="reports">보고서</button>
     <button type="button" id="tab-pl" data-tab="pl">손익조회</button>
+    <button type="button" id="tab-fin" data-tab="fin">재무분석</button>
     <button type="button" id="tab-admin" data-tab="admin" hidden>보고서 등록</button>
   </nav>
 </div>
@@ -178,10 +184,10 @@ function render(){
   $("badge").textContent=locked?"잠김":(SC.name+(SCOPE==="ALL"?"":" 부문")+" · 잠금");
   document.querySelector(".tabs").hidden=locked;
   if(locked){var lv=$("view");lv.textContent="";renderLock(lv);return}
-  ["reports","pl","admin"].forEach(function(t){var b=$("tab-"+t);if(state.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+  ["reports","pl","fin","admin"].forEach(function(t){var b=$("tab-"+t);if(state.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   $("tab-admin").hidden=true;
   var v=$("view");v.textContent="";
-  if(state.tab==="pl")renderPL(v);else renderReports(v);
+  if(state.tab==="pl")renderPL(v);else if(state.tab==="fin")renderFin(v);else renderReports(v);
 }
 function statusMsg(){
   if(state.err)return el("div",{class:"msg",text:state.err});
@@ -283,6 +289,43 @@ function saveCurrent(){
 function shareCurrent(){
   if(!cur.bytes)return;navigator.share({files:[pdfFile()],title:$("sheet-title").textContent}).catch(function(e){if(e&&e.name!=="AbortError")$("sheet-hint").textContent="공유를 열지 못했습니다. 저장 후 공유해 주세요."})}
 
+/* 재무분석 (감사보고서 기준) */
+var SERIES=["var(--accent)","#8a9bbd","#d99a3d"];
+function fv(v,f){if(v==null||isNaN(v))return "-";if(f==="p")return (v<0?"△":"")+Math.abs(v*100).toFixed(1)+"%";if(f==="x")return v.toFixed(2)+"배";if(f==="d")return Math.round(v)+"일";if(f==="t")return v.toFixed(2)+"회";return num(v)}
+function escx(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function chartSvg(ch,cats){
+  var W=340,H=190,L=8,R=8,T=18,Bm=22,n=cats.length,vals=[];
+  ch.series.forEach(function(s){s[1].forEach(function(v){if(typeof v==="number")vals.push(v)})});
+  var mx=Math.max.apply(null,vals.concat([0])),mn=Math.min.apply(null,vals.concat([0]));if(mx===mn)mx=mn+1;
+  var pad=(mx-mn)*0.12;mx+=pad;if(mn<0)mn-=pad;
+  var y=function(v){return T+(H-T-Bm)*(1-(v-mn)/(mx-mn))},gw=(W-L-R)/n,o=[];
+  o.push('<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(0).toFixed(1)+'" y2="'+y(0).toFixed(1)+'" stroke="var(--line)" stroke-width="1"/>');
+  cats.forEach(function(c,i){o.push('<text x="'+(L+gw*(i+.5)).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+escx(c)+'</text>')});
+  if(ch.type==="bar"){var k=ch.series.length,bw=Math.min(26,gw*0.8/k);
+    ch.series.forEach(function(s,j){s[1].forEach(function(v,i){if(typeof v!=="number")return;var x=L+gw*(i+.5)-bw*k/2+bw*j,y0=y(0),y1=y(v);
+      o.push('<rect x="'+x.toFixed(1)+'" y="'+Math.min(y0,y1).toFixed(1)+'" width="'+(bw-2).toFixed(1)+'" height="'+Math.max(1,Math.abs(y1-y0)).toFixed(1)+'" rx="2" fill="'+SERIES[j%3]+'"/>');
+      o.push('<text x="'+(x+bw/2-1).toFixed(1)+'" y="'+(v>=0?y1-3:y1+10).toFixed(1)+'" text-anchor="middle" font-size="8.5" fill="var(--ink)">'+escx(fv(v,ch.fmt))+'</text>')})})}
+  else{ch.series.forEach(function(s,j){var pts=[];s[1].forEach(function(v,i){if(typeof v==="number")pts.push([L+gw*(i+.5),y(v),v])});
+      o.push('<polyline fill="none" stroke="'+SERIES[j%3]+'" stroke-width="2.5" points="'+pts.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1)}).join(" ")+'"/>');
+      pts.forEach(function(p){o.push('<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3.5" fill="'+SERIES[j%3]+'"/>');
+        o.push('<text x="'+p[0].toFixed(1)+'" y="'+(p[1]-7).toFixed(1)+'" text-anchor="middle" font-size="9" fill="var(--ink)">'+escx(fv(p[2],ch.fmt))+'</text>')})})}
+  return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+escx(ch.title)+'">'+o.join("")+'</svg>'}
+function finTable(rows,years){
+  return el("div",{class:"scroll"},el("table",null,el("thead",null,el("tr",null,el("th",{text:"지표"}),years.map(function(y){return el("th",{text:y})}))),
+    el("tbody",null,rows.map(function(r){return el("tr",null,el("td",{text:String(r[0])}),(r[2]||[]).map(function(v){return el("td",{class:(typeof v==="number"&&v<0)?"neg":"",text:fv(v,r[1])})}))}))))}
+function renderFin(v){
+  var f=state.fin;
+  if(!f||!Array.isArray(f.years)){v.appendChild(el("div",{class:"msg",text:"재무분석 자료가 등록되지 않았습니다."}));return}
+  v.appendChild(el("div",{class:"card"},el("h2",{text:"재무분석 ("+f.years[0]+"~"+f.years[f.years.length-1]+")"}),finTable(f.key||[],f.years),
+    el("p",{class:"note",style:"margin-top:8px",text:"출처: "+String(f.source||"")+". 금액 단위 백만원."})));
+  (f.charts||[]).forEach(function(ch){
+    var box=el("div",{class:"chart"});box.innerHTML=chartSvg(ch,f.years);
+    v.appendChild(el("div",{class:"card"},el("h2",{text:String(ch.title)}),box,
+      el("div",{class:"legend"},ch.series.map(function(s,j){var i=el("i");i.style.background=SERIES[j%3];return el("span",null,i,String(s[0]))}))))});
+  (f.groups||[]).forEach(function(g){v.appendChild(el("div",{class:"card"},el("h2",{text:String(g[0])}),finTable(g[1]||[],f.years)))});
+  if(f.notes&&f.notes.length)v.appendChild(el("div",{class:"card"},el("h2",{text:"감사보고서 주석 주요 내용"}),el("ul",{class:"facts"},f.notes.map(function(t){return el("li",{text:String(t)})}))));
+}
+
 /* 시작 */
 document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){state.tab=b.getAttribute("data-tab");try{history.replaceState(null,"","#"+state.tab)}catch(e){}render()})});
 $("sheet-close").addEventListener("click",closeSheet);
@@ -313,10 +356,10 @@ function unlock(pw,silent){
     if(!found||!SCOPES[found.json.scope]){aesKey=null;lockMsg=silent?"":"비밀번호가 맞지 않습니다.";try{localStorage.removeItem("hisco-pw")}catch(e){}render();return}
     SCOPE=found.json.scope;SC=SCOPES[SCOPE];encDir=found.dir;state.div=SC.divs[0];state.unit=SC.divs[0];state.from=null;state.to=null;
     var l=[];Object.keys(found.json.reports||{}).forEach(function(k){var c=clean(k,found.json.reports[k]);if(c)l.push(c)});
-    state.reports=l;state.loaded=true;locked=false;lockMsg="";state.tab="reports";render();
+    state.reports=l;state.fin=(found.json.fin&&typeof found.json.fin==="object")?found.json.fin:null;state.loaded=true;locked=false;lockMsg="";state.tab="reports";render();
   }).catch(function(e){lockBusy=false;aesKey=null;lockMsg=(e&&e.message==="net")?"데이터를 불러오지 못했습니다. 네트워크를 확인하고 다시 시도해 주세요.":"열지 못했습니다. 다시 시도해 주세요.";render()});
 }
-function relock(){locked=true;aesKey=null;state.reports=[];cur.bytes=null;try{localStorage.removeItem("hisco-pw")}catch(e){}lockMsg="";render()}
+function relock(){locked=true;aesKey=null;state.reports=[];state.fin=null;cur.bytes=null;try{localStorage.removeItem("hisco-pw")}catch(e){}lockMsg="";render()}
 function renderLock(v){
   var pw=el("input",{type:"password",id:"pw",autocomplete:"current-password",autocapitalize:"off",spellcheck:"false",style:"width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)"});
   var keep=el("input",{type:"checkbox",id:"keep"});
