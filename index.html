@@ -39,6 +39,8 @@ button{cursor:pointer}
 .top{background:var(--navy);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;flex:none}
 .logo{font-weight:800;font-size:22px;letter-spacing:.14em;line-height:1;padding-bottom:4px;border-bottom:3px solid #6ea3ff}
 .top .sub{font-size:12px;opacity:.8;line-height:1.3}
+.homebtn{margin-left:auto;border:0;background:rgba(255,255,255,.16);border-radius:10px;width:40px;height:36px;display:flex;align-items:center;justify-content:center}
+.homebtn[hidden]{display:none}
 .badge{margin-left:auto;font-size:12px;font-weight:700;background:rgba(255,255,255,.16);padding:4px 10px;border-radius:999px;white-space:nowrap}
 main{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px;-webkit-overflow-scrolling:touch}
 main>*{flex:none}
@@ -123,10 +125,12 @@ ul.facts{margin:0;padding-left:18px;font-size:13px;display:flex;flex-direction:c
   <header class="top">
     <div class="logo" aria-label="HISCO">H<span style="color:#ef2b2d">I</span>SCO</div>
     <div class="sub">㈜협성히스코<br>CONFIDENTIAL</div>
-    <button type="button" class="badge" id="badge" style="border:0;color:#fff"></button>
+    <button type="button" class="homebtn" id="home" aria-label="처음으로" title="처음으로"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10.5V20h4.5v-5.5h3V20H18v-9.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button type="button" class="badge" id="badge" style="border:0;color:#fff;margin-left:0"></button>
   </header>
   <main id="view"><div class="msg">불러오는 중입니다.</div></main>
-  <nav class="tabs" aria-label="메뉴">
+  <nav class="tabs" id="ntabs" aria-label="최신뉴스 분류" hidden></nav>
+  <nav class="tabs" id="btabs" aria-label="경영실적 메뉴">
     <button type="button" id="tab-reports" data-tab="reports">보고서</button>
     <button type="button" id="tab-pl" data-tab="pl">손익조회</button>
     <button type="button" id="tab-fin" data-tab="fin">재무분석</button>
@@ -164,7 +168,7 @@ var ROWS=[["rev","매출액","main"],["cogs","매출원가","main"],["mat","재�
   ["sga","판관비","main"],["sP","직접인건비","sub"],["sE","직접관리비","sub"],["sIP","간접인건비","sub"],["sIE","간접관리비","sub"],["op","영업이익","total"]];
 var ALLOWED={};SC.divs.forEach(function(d){TREE[d].forEach(function(u){ALLOWED[u]=1})});
 
-var state={tab:"reports",open:false,newsOpen:false,news:null,newsErr:false,newsBusy:false,reports:[],loaded:false,stale:false,err:"",from:null,to:null,div:SC.divs[0],unit:SC.divs[0],canEdit:false,log:[]};
+var state={tab:"reports",open:false,newsOpen:false,news:null,newsErr:false,newsBusy:false,nregion:"kr",ntab:"inst",reports:[],loaded:false,stale:false,err:"",from:null,to:null,div:SC.divs[0],unit:SC.divs[0],canEdit:false,log:[]};
 var cap={db:null,user:null,assets:null,downloads:null};
 var cur={bytes:null,name:"",token:0};
 var base=[],dbDocs=[],baseDone=false;
@@ -187,7 +191,11 @@ function unitOf(r,u){var x=r.units&&r.units[u];return (x&&typeof x==="object")?x
 
 function render(){
   $("badge").textContent=locked?"잠김":(SC.name+(SCOPE==="ALL"?"":" 부문")+" · 잠금");
-  document.querySelector(".tabs").hidden=locked;
+  $("home").hidden=locked;
+  var onHome=state.tab==="reports";
+  $("btabs").hidden=locked||(onHome&&!state.open);
+  $("ntabs").hidden=locked||!(onHome&&state.newsOpen);
+  if(!$("ntabs").hidden)renderNewsTabs();
   if(locked){var lv=$("view");lv.textContent="";renderLock(lv);return}
   ["reports","pl","fin","admin"].forEach(function(t){var b=$("tab-"+t);if(state.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   $("tab-admin").hidden=true;
@@ -205,32 +213,49 @@ var ICONS={
  news:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="5" y="8" width="32" height="34" rx="3" fill="#ffffff"/><path d="M37 16h4a3 3 0 0 1 3 3v19a4 4 0 0 1-4 4h-3z" fill="#9cc0ff"/><rect x="9" y="12" width="24" height="5" rx="1" fill="#0b2a5b"/><rect x="9" y="21" width="11" height="9" rx="1" fill="#6ea3ff"/><rect x="23" y="21" width="10" height="2.4" rx="1" fill="#8a9bbd"/><rect x="23" y="26" width="10" height="2.4" rx="1" fill="#8a9bbd"/><rect x="9" y="33" width="24" height="2.4" rx="1" fill="#8a9bbd"/><rect x="9" y="37.5" width="16" height="2.4" rx="1" fill="#8a9bbd"/><circle cx="38" cy="9" r="5" fill="#ef2b2d"/></svg>'};
 function ico(k){var s=el("span",{class:"tico"});s.innerHTML=ICONS[k];return s}
 var NEWS_RAW="https://raw.githubusercontent.com/k1w2i3-byte/HISCO-REPORT/main/news/news.json",NEWS_KEY="hisco-news-read";
+var NCATS=[{id:"inst",name:"계측기기"},{id:"rie",name:"RIE·엔지니어링"},{id:"auto",name:"자동화시스템"}];
 function newsRead(){try{return JSON.parse(localStorage.getItem(NEWS_KEY)||"{}")||{}}catch(e){return {}}}
+function newsMark(ids,on){var r=newsRead();ids.forEach(function(id){if(on)r[id]=Date.now();else delete r[id]});try{localStorage.setItem(NEWS_KEY,JSON.stringify(r))}catch(e){}render()}
+function ago(iso){var d=new Date(iso);if(isNaN(d))return "";var h=(Date.now()-d.getTime())/36e5;if(h<1)return "방금";if(h<24)return Math.floor(h)+"시간 전";if(h<168)return Math.floor(h/24)+"일 전";return (d.getMonth()+1)+"월 "+d.getDate()+"일"}
 function loadNews(){
   if(state.news||state.newsBusy)return;state.newsBusy=true;state.newsErr=false;
   function get(u){return fetch(u+"?t="+Math.floor(Date.now()/6e5),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("http");return r.json()}).then(function(j){
-    if(!j||!Array.isArray(j.items))throw new Error("format");var names={};(j.categories||[]).forEach(function(c){names[String(c.id)]=String(c.name)});
+    if(!j||!Array.isArray(j.items))throw new Error("format");
     return {updated:String(j.updated||""),items:j.items.filter(function(a){return a&&typeof a.id==="string"&&typeof a.title==="string"&&/^https:\/\//.test(String(a.link))}).map(function(a){
-      return {id:a.id,title:a.title.slice(0,200),link:a.link,source:String(a.source||"").slice(0,60),cat:names[String(a.cat)]||"",region:a.region==="en"?"해외":"국내",first:String(a.first||"")}})}})}
+      return {id:a.id,title:a.title.slice(0,200),link:a.link,source:String(a.source||"").slice(0,60),cat:String(a.cat),region:a.region==="en"?"en":"kr",first:String(a.first||""),date:String(a.date||"")}})}})}
   get(NEWS_RAW).catch(function(){return get("news/news.json")}).then(function(d){state.news=d;state.newsBusy=false;render()}).catch(function(){state.newsErr=true;state.newsBusy=false;render()})}
+function newsUnread(cat){if(!state.news)return 0;var read=newsRead();return state.news.items.filter(function(a){return a.cat===cat&&a.region===state.nregion&&!read[a.id]}).length}
 function newsBlock(){
   var wrap=el("div",{class:"list",id:"nlist"});
-  if(state.newsErr)wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오지 못했습니다. 네트워크를 확인해 주세요."}));
-  else if(!state.news)wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오는 중입니다."}));
-  else{var read=newsRead(),all=state.news.items,items=all.filter(function(a){return !read[a.id]}).slice(0,6);
-    if(!all.length)wrap.appendChild(el("div",{class:"msg",text:"아직 수집된 뉴스가 없습니다. 매일 오전 7시에 자동으로 수집합니다."}));
-    else if(!items.length)wrap.appendChild(el("div",{class:"msg",text:"안 읽은 새 기사가 없습니다."}));
-    items.forEach(function(a){var isNew=a.first===state.news.updated;
-      wrap.appendChild(el("a",{class:"item",href:a.link,target:"_blank",rel:"noopener noreferrer",style:"grid-template-columns:1fr;text-decoration:none;color:inherit",
-        onclick:function(){setTimeout(function(){var r=newsRead();r[a.id]=Date.now();try{localStorage.setItem(NEWS_KEY,JSON.stringify(r))}catch(e){}render()},300)}},
-        el("div",null,el("div",{class:"t"},el("span",{class:"nb "+(isNew?"new":"un"),text:isNew?"NEW":"안읽음"}),a.title),
-          el("div",{class:"d",text:[a.region,a.cat,a.source].filter(Boolean).join(" · ")}))))})}
-  wrap.appendChild(el("a",{class:"btn",href:"news/",style:"text-align:center;text-decoration:none",text:"최신뉴스 전체 보기 (국내·해외, 3분류)"}));
+  wrap.appendChild(el("div",{class:"chips"},[["kr","국내뉴스"],["en","해외뉴스"]].map(function(x){return el("button",{type:"button",class:"chip","aria-pressed":state.nregion===x[0]?"true":"false",text:x[1],onclick:function(){state.nregion=x[0];render()}})})));
+  if(state.newsErr){wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오지 못했습니다. 네트워크를 확인해 주세요."}));return wrap}
+  if(!state.news){wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오는 중입니다."}));return wrap}
+  if(!state.news.items.length){wrap.appendChild(el("div",{class:"msg",text:"아직 수집된 뉴스가 없습니다. 매일 오전 7시에 자동으로 수집합니다."}));return wrap}
+  var cat=NCATS.filter(function(c){return c.id===state.ntab})[0]||NCATS[0],read=newsRead();
+  var all=state.news.items.filter(function(a){return a.cat===cat.id&&a.region===state.nregion}),items=all.filter(function(a){return !read[a.id]});
+  wrap.appendChild(el("p",{class:"note",text:cat.name+" · 안 읽은 기사 "+items.length+"건"}));
+  if(!items.length)wrap.appendChild(el("div",{class:"msg",text:"안 읽은 새 기사가 없습니다."}));
+  items.forEach(function(a){var isNew=a.first===state.news.updated;
+    wrap.appendChild(el("div",{class:"item",style:"grid-template-columns:1fr auto"},
+      el("a",{href:a.link,target:"_blank",rel:"noopener noreferrer",style:"text-decoration:none;color:inherit;min-width:0",onclick:function(){setTimeout(function(){newsMark([a.id],true)},300)}},
+        el("div",{class:"t"},el("span",{class:"nb "+(isNew?"new":"un"),text:isNew?"NEW":"안읽음"}),a.title),
+        el("div",{class:"d",text:[a.source,ago(a.date)].filter(Boolean).join(" · ")})),
+      el("button",{type:"button",class:"btn ghost",style:"padding:8px 10px;font-size:12px","aria-label":"읽음 처리: "+a.title,text:"읽음",onclick:function(){newsMark([a.id],true)}})))});
+  var hidden=all.length-items.length;
+  wrap.appendChild(el("div",{class:"row"},
+    items.length?el("button",{type:"button",class:"btn ghost",style:"font-size:12px",text:"이 분류 모두 읽음",onclick:function(){newsMark(items.map(function(a){return a.id}),true)}}):null,
+    hidden?el("button",{type:"button",class:"btn ghost",style:"font-size:12px",text:"읽은 기사 "+hidden+"건 다시 보기",onclick:function(){newsMark(all.map(function(a){return a.id}),false)}}):null));
+  wrap.appendChild(el("p",{class:"note",text:"제목을 누르면 원문이 열리고 목록에서 사라집니다. 아래 탭에서 분류를 바꿉니다."}));
   return wrap}
+function renderNewsTabs(){
+  var nav=$("ntabs");nav.textContent="";
+  NCATS.forEach(function(c){var n=newsUnread(c.id);
+    var b=el("button",{type:"button",text:c.name+(n?" "+n:""),onclick:function(){state.ntab=c.id;render();$("view").scrollTop=0}});
+    if(state.ntab===c.id)b.setAttribute("aria-current","page");nav.appendChild(b)})}
 function renderReports(v){
   var rs=sorted();
   var latest=rs[0];
-  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;render()}},
+  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;if(state.open)state.newsOpen=false;render()}},
     ico("chart"),el("div",null,el("h1",{text:"경영실적보고서"}),el("p",{text:rs.length?(rs.length+"건 등록 · 최신 "+label(latest)):"월별 손익보고"})),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
   if(state.open){
@@ -244,8 +269,8 @@ function renderReports(v){
           el("div",null,el("div",{class:"t",text:label(r)+" 손익보고"}),el("div",{class:"d",text:(r.date?"보고일 "+r.date:"")+((r.pdf||r.file)?"":" · PDF 미등록")})),
           u?el("div",{class:"n"},el("div",{text:"매출 "+num(u.rev)}),el("div",{class:sign(u.op),text:"영업이익 "+num(u.op)})):null)})));
       v.appendChild(el("p",{class:"note",text:"금액 단위 백만원. 월을 누르면 보고서 원문을 보고 저장하거나 공유할 수 있습니다."}))}}
-  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.newsOpen?"true":"false","aria-controls":"nlist",onclick:function(){state.newsOpen=!state.newsOpen;if(state.newsOpen)loadNews();render()}},
-    ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템, 매일 갱신"})),
+  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.newsOpen?"true":"false","aria-controls":"nlist",onclick:function(){state.newsOpen=!state.newsOpen;if(state.newsOpen){state.open=false;loadNews()}render()}},
+    ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템"})),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
   if(state.newsOpen)v.appendChild(newsBlock());
 }
@@ -364,8 +389,9 @@ function renderFin(v){
 }
 
 /* 시작 */
-document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){state.tab=b.getAttribute("data-tab");try{history.replaceState(null,"","#"+state.tab)}catch(e){}render()})});
+document.querySelectorAll("#btabs button").forEach(function(b){b.addEventListener("click",function(){state.tab=b.getAttribute("data-tab");try{history.replaceState(null,"","#"+state.tab)}catch(e){}render()})});
 $("sheet-close").addEventListener("click",closeSheet);
+$("home").addEventListener("click",function(){if(locked)return;if(!$("sheet").hidden)closeSheet();state.tab="reports";state.open=false;state.newsOpen=false;render();$("view").scrollTop=0});
 $("sheet-save").addEventListener("click",saveCurrent);
 $("sheet-share").addEventListener("click",shareCurrent);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("sheet").hidden)closeSheet()});
@@ -409,7 +435,7 @@ function renderLock(v){
     lockMsg?el("p",{class:"note "+(lockBusy?"":"warn"),role:"status",text:lockMsg}):null);
   v.appendChild(form);
   v.appendChild(el("p",{class:"note",text:"CONFIDENTIAL. 비밀번호와 자료를 외부에 전달하지 마십시오."}));
-  v.appendChild(el("a",{class:"titlecard",href:"news/",style:"text-decoration:none"},ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템, 매일 갱신"})),el("span",{class:"chev","aria-hidden":"true",style:"transform:rotate(-90deg)",text:"▾"})));
+  v.appendChild(el("a",{class:"titlecard",href:"news/",style:"text-decoration:none"},ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템"})),el("span",{class:"chev","aria-hidden":"true",style:"transform:rotate(-90deg)",text:"▾"})));
 }
 var encDir="";
 function boot(){
