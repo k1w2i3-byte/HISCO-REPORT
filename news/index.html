@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HISCO 최신뉴스</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b2a5b">
+<link rel="icon" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<style>
+/* 레이아웃: 상단 네이비 바 + 국내/해외 전환 + 3분류 제목 목록. 휴대폰 한 손 조작 기준 */
+:root{--bg:#f1f4f9;--surface:#fff;--ink:#0f1b33;--muted:#5b6880;--line:#dbe1ec;--navy:#0b2a5b;--accent:#1c5bbf;--tint:#e6eefb;--new:#d92c2c;
+  --font:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0a1220;--surface:#131e33;--ink:#e8edf7;--muted:#9aa7bf;--line:#25334e;--accent:#74a7ff;--tint:#1a2c4d;--new:#ff6b63;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1220;--surface:#131e33;--ink:#e8edf7;--muted:#9aa7bf;--line:#25334e;--accent:#74a7ff;--tint:#1a2c4d;--new:#ff6b63;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#app{height:100%;max-width:600px;margin:0 auto;display:flex;flex-direction:column}
+.top{background:var(--navy);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;flex:none}
+.logo{font-weight:800;font-size:22px;letter-spacing:.14em;line-height:1;padding-bottom:4px;border-bottom:3px solid #6ea3ff}
+.top h1{margin:0;font-size:17px}
+.top a{margin-left:auto;color:#fff;font-size:12px;font-weight:700;background:rgba(255,255,255,.16);padding:6px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.seg{flex:none;display:flex;background:var(--surface);border-bottom:1px solid var(--line)}
+.seg button{flex:1;border:0;background:none;padding:12px 4px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent}
+.seg button[aria-pressed="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+main{flex:1;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:14px;-webkit-overflow-scrolling:touch}
+section{flex:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+section h2{margin:0;padding:11px 14px;font-size:15px;background:var(--tint);display:flex;align-items:center;gap:8px}
+section h2 span{margin-left:auto;font-size:12px;color:var(--muted);font-weight:700}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:10px 8px 10px 14px;border-top:1px solid var(--line)}
+.row a{color:inherit;text-decoration:none;min-width:0;display:block}
+.t{font-weight:700;overflow-wrap:anywhere}
+.m{font-size:12px;color:var(--muted);margin-top:2px}
+.b{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.b.new{background:var(--new);color:#fff}
+.b.un{background:var(--tint);color:var(--accent);border:1px solid var(--line)}
+.done{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 10px;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.empty{padding:14px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot{flex:none;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.foot button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 10px;font-weight:700;font-size:12px}
+.msg{padding:24px 12px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top"><div class="logo" aria-label="HISCO">H<span style="color:#ef2b2d">I</span>SCO</div><h1>최신뉴스</h1><a href="../">경영실적</a></header>
+  <div class="seg" role="group" aria-label="지역">
+    <button type="button" id="seg-kr" aria-pressed="true">국내뉴스</button>
+    <button type="button" id="seg-en" aria-pressed="false">해외뉴스</button>
+  </div>
+  <main id="view"><div class="msg">뉴스를 불러오는 중입니다.</div></main>
+</div>
+<script>
+(function(){
+"use strict";
+var RAW="https://raw.githubusercontent.com/k1w2i3-byte/HISCO-REPORT/main/news/news.json";
+var KEY="hisco-news-read";
+var state={region:"kr",data:null,err:"",read:{}};
+try{state.read=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){state.read={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state.read))}catch(e){}}
+function el(tag,attrs){var n=document.createElement(tag);if(attrs)for(var k in attrs){var v=attrs[k];if(v==null||v===false)continue;
+  if(k==="class")n.className=v;else if(k==="text")n.textContent=v;else if(k.slice(0,2)==="on")n.addEventListener(k.slice(2),v);else n.setAttribute(k,v===true?"":v)}
+  for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;if(Array.isArray(c))c.forEach(function(x){if(x)n.appendChild(x)});else n.appendChild(typeof c==="string"?document.createTextNode(c):c)}
+  return n}
+function when(iso){var d=new Date(iso);if(isNaN(d))return "";var h=(Date.now()-d.getTime())/36e5;if(h<1)return "방금";if(h<24)return Math.floor(h)+"시간 전";if(h<24*7)return Math.floor(h/24)+"일 전";return (d.getMonth()+1)+"월 "+d.getDate()+"일"}
+function stamp(iso){var d=new Date(iso);if(isNaN(d))return "";function p(x){return String(x).padStart(2,"0")}return d.getFullYear()+"."+p(d.getMonth()+1)+"."+p(d.getDate())+" "+p(d.getHours())+":"+p(d.getMinutes())}
+function mark(id){state.read[id]=Date.now();save();render()}
+function render(){
+  document.getElementById("seg-kr").setAttribute("aria-pressed",state.region==="kr"?"true":"false");
+  document.getElementById("seg-en").setAttribute("aria-pressed",state.region==="en"?"true":"false");
+  var v=document.getElementById("view");v.textContent="";
+  if(state.err){v.appendChild(el("div",{class:"msg",text:state.err}));return}
+  if(!state.data){v.appendChild(el("div",{class:"msg",text:"뉴스를 불러오는 중입니다."}));return}
+  var d=state.data,items=d.items.filter(function(a){return a.region===state.region});
+  if(!d.items.length){v.appendChild(el("div",{class:"msg",text:"아직 수집된 뉴스가 없습니다. 매일 오전 7시에 자동으로 수집합니다."}));return}
+  var shown=0;
+  d.categories.forEach(function(c){
+    var list=items.filter(function(a){return a.cat===c.id&&!state.read[a.id]});shown+=list.length;
+    var sec=el("section",null,el("h2",null,String(c.name),el("span",{text:"안 읽은 기사 "+list.length+"건"})));
+    if(!list.length)sec.appendChild(el("div",{class:"empty",text:"새 기사가 없습니다."}));
+    list.forEach(function(a){
+      var isNew=a.first===d.updated;
+      sec.appendChild(el("div",{class:"row"},
+        el("a",{href:a.link,target:"_blank",rel:"noopener noreferrer",onclick:function(){setTimeout(function(){mark(a.id)},300)}},
+          el("div",{class:"t"},el("span",{class:"b "+(isNew?"new":"un"),text:isNew?"NEW":"안읽음"}),String(a.title)),
+          el("div",{class:"m",text:[a.source,when(a.date)].filter(Boolean).join(" · ")})),
+        el("button",{type:"button",class:"done","aria-label":"읽음 처리: "+a.title,text:"읽음",onclick:function(){mark(a.id)}})))});
+    v.appendChild(sec)});
+  var hidden=items.filter(function(a){return state.read[a.id]}).length;
+  v.appendChild(el("div",{class:"foot"},
+    el("span",{text:"최근 수집 "+(stamp(d.updated)||"-")+" · 제목을 누르면 원문이 열리고 목록에서 사라집니다."}),
+    shown?el("button",{type:"button",text:"이 화면 모두 읽음",onclick:function(){items.forEach(function(a){state.read[a.id]=Date.now()});save();render()}}):null,
+    hidden?el("button",{type:"button",text:"읽은 기사 "+hidden+"건 다시 보기",onclick:function(){items.forEach(function(a){delete state.read[a.id]});save();render()}}):null));
+}
+function clean(j){
+  if(!j||!Array.isArray(j.items)||!Array.isArray(j.categories))throw new Error("format");
+  var items=j.items.filter(function(a){return a&&typeof a.id==="string"&&typeof a.title==="string"&&typeof a.link==="string"&&/^https:\/\//.test(a.link)&&(a.region==="kr"||a.region==="en")})
+    .map(function(a){return {id:a.id,cat:String(a.cat),region:a.region,title:a.title.slice(0,200),link:a.link,source:String(a.source||"").slice(0,60),date:String(a.date||""),first:String(a.first||"")}});
+  var ids={};items.forEach(function(a){ids[a.id]=1});
+  Object.keys(state.read).forEach(function(k){if(!ids[k])delete state.read[k]});save();
+  return {updated:String(j.updated||""),categories:j.categories.map(function(c){return {id:String(c.id),name:String(c.name)}}),items:items}}
+function load(url){return fetch(url+"?t="+Math.floor(Date.now()/6e5),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("http");return r.json()}).then(clean)}
+document.getElementById("seg-kr").addEventListener("click",function(){state.region="kr";render()});
+document.getElementById("seg-en").addEventListener("click",function(){state.region="en";render()});
+load(RAW).catch(function(){return load("news.json")}).then(function(d){state.data=d;render()}).catch(function(){state.err="뉴스를 불러오지 못했습니다. 네트워크를 확인하고 다시 열어 주세요.";render()});
+})();
+</script>
+</body>
+</html>

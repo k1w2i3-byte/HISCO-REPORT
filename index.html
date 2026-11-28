@@ -201,8 +201,9 @@ function renderReports(v){
   v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;render()}},
     el("div",null,el("h1",{text:"경영실적보고서"}),el("p",{text:rs.length?(rs.length+"건 등록 · 최신 "+label(latest)):"월별 손익보고"})),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
-  var m=statusMsg();if(m){v.appendChild(m);return}
-  if(!state.open)return;
+  var newsCard=el("a",{class:"titlecard",href:"news/",style:"text-decoration:none;background:var(--surface);color:var(--ink);border:1px solid var(--line)"},el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템, 국내·해외 매일 갱신"})),el("span",{class:"chev","aria-hidden":"true",style:"transform:rotate(-90deg)",text:"▾"}));
+  var m=statusMsg();if(m){v.appendChild(m);v.appendChild(newsCard);return}
+  if(!state.open){v.appendChild(newsCard);return}
   var u0=SC.divs[0];
   v.appendChild(el("div",{class:"list",id:"rlist"},rs.map(function(r){
     var u=unitOf(r,u0);
@@ -211,6 +212,7 @@ function renderReports(v){
       el("div",null,el("div",{class:"t",text:label(r)+" 손익보고"}),el("div",{class:"d",text:(r.date?"보고일 "+r.date:"")+((r.pdf||r.file)?"":" · PDF 미등록")})),
       u?el("div",{class:"n"},el("div",{text:"매출 "+num(u.rev)}),el("div",{class:sign(u.op),text:"영업이익 "+num(u.op)})):null)})));
   v.appendChild(el("p",{class:"note",text:"금액 단위 백만원. 월을 누르면 보고서 원문을 보고 저장하거나 공유할 수 있습니다."}));
+  v.appendChild(newsCard);
 }
 
 function renderPL(v){
@@ -372,6 +374,7 @@ function renderLock(v){
     lockMsg?el("p",{class:"note "+(lockBusy?"":"warn"),role:"status",text:lockMsg}):null);
   v.appendChild(form);
   v.appendChild(el("p",{class:"note",text:"CONFIDENTIAL. 비밀번호와 자료를 외부에 전달하지 마십시오."}));
+  v.appendChild(el("a",{class:"titlecard",href:"news/",style:"text-decoration:none;background:var(--surface);color:var(--ink);border:1px solid var(--line)"},el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템, 국내·해외 매일 갱신"})),el("span",{class:"chev","aria-hidden":"true",style:"transform:rotate(-90deg)",text:"▾"})));
 }
 var encDir="";
 function boot(){

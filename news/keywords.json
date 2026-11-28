@@ -1,0 +1,25 @@
+{
+  "keep_days": 14,
+  "max_per_group": 20,
+  "recent": "2d",
+  "categories": [
+    {
+      "id": "inst",
+      "name": "계측기기",
+      "kr": ["계측기 시장", "압력계 온도계 유량계 산업", "공정계측 계장 플랜트", "계측기기 수출"],
+      "en": ["process instrumentation market", "pressure transmitter flow meter industry", "industrial measurement instruments"]
+    },
+    {
+      "id": "rie",
+      "name": "RIE·엔지니어링",
+      "kr": ["플랜트 EPC 수주", "E-House 모듈러 변전소", "석유화학 플랜트 엔지니어링 계장"],
+      "en": ["E-House modular substation", "remote instrument enclosure", "petrochemical EPC contract award"]
+    },
+    {
+      "id": "auto",
+      "name": "자동화시스템(로크웰)",
+      "kr": ["로크웰오토메이션", "공장자동화 PLC", "스마트팩토리 자동화 시스템"],
+      "en": ["Rockwell Automation", "industrial automation PLC market", "factory automation control systems"]
+    }
+  ]
+}
