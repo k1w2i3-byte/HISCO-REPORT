@@ -1,0 +1,27 @@
+name: 최신뉴스 수집
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: news
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 뉴스 수집
+        run: python scripts/fetch_news.py
+      - name: 변경분 저장
+        run: |
+          git config user.name "hisco-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add news/news.json
+          git diff --cached --quiet || git commit -m "최신뉴스 갱신"
+          git push
