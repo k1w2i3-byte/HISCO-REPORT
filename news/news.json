@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:15:38Z",
+ "updated": "2026-12-12T11:36:25Z",
  "categories": [
   {
    "id": "inst",
@@ -16,84 +16,524 @@
  ],
  "items": [
   {
-   "title": "Uniflow Controls Showcases Control Valve Technologies at Automation Expo North 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSm5QRDcyaHFzVHhZU2ZVaGhJOTg3UWZwMnpfV29QZ2xuYkpURUVLVnpPRDRGWXRCUHozeF9kTWRoa2ptV0lEWGk4S0JEdEtiaEh6WGwzMnJRU2VrSXQ0bndTM2NkM1lOZmFfXzIxZjJHTFZDSlVJMTNJSFFpdUZKRkk2U0FMT0JoV3U2N3k0TzJibUdSRF96TmVDNnUtSEVjTVpSN0gwMmd2MjJielRWOGVmWTYybHdr?oc=5",
-   "source": "Machine Maker",
-   "date": "2026-12-11T11:00:01Z",
-   "id": "a22c74f7311a",
+   "title": "Rockwell Automation stock signs three-year mining AI partnership",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0ZNcHdVSG1yRGtObWxQcjlpNHNtMnExNEJoWnVFeXloRkJDRzBXWkdIY2ZtMFJzN0FkbkFiM29sVklRYVU2YzRVTC11YjZFZkxYd0dHd05kTy1FRFlVQmVMMWd3bTJyMXhvQWtycWFKblBuS0RmWFo4Y2VpMVBWcjYzVnp5UXk0c1NEcVMwRXpQMzR2RjR3bW9qRWxZeElGUjA5MXNfcUxONFRxVzhuTlVUakdSQy10a0dBd1RFRzYzVXV3X1E?oc=5",
+   "source": "ad-hoc-news.de",
+   "date": "2026-12-12T10:45:54Z",
+   "id": "ea5d32977fac",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Precision Linear Stages Market To 2035: Semiconductor Metrology Demand Drives Growth - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0p5REd0OG1USTlubHJTYjlpSjF6eVNLQUc0d25jekl0VXFTTzZ0M3FtdGdtdGRkN25KOVFET0NBbkpsSmNMR0Fnc0kwSTNLcGlzeWdJX3FFV2xDdnNZbDViazY2MkdjTHRTWHlYWU81YXFBTmQxeWxxVnBoNlJwcFJ5OEplUkFyZTM3dllpU0hWU2lJLW1jclJWbTNNTVRrV1dVblE5VlZnaW0wM1gxQXZBbXhuSGdtVWRDWWJTOA?oc=5",
+   "title": "체온 모니터링 시스템 시장 2035년 전망: 연속 모니터링이 성장 견인 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnlhSVNuZVNDc2xrUEJkVEFueDhxbzRQdkx5UjhteXBrcFpoWWE4SGJfelhwVVVlMEhrWnVnNEJnc1pIVGVLenJvU0MzdkNsVU4wSGk0QVFXWjJEenNWdW9YUENrSXlhZV9rY3VhdnlmX21kNjgwekpBUEY3emdhV1FxS2gwcE1wLVA2U09ycV85bll1cmNGT0FvNjl3ZU1MMlVrVlhSN1lHTm1QOUlROWk1RHVvSjA0M181VXhYVkFWSVpyNnYw?oc=5",
    "source": "IndexBox",
-   "date": "2026-12-11T10:41:16Z",
-   "id": "a6e83e36eaae",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "date": "2026-12-12T10:31:07Z",
+   "id": "f16bf03ece85",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "UK employers expect a bit less pressure on pay, BoE survey shows",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDNJUVZpWWp3Yll0SlVPOUlwb29QYmE5bU45OWlCdjF2c1A2ZUtUcUJQQU11VnczalFZX0NZanBRbHRscXFpTmJ2V3d1RktZdnpsay1NejVQdDIzVkRQNmh0UndIcDRxRkRHQ0VPdzNMaXRSWUxoelY3ZkhKVFVPVzBWbGl3V2FzMDVtNFJrNGo4c3VuNjdR?oc=5",
-   "source": "WHTC",
-   "date": "2026-12-11T10:16:00Z",
-   "id": "4dc5f980b205",
+   "title": "Temperature Monitoring Systems Market To 2035: Continuous Monitoring Drives Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWElPWTVJYUozVUtGcUpzRnYzTmFUM25rVm13Nk9lWDhNNkx3dnpYRGJYcVBxZFJYSjc5M0h0cG5ZR1RtRkVxQ045LV9hQ0pvOUIwOFo3alBDWnFMVjRlM2NreEEyZ0pFTFREaV9nd18yWlRBc2lsSUlhWnF0OE9tVUo4cmNod3RJN1k3RGtpREQzVjE3UjNqWWVvaG1PM2tZUVl4bEtHS2M2NHBMcTdSa0J1bzJiejh3U29yQ0dqTk92M0k?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T10:31:07Z",
+   "id": "7551ba9fd9c4",
    "cat": "inst",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Beyond the conveyor: How automation connects packaging lines to the warehouse",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWdoUHdNNzNVS2tPQnA0T1FzckI2VlBNWFNiQmd4VTREOXZOZXJsa3p3cUwxWDZuaVFwdVhuVW1XZjZ3d3Y5eEhFV0cza01tRXBsV1J0cXdtWVlJUUJzU1huWkpGdTNUdTNCbkE1TnM4NkNoVVluWjBfdzQtaHNfdWotNjRwUlY0anBUS3djd1F5LVdleUx4T3FTR0xqV1BpVElNbHBmWEd0SW5wNmg2TA?oc=5",
-   "source": "Design World",
-   "date": "2026-12-11T09:54:17Z",
-   "id": "adfe602096d6",
+   "title": "Flame Retardant Masterbatches Market To 2035: Electronics Safety Mandates Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1ZYV2hXLU1XTkJoNlozNHZBMDJPS1lnX21UZm0tQVA3LUNxWFNpMjRTSnc5QjlDUUhISjdoVHYxWTFFelZwcUE1UjFTaUttQkRKZHp3bllyYWh4X2FxZzhDU2lRelhrdDJoc2MtTHNKNldEV3dXdWY5VHJnVU9iTjZrcmVUVFRSbjBCYzFOQ1BmMG5tVUFxOVowS01nNEJXMWU2aEFac2lmQVNBd1dvTXpVWDl5OURzNEhjSWFRUGIyajI2?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T10:01:07Z",
+   "id": "0a6cacb08d67",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Salto Secure Development Lifecycle Achieves IEC 62443-4-1 Certification",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PU0dfTUJxUmpsT0NjbVdxNzcwT3B0R01oYUR6OVBPN2x4TXBnUk5UZEVEeG5DMlo1VklNaW5pWk9qdVVLa2xObTJHZUtTcXJRcG1jczg3NFhudFVjc1RnSTBqWlRaYW9nLXhybi03Q2MyWWE5U1RNVHIzMk0?oc=5",
+   "title": "Fineotex's US arm CrudeChem expands Baker Hughes ties via capacity boost",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWo1RHI1UDZxSldqMld1aU9MQjFXZ1FUeFJXN3ZlYmFwdTJfQjdoQ2FEc0Y4UHRtSGRCV3pBcWdDbWpJQXMyYXlDOHIzRmh3eHQwNmJkWHhjWHVFOVZjSFE5V3owQkItZ0VEUUp0endRZWZ6UEdGOUlUc2xkRWVERkZpSFBQaElwYWlrYkxGUll0cDB2dloxX0lxN3c5UmhyelA3NnJnV0JKTFhsb25kUmRZNC10Yjlkd0ZaLTNJSHM?oc=5",
+   "source": "scanx.trade",
+   "date": "2026-12-12T08:38:57Z",
+   "id": "af8ff54f3aba",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Three Dyes Changed Color in Lab Tests of Iron-Containing Water",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNblhTaVFuTE9mYUsyMzhweHEwVE1oSzh0b0hnaUpUMjlwa0RCYkdVLW16SHlXTVhncUY4bEVKWkxpT3NjYVg5TWg0M2FBanJJWmdkRG9NSnFnNllFdDNZbjhCcFVCa20wTl9hZ3pGX0dseHlfQTlrVXJYMkh5VVVncmZzeEI5S0ZNRElOMlE2aFM?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-12T07:48:51Z",
+   "id": "cee111a8a963",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "From Quality Checks to Predictive Manufacturing: How Advanced Measurement Technologies Are Transforming Industrial Processes",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV3RlLUVnaEI5aTRJNWtPczBCZW5nOE91NkpjTjh4aEJwS0JQU0xUYlJnSnJPVjNLeEhieGNCNkZDMVA4NV84S3NqUlJwTzI5SmlvUi1EQ3J6RU85OHVkTTFXcW9BeUViU3ZwNEpST3FBelNMdUczdUs4ZTRFX3dfb2wzR094a08zRG9lSld3UXNiZUh3Y2tUNm9JcGJSQk53Tmp0UU13QVZaN2dFWDBVNVlrSHV2emNlZnV5V3JUTDBCX0tKQnhNX0hfQkptU2xUSTd6M01FcU9VMjQxNndNdmNrUDFZWHp5UmJVZlJzLThPSnd6alE?oc=5",
+   "source": "Machine Maker",
+   "date": "2026-12-12T06:53:22Z",
+   "id": "8770a38140d7",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "[더벨]에쓰씨엔지니어링, 셀론텍 매각…성장 재원 510억 '확보'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04Qm4yb2pPTzZiNXNrWFdWdjdiMVk2WjlDcTVwSHUxZDRtcDZPSXBVVVJuR1dwWmtRUS12N3NxZDR5RFdmaGpmS1Q4MllvaE5VYWRYWjNCelRfYzRybUQwMjkxSER1S1BI0gFuQVVfeXFMUG5hbERmVTdOZlp0dFVkcjJ6YnBJbnJONWhEYnI0eF8zVTJiaDNGQ3V6ZXhmN3dpdHVWc050bU5NbTU3eWFaSmlsNDhPYldvT3lEQmE5RmRmNDBNZzJxZFFkQzRfU3QyYmlvVUN1RkE?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-12T06:04:39Z",
+   "id": "5721241f70e5",
+   "cat": "rie",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "NLGI Grade Greases Market To 2035: Electronics and Semiconductor Demand Drives Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEdUVldPR1NoWFZlTXBEYXRGcW9wMDlWUmV5Z0pNZEkwdlBvQUU1MzlaclZ2Q210NEJpaXBpeXFVZUtVSlduaEpfZEdmZHFOWkF5LUtkeDFJU1RhM1pjdWpOb20wbV9mc2ZUMC16UGJ3V2JWaW5zYnJVV1Nab1lXeWtmdHhiTUxwOElyc0FxdjVHWTBqd2hHWE82S1BNdnU4UWxSVjRKX2luM2J3T0hMZFIwMlZSQVpnUmtYX0JrcGRRSjFKRGk0cFJnOHN6NFMwS1lCSDNrWDlqZkpYaEE?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T05:41:11Z",
+   "id": "f4c9cab9df33",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "TDK Puts $635M Into TMR Sensors for Robots, Data Centers",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGg2LUlkUWh1UHRhVjE0TU8waG9DZ0R2dXRSdjBIdkJpVkd1V3JMNkR4ejFja1VkWUtuMEFVOFRHZFlSQ2M1bjY5eWxzNTVoZmZnRWptdnRtcWJvbXNEVjNVd2RSeWt1bXEzcXBnQkRaQ2p4dWZjU214SjVwdlNZUUpURHFGTU1RcXRPVE5R?oc=5",
+   "source": "shattered.io",
+   "date": "2026-12-12T05:39:37Z",
+   "id": "8265020171de",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Contact Cleaner Market To 2035: EV and Electronics Demand to Accelerate Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGFfNjg5ZUhkdTVlb19KVGhsQjdOb1FwUDZxWHR1RVBaSkV5cGhWV2s3YUJwZ1M1NUFXblg4U296ZE5UWklZNGowY2hPQVZsR2JCTDVfU1czWHpzem1mUXZneUV6WUxOYV9DY3NqSVlKaWVTaWlETFRvRndHUFQtb0loVGVPMkJmbUhvS2wyUE9TSTlacHlPZ19DenFGMkEzMjNPZEJaeEszQ094RDhEYVdXZ056NzhZSUFrXzluYUtscjJlMV81UmhvWUI0c2psdklUQmE4NGw0VGVzNUpB?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T05:36:25Z",
+   "id": "1acff92cd79c",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Primer: Lennox International (LII US) - Dec 2026",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHpQZjJvNUJ5SnVaUTZOZkxIT1FGWEdpUW54QVoxV3RnbjF6Skw3eDhSdWM1eG45Y1F3YkRVOW9rOHd1SzQ2eENMRUI0V2VYbGlaTm9mZGtqYnlFT0M5djdDOXJBZE1oUFdEdW9xT0ItZmx4ZXN3NVJ5MDgwMk93ZUJlR3k3QQ?oc=5",
+   "source": "Smartkarma",
+   "date": "2026-12-12T05:01:44Z",
+   "id": "a02fd7d436cb",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Industrial Checkweighers Market To 2035: Food Safety Compliance and Automation Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM09EQWpXZ3I0ZjNpQVU3cDZ0QlJ5bU9ZRG5lSUdUeDVRY1FPaENNcnJLM3FJQzg5bXczejM3THNxb1FlZktaMnN0WERyUkZudE1zaWMxTU9vSjdhQy0wdmlJUzVmbWoyMU1oOGZFcThaTzVhRXRjUzZyTzRRWXJlRjBIcXFQSWRlbXM3Ti1zVGJxNFJHU2gyeEdEaURuRngydjBIUVpONDJqcGNBVnVUOWxRWUs1MFlJdWw1WkVEb0RNZVV0NVZwdkhPSnF3Zw?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:56:06Z",
+   "id": "1b90c9c1b221",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "차압 유량 센서 시장 2035년 전망: 상하수도 인프라와 자동화가 성장 견인 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUlZZenFUajYwNFdrcHV4NVVZVkZIeDZ2bmFQc1JjNDFqSWMzMVdRV1hSYnVES1dQSzZXZWpYWXlCYmExZzBVbUMyd0taZkdJSXh3TlhTWWV3a052b3J2VWZlWWNwd3FManFWaTdLREgzOVNSeHoyUXl4eTE0aDB4WTRpb09XZ2JJcjV5SEVPSllfMkFBb2dOTXBIbkxqc3Z2Z09BSElsb1B6eUkzdTJwQmVmb25Ha05uS2tOOWphR09NWEQxRWNScl9hUmpxQWVnMEZUOHU3UllKanZQZVBHSFFR?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:31:29Z",
+   "id": "f309e260d845",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Differential Pressure Flow Sensors Market Forecast to 2035, Driven by Water Infrastructure and Industrial Automation",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQU5hQnFWTm9TZ3paaHp3TmM4NDdtNXhCaGpYVEFxck84MVJLaDNTbnJuanlRSW5selk1ejhhQ1c0REFmYUxfaU5nZUNBc1JybUEyNmJocG9POFRlZy1QdWZXc25SMGZpdnlyajRXajQxNzRub0ctYkN6MzZ4VGFYM1pPSFB2T0VOZThxaHltWmpOenFPelFxdXFXREJKSWNGd2JoM0Nrdi1LSE9VMGw2R3JuRHRLb1YxeHRNQVRSdy13Ym1aS054em1YWDlBVnpNZEdNVDJiQmtwX1czOVE?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:31:29Z",
+   "id": "5bcae164e43f",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Inductive Sensors Market To 2035: Factory Automation and Iiot Integration Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdjdyYk80c2JoUmlSTkpSZURWQTN1NFRTSkw2TWM3c19PbUhoY1N6djRmbVM5T1dXU0lBeER2VXZRc2RWNTdUMVFCR2hmcS1LZmZ0dWJmV2tzU0JkdWg4NEx1a0dKT3hZY3Frc1loQlJVWkYteXVOeWYxNFZ1ZnBRdVZOTXY0UDRoMDB4ekVjektCS0hveHRpZ3hwSmtwWi16ZnZlN2pYd0NQVEpKeHY0YlJINkJzVU05ZU8ydE16NmFmQQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:26:08Z",
+   "id": "a2dcad92367d",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "유도형 센서 시장 2035년 전망: 공장 자동화와 산업용 사물인터넷 연동이 성장 견인",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRacnRyN2k4a29nZjRoMWg0QXlla2VOUE4ycWpQZEZVMHg0Q3IxWmZIMlZPaXplZUxfQjd6QVgxd0hFQnpYWVJrMW9kcmxBek5qMlFRTXFzUEtCWWpmZ2NmSllvVEpSaXJzc0pGV003ZTFldWNCTlpSWDk4VVBlcTNNVUduOTJLY3JZX3lYbzlxT1h0WFlYMkFLYlIyckRlY0NRUlRINkdWTUlJc0dwVmpHVFJRQVFBOU55V2VTN1VwYVlVTHc?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:26:08Z",
+   "id": "483e17423f10",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Inductive Sensors Market To 2035: Factory Automation and Iiot Integration Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdjdyYk80c2JoUmlSTkpSZURWQTN1NFRTSkw2TWM3c19PbUhoY1N6djRmbVM5T1dXU0lBeER2VXZRc2RWNTdUMVFCR2hmcS1LZmZ0dWJmV2tzU0JkdWg4NEx1a0dKT3hZY3Frc1loQlJVWkYteXVOeWYxNFZ1ZnBRdVZOTXY0UDRoMDB4ekVjektCS0hveHRpZ3hwSmtwWi16ZnZlN2pYd0NQVEpKeHY0YlJINkJzVU05ZU8ydE16NmFmQQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:26:08Z",
+   "id": "9d90f4f542e2",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Stack Gas Samplers Market To 2035: Regulatory Compliance and CEMS Demand Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ21GeEFqamIzOTFFS2hkUDYzMWR2ZEhDZnRWN3VUTjh1VFZPUXltSjlnc1FOaFliX0pkRm1zQm5oWWlWU0ZPWDVWWTlzbm1SUFNKZnlHZHBoZmM3M19wTGFZM0dybUNQaVhaQzg1ekc3UGxLWERicy1jTFc3ZmllVmVPYWpDZ0FXWGk3R0pMOFN2UWRHZ0VqWk9qcTNZU3lLeHhybXc4T0w3eUZ2UUduZ2VUbk0xLU85X3lDN25HakE4U2lk?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T04:21:36Z",
+   "id": "a656eee091f3",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Korean Researchers Develop Printed Tactile Sensor That Reads Shape and Temperature at Once",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTFpKd29JaWhrMGwxTFhRSVhXcl9jejhVaGhfSDJkUHJsS2VadHR5NS1wYi1vUUFLbkxaS1Zvd1pfQ3BCUmRCRFJWcjhfemNxQXFpal9yQWpaa3Q1MmxQMTVxN05oVUpXMjFqTlBGMGR3TmE2YnUwaV80eHZ3aE1FOHZ1UFdjbU5kSHNEM25NQQ?oc=5",
    "source": "Wisevoter",
-   "date": "2026-12-11T09:26:00Z",
-   "id": "c8202b79d16a",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Next-gen HVDC cables get ready for validation in EasyDC-FOS",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVhobWhTOUVZQTloVnN3c0lVZWJoT2V4Sm1MSThYZjNmUHZUZmRsaUhwRHQwbVg5V1VlNjJQcUgzV2VNMllxM0lZMFN4bGtIc1J2azlnV3lpVC1UNDJrRHk4OWhwYWRlRTRqVC0tWXkxMFA3R1cwbkptb0FaY2d2SlVQbGZCeV9NVmNkclFWZ1c1cFJFalE?oc=5",
-   "source": "Enlit World",
-   "date": "2026-12-11T09:19:16Z",
-   "id": "ee20f66bed5b",
+   "date": "2026-12-12T04:05:00Z",
+   "id": "93fe47c2b51c",
    "cat": "inst",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Unveiling the secrets of the 152 mm self-propelled artillery produced by Viettel.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0pYemo5eU93U0RZZE8yeHlvc25JQ3J3TFp5OW1KRU53ZG5WWEpNZE5acUpRbmFCelFDemVrM3Z2N29fSUVaQk84UmF2MWl2NWZTUG1XTERRVExybWhGOG9WR2EyZHF3LTNuYTRoMTR6YW1JUUo3Mm52bFA4ZGY5eWtpSGlQRXM1?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-11T09:18:43Z",
-   "id": "ab61fedb3e7d",
+   "title": "Censys Validates TURNTAG Attack Data Against Internet Scans and Finds PLC Exposure Declining",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DOFFDcllYZm1TVmxmRnAxRS1Yd3BIcXJ1Y1pjMDFWeHVJRGRUeE9YQ05DazFITlpYcHU0?oc=5",
+   "source": "Howl.Link",
+   "date": "2026-12-12T03:29:48Z",
+   "id": "0c8a2557881d",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Distributed Control Systems Market to Reach USD 38.37 Billion",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm4tMUk3RFlLamhOU1JQQzNYV0t5ZEhpdV80ME15V1c0QnhQanZWMGFKZ3FpSjRIRHk3S3g5VWhEUTRNQkZ1OWN1TlZ0LVVieWFVdkNMSDZ0UFVnZFB1ZnRJLWl1QS1lc0xyeG91a213UDZLZ1QtZ0pRbUxTVXJkbWNoODE3RDVSbHdZeGdyay1XQ2VaV2JBREd2WWM5dw?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-11T09:05:44Z",
-   "id": "850fb79cd4ac",
+   "title": "Packaging line flexibility: AI, changeovers and robotics",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWp5dUFfOUNrMmN6WUVxMnp1djA2RG02MnlUMnF2VENUcXVIMHBuTDA4VVhoRnI5Qk13Vzh5SUROMVAxdGx5aENlcTVOTjJ1bWtxRm1DRDQyQTN5a1F3N1RIX1JmamdJNnZuYzZJR3k4X29aQzYtVTdCYUlBNXI3aFVvT2ViSU9PdkVYRlVKczRYREZNM0E?oc=5",
+   "source": "Design World",
+   "date": "2026-12-12T03:01:36Z",
+   "id": "0a130498c31b",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Soft robotic skin with a graphene-based temperature layer senses shape and heat at once",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHUyNWk2Zk5TM0luM1FmbVU3cldYeC1oT1pXQ0xHWHZSTXhUSUlDal9sOHExVGhaZTFNN3JKekVaZUg5aGVnc3JvaGo2WjdIQ1FNWXEyRnR5TzRSWmw2MUlNUkdTWGp2UElSUHpNVmVDRVlkNmhoTVotbDFlYkRSSVUtbUdmcmMxbjBwSjIxNVF4UENQdFNJODEzZlNtZUtxVUthYVZuS0lSems?oc=5",
+   "source": "Graphene-Info",
+   "date": "2026-12-12T03:00:00Z",
+   "id": "afb06406d31d",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "한국네트웍스, 한국IBM 컨설팅과 AI 기반 IT서비스 MOU 체결",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENk9EZVpuTVV3MzYtRlZ2UE9LZ2xJM0FDYjE1U1RjckZOQ2FvRFltdURvSEJJZ21vSEV6MGJxTW5ZdnRXSm1HaTRQMkNhZHpzRkFyUDZ4ZzJtWTlrc0prMkpkUkE0WGNPY1RMakVYTnLSAXRBVV95cUxOcmlQM1AtUEZJbXREV0NlS0dIRWIzc2FFRmJNUmo0c2lqV2R3cGNvbzd4RjFfOWJHYUVPZ2dFaFBjVXpWYkNwZnliNkt2dmxLUFUxb1M2N0diMC1obGNiRWNDZU1SR01FTnN4VHJCSGJHR1VfTg?oc=5",
+   "source": "이뉴스투데이",
+   "date": "2026-12-12T02:49:45Z",
+   "id": "5fdee09bf888",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Naked Mole-Rats Show a Broader Cellular Response to Cold",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWZDYjFzMkRBTVFYWjNpX1hQY1VEWEdZM3FIN0tNaEhEa1BXVXR5cTFHY0o1S1p0SWpIb0hRdTVxTDFtdjduSm1oUGVPZnpFS0dHUGNzYk5oS1BvVzF6X3NfdHNxV3JOWnVuNm4yS0RhRUw4c1k1STlXc3Y2T3RmVWhubW9COVl6?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-12T02:28:42Z",
+   "id": "512cde4a02c3",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Festo extends remote I/O across machine zones with new end plates",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnVINHNtMHFJQ1NWWXJzcHJjcTM1anBKaUVhZE83S3J1X1R3UW1JNlNBcW00OGdYVTA2MFdkdlc3WXBCU2NWOVBxTWphUm5mSFY0M1J2RUUwdkVPVENGY1ZoYlgwVm93WGloaDhqSXY0dWxGUHNzN21CTU9lVXcxUzJldFJmTGJYekhaRXJDa1d3VU91QlE5S05Bb3VEN3BuTXc?oc=5",
+   "source": "Design World",
+   "date": "2026-12-12T02:12:08Z",
+   "id": "e75a2576165a",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "대한민국 밀폐형 압력 센서 시장: 규모, 동향 및 2035까지의 예측",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSDNrcTg5cERDZjdDMjAxS1Y1VHVQdUJ3UW1iaDVkU0tNSm1HbUd0MUg0eldaQ051Y2dOd3lBb2ZpanpWcDlLbE93dDhab0x1WnVaTnVVaEZDaFZlTkJnOHhtU1I0M2FtZmNWaF9IS09FOTRoeUItaDNrUWNFSjJ6RHdSZW5KQ01QLW5oS015YnBzSjRmVm5Bbks5TjFMUGM3dGw4VmxmU05WMXBDUTJZODRiZzNZSmRONDE0?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-12T02:11:45Z",
+   "id": "b66b91faa29f",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "2035년 온도 프로브 시장 전망: 산업용 사물인터넷과 예지 정비가 이끄는 성장 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGdXX1NNNkVSZGdWa2tBa001RkNBNC1iOGhPRHN5NGVrVDlsWm4yU2Y0OHNXUVhrNzRmWjV5NXJ3T3p4T0lwSGEyU1JGVjQyU2VVbU9veHVDbE0wdXhhclZYZjFsSGNuNjJ0M0hMbFFacUh0anJHU09FSGdEd3h6cGhZeXpmT0dlZ01HakF5dHlTc0NQMVZsakxacm9va295SDkzOFg4UTlrel9GOWlrS05IMkMzcHhqY1FTQ0xnMl90M0h2YlltU1pYTUhNY0VkelE?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T23:46:25Z",
+   "id": "f715b3cb4ffd",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Temperature Probes Market To 2035: Growth Driven by Iiot and Predictive Maintenance - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlBFQ2xZR0VtOGU4ZG5yZ0loSnlzTF9UZnVqRTVqX3Z3bllQR0dkRS1LWkZ1UXoxdmEtWjAyeUM2akJQTFZzYXhteHJ3aXdmYlI3bVVKQko0VXUwRGNZZHZqQUU2cE02TXV4LTU4NDlNQlI5SXhlR0o2OVJYZWs5ZF9BS0xGdjhrYkZZSFBqdEdaY1MzSGZsQlFFWlFvTTlQSi1LQkN3R0U4SlpWdzd5LWQ3WXA5R1hxbm9Eb0ZDZkFiOVBuS2pzTzB4cHRUZw?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T23:46:25Z",
+   "id": "42692ff3d19b",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Temperature Probes Market To 2035: Growth Driven by Iiot and Predictive Maintenance - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlBFQ2xZR0VtOGU4ZG5yZ0loSnlzTF9UZnVqRTVqX3Z3bllQR0dkRS1LWkZ1UXoxdmEtWjAyeUM2akJQTFZzYXhteHJ3aXdmYlI3bVVKQko0VXUwRGNZZHZqQUU2cE02TXV4LTU4NDlNQlI5SXhlR0o2OVJYZWs5ZF9BS0xGdjhrYkZZSFBqdEdaY1MzSGZsQlFFWlFvTTlQSi1LQkN3R0U4SlpWdzd5LWQ3WXA5R1hxbm9Eb0ZDZkFiOVBuS2pzTzB4cHRUZw?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T23:46:25Z",
+   "id": "6df0ae213935",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Actuator Market Size, Forecasts Report 2026-2035",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxdFFpSS1TelFFQjVFMmtVTGtPY3A2cERPVGp4eThoNnlZWExBazZ0SEppaHBaTUpENlJ6bDA5djRzUlNaTTJ3SnhWcjFqQkd5eGh2LXFmcWYwNlktMDIxRXRKSzJnaDVqeFJmZw?oc=5",
+   "source": "Global Market Insights",
+   "date": "2026-12-11T23:43:45Z",
+   "id": "9e5a8581a531",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Preaction Pumps Market To 2035: Data Center Demand Fuels Expansion - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUxocURjalllR3B5bEtwOVdVNmF0b3pzMGxKbzd2TExPbzV3NjNUby1NY195d25aQ2JPN1NncUlJc3dUU1VnNUxkMkJmTjVZSExHM2dZM1ZrZ0NHbjZGSU9ORUdSWDM5NEI1QjA5MzdSZG1wbTVrVWthZ3ZIdkJQRWpjbkV2VTFKM1drR1JrYkNQYWRZc2VkM1V1b0YwRERMRnlVNWhfY05HcnN5bDdyQm9XZ1o?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T23:26:23Z",
+   "id": "d34e27ceedc9",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Tiger Data builds Postgres-based platform for industrial telemetry and energy monitoring",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFdhWE92dGV2b0N5aEN5akVvbXN2N3pwWFRvQ0MweVZTTnVPWWNwZnlUeVdJbVJ4amZUSVBhdTJTb1ZsWlpxWEFwNlB0YVZMRjdDMjZuS3o3RTVoUVZ4OEdxRHdKUVZHM3gxNVFSM0NfbWRBOHMwZUhNX0gxQjMxZUhUaEdNRmtseEpfeEVJRHpRVjNiVTFsZnBlaF9DWVdQdlVHdU8tT3ZNdzVaRXVDdHJnR0R6c2tC?oc=5",
+   "source": "news.lavx.hu",
+   "date": "2026-12-11T22:09:01Z",
+   "id": "f6ed28c8df8e",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "TE Connectivity PLC stock outperforms competitors on strong trading day",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVVOYldMVndiZWRBVHBUX3B0ZVc2c25uOWpoTmpCdkFFcVNvUWMzOFRvUzBWb09PWGpidjF1OHhidk0tUlZIclc0VzdWTGM3TDVvVFhST1otOWxWQ2FXa0NxZ2h0TFVQcjkzVGVrMHl3Si14LW1SVndaelVKdUs0eEF1MDlZeGEtaG9SLVZxT1U3UHRKdmFUbXlnVlVzQmNDOVVaU2U0R0FKaWd2RVRDTTNQemc0Nmpuc1ZzWlAwLWNqWVFPWUFFQUtnSmRxZWJLZjJLQndMOGg5c3dkWHlLRHhSNA?oc=5",
+   "source": "MarketWatch",
+   "date": "2026-12-11T21:47:00Z",
+   "id": "d61edeba7e54",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Morgan Stanley (NYSE:MS) Sees Exit Pressure Ease At Its Big Private Credit Fund",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWS1nQmNEZmlPYVBmclpvbHRmNlhkTkUwd1ZQRWJCZ0ZUZWdVRFlBYmhvSml2eXh5WFZWeUdEN3FoN0RUM2RKamFWcUN5YXZYb3V1bF9ZdFZKME56WktLMWRZeU9lSlcyOHEzN2FDRGRqLXAwUmVtSmhjSlR4RGo5aUJIMkFVLS0tWldZNzloX1FlNmJxMmZWa1FHdlJlY3h2dVU2UUhiaERrUjBvY0NlQklFOWRVdjhGTGhyWnJn?oc=5",
+   "source": "Kalkine Media",
+   "date": "2026-12-11T21:30:00Z",
+   "id": "fa48c4815a4a",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "CNC 라우팅 머신 시장 2035년 전망: 항공우주 복합소재와 자동화가 성장 견인 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjktRVplNFhSX2tiODFLWjZDQ0dUUU1lQXhJLXE2RzdkLWQ4UlRUVGpTd0hodF9ZTURUTUJuVWxkQjg4cGlVMzk5TDVRUXVQMzUyWkk4RV9QdzQ2ekdjSllRdkpFSUUtMmFBdXA2VXRPd25ZbDM4QklXbFRVeHZrcTRTUlZWTUI0c1VSNHp1VEFlNTBVaEtFNkMxc0NDQ3RKVGZoaFpBZE5sWWt1NkhSSmRDT1FPdV9tNWpPTlI1dW1iNThfS054UWVzS0oxZ1J6Z1lhQ3dHVTlCbDA?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T21:16:04Z",
+   "id": "f702a8771b8c",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Tool Storage Warehouse Market To 2035: Automation and MRO Demand Drive Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUhEMEVJak9vb2J2cjVYNG5OdzhWdEdKUmNKaFdmcUVWa2VSRDQyVzlXZVJNZVUtLUJPblJSX0wyQU9sc2tUSXhfc0p6RGExcjRBWG8wR3d2d1RtbUhRcXgzTGNLa0w0MHB5SGtnX18tUHFhejQzcC1Jd2Y0SVVuU3pqTUwxWEVOSklTNWFteVdEV05GMGozWVhCR1AxeUZvVlNCVktDeEs0TXJZTmJmSGZnN1hIWlhSUUdyTXpVQ1o?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T21:11:05Z",
+   "id": "25ffcafa1969",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Hyundai And Kia Want Your Parked Car To Run Away When Another Car Catches Fire",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQUh6M2tTYmZ0MHJXbzRCWTRsN1ZuNW5JTV9scGdUUERYR2d3dUt4OWdLeUVvbnpsejZyc1FEdm1nRkRkRDlsZlI2OXB3Uks1UVQxQXpyTWQtTnZwcHhRZkNyTFZRMlNkR2JXZmdiMTlkZw?oc=5",
+   "source": "CarScoops",
+   "date": "2026-12-11T21:00:00Z",
+   "id": "3d9d3f7be750",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "“전기로 어두워지는 창문”…고층 빌딩 전기변색 유리 원리",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96ZVZVSklSUHRUWEZnRnNEaVNpSjFkdndTUXIwUTF5Yi1ZeVRMUTZVYUMzZ1JISVdQT3VLZDYyajVSOXcwakw3ZVlCTGd5cUpBVWtFQmRERGVhbUlfamFKbHhfd05Qdw?oc=5",
+   "source": "비건뉴스",
+   "date": "2026-12-11T20:55:36Z",
+   "id": "663b5d45ae5d",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "위성은 해류 경계의 온도 차를 읽는다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kZURvUDZLM3pwYUd5M2pncmo1c1dmLVFWdS0wd1d2OG1ab2ItbzNGTnprWXE5OElZaFJCVTNnN3U5YjhKQ2hfZk5tb0pWTzJMMVBtbC1mT2hTTklHaEhwZGsxaGtKdw?oc=5",
+   "source": "비건뉴스",
+   "date": "2026-12-11T19:32:41Z",
+   "id": "6e43726e7798",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "This fitness tracker dares you to keep your phone in your pocket",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWDJ5NE1xY2w0VkR1UXQ2LXE3MDd0dl81Q1gyZnZzajllZWlHdVN1d2VaUFIyVm1VY2JPRTBwTjc4dkxEYkp3aXJLV1l1SzA1VlNNQjYzNkFnWnpEbzl2WlMza3k?oc=5",
+   "source": "Pocket-lint",
+   "date": "2026-12-11T19:27:54Z",
+   "id": "9296266d1a2c",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnVWMmZCNEtrdVpEWkNIVE5meUp4cW1ac2VxQzZ1eFB0VEFlLUl0MVhIWmtmX0ZyNGt3U2VPNlZ6ak5sU0ZjRUpuV25oUlA1U0h5OUtkczF5VjFHSGFITk1JRVRmUUFaOV8tTkpCbjNvM1ItaUF0WHQ2VGgtaC11MHNMc04tUzlqTjVRU2swYmkzX1JsSS1v?oc=5",
+   "source": "9to5Mac",
+   "date": "2026-12-11T19:13:00Z",
+   "id": "c0dbd7100722",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "15 Best Tech Gifts for Plant Lovers to Supercharge Their Growing",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vdlE3WXdjMklDREI1LXlTZzdVNzktQzJoNkY4aWluX3dzcjRkQmJmblB6U3dtQnFNTEdmM1J4UC11Q0xsMnZ1WUh0MThnNjN0N3RsWE5oSUQ0TE5lbTlSUlFhN29zQk9NN0VnMA?oc=5",
+   "source": "CNET",
+   "date": "2026-12-11T19:10:39Z",
+   "id": "838b1b440afa",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Apple expands Apple Home Collection with LG Smart Thermostat, Floodlight Cam, and Temperature Sensor",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZnExX0stUmhjVk9POUZlUy1UcWJzdm1IV3RsdzUyS0JGb29OWGFWNmpsRHJoRXVnSjJhODVFYmpOdXFWRFIxb2xoZVhYb2tiUGs5bmxSQmkyVjFSZC1nWXJmX0Fnc2JJT2xEdm45OFNqMG1XeVV6YUhCT0JFNy1uNngzQjlScGdpN2FsYnlONWZpckJZU1c5YTVwbkVaeklFNG9RUjQyeFdRX2UxdFY2RDR0RmxPaE1CQ3daei1YVDBKcGhDWDNtZmZPQXFGempD0gHWAUFVX3lxTE1LWU8wWVR0QUQ0Wl93YmxSaUxXM0VoV3Q3M3VnYVE0eGJmUVdocHJaVjJWVXV1ekFoUUM1X2xuWUdEdXNqNFdtR2dvNEhLb3F5UnVGQWVwbkNxb2J6TEVMZG9vVXFtOVRoSlRsUVR4SW93LWZub0luS0ZiR0xJRDhSem5UYjltLVhzaVBjd3RWOGZmS1JNd21oa3QtTzNWelV4ZE40dG1ZVnFPMWltODNQNUtiUDB4T3prVzItMkNTUTZGaklIOW85SlNNU3daYy1RU2pEbkE?oc=5",
+   "source": "MacDailyNews",
+   "date": "2026-12-11T18:05:30Z",
+   "id": "25d53ed7e8b9",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "A Silverado Duramax Threw an Emissions Warning at 50,400 Miles—Then a $1,030 Quote",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVNsVWZYSjZ0MXRZbUV2bGJqQWItdlR3RG85X1RubzViSXNxUVhkbU5jdFF1b09sVVVJaE5kbFJzS2JmX3JOTWthQ2xtbkI1Z1JjMkpfNHpZRDZfYnQ1UldseFBta1ByWnZDXzNVdTBwYzl6bU9yMlk4QkhEcEU3ajBnWjNfN2VEeHY2TGpxbkJGUEh2YWU3aWYxSWF4UHloaWFfektXUGVHQjlYUUE?oc=5",
+   "source": "MotorBiscuit",
+   "date": "2026-12-11T17:47:52Z",
+   "id": "a1c06e1b1140",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Vittoria Says 32\" Wheels Could Be 9 Watts Faster With 12% More Cornering Grip",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3NkYURzV0EyS2ZnMllHMlFQV2doMHo4R3AzVjRZZjZLUzlwT2NXdFRtYWxRS25wRUppaVpPMG5KWWZ0TVlaY1lhMU9VcjhkeTU1aGNWV2xkOGRFODRkZFcyazNnQWNtdmxUdTlMMm90aldsdG12ZEF5TXZJNW13bWtBemFYVmU4UG9FT19EZ3g2UVRKZUJ0NWVudzVpNHpRamlJMFpRSjVBWGp2Q1Fj?oc=5",
+   "source": "Pinkbike",
+   "date": "2026-12-11T17:41:21Z",
+   "id": "0b6f7ffef6d4",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Understanding every layer of the greenhouse environment",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWZjbkQwcTg1NURmZncxeEphMmNFUHZkOGZrMmExT0RLVUt2LTUyUjN1MzlkZ1Nua1ZyZVVZb0tramk4cHc2YUpIU3RGaVdoQTJXR3hlYlN3WTF4V2R2WDFnZ2N4TlJaQTBrS3FQZU4zOWFiS1RUeE5GY2hZMlBvRkpGVlpVbmR5YUY3a1lzYVhTRmFTQTN2YVA3cmloOVow?oc=5",
+   "source": "Hortidaily",
+   "date": "2026-12-11T17:02:57Z",
+   "id": "a4a96164269f",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Chinese Automakers Busy Going Global, Foreign Tier 1s Busy Finding New Entry Points",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeUUwQ0MzZk5NTTB5Y2gzYThKcU0tY3Z1WWJhZUsyWUQyNWktSmNVa0NtZ0pPaVhfOHplcTlVMmI4Vlo2YnRPdGlPZzVoM0xaWk1yV0xLWkx0T2lnMURmYnJRb1NIQ2lObjlJZFBZdjlyWVRsNE5peTRpZFJQUUluRDlDMENiOU9OTHF6TXZrWTRhMVBHTmdTUW5OdmMtSlpjLUxDankwMmFYV1JtWjZGUDFTdk1wbTlRczFTeDc0T0tRNS1hZlh0dV9odUpMWjdZRjF6TUhiQm41U0Q4?oc=5",
+   "source": "Gasgoo",
+   "date": "2026-12-11T16:43:11Z",
+   "id": "fc8eafd61faf",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Army to install $3 million worth of mold-warning tools in 100 barracks",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wa1VmZzhrNTk5X0dNV2tjV19nM1MxSnhMV2ltZVp6Y3VYdXlyS1NQa2tMZzRlLXJuc0FlSy1aQWdId1hqczZ5eV9DbkwxaF9WWGI1VElVeGtzUV9kcU80TFJ3SlVqZw?oc=5",
+   "source": "Task & Purpose",
+   "date": "2026-12-11T16:37:44Z",
+   "id": "f7ab54ac6a10",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "Google Adds Swim Heart Rate Tracking and 12 New Sports to Fitbit Air",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WSkQxVzAyYktxakxONHRMX1JTLXB6c2ZLY1poMURIRWtiMFNNYVhfVFhQQnlGUXVUVW1iaHlXTGFWZTZjUjljMTFiWGhydmFQMjNlMU5fakhZZEhpc0dHQWxGUHJKVFFybnlWZ2pPVURZamktRWc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-11T16:05:00Z",
+   "id": "9bda89a55647",
+   "cat": "inst",
+   "region": "en",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "로크웰 오토메이션, 현대 제조업을 위한 고성능 비주얼라이제이션을 제공하는 PanelView Pro 출시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16eGNqRWpad0FJSnQ1Z1FmSjFtOC1QUmhGd2VneDNkMGZERlB1aUs5bm1RSmRNc21wcTJXa2V6ckRlMTZVSXBaLUdWMkIyRy1MQUVteE12dW9wOW5xdzdGRW9jQkIydG9mS3RSYQ?oc=5",
+   "source": "일간제주",
+   "date": "2026-12-11T15:55:42Z",
+   "id": "8413200c8075",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
+  },
+  {
+   "title": "대한민국 배양 챔버 시장: 규모, 동향 및 2035까지의 예측",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnU4blFKYWNTQ2U3OTR5cWtYTUpfMFZ2cnhsbXBIRkFnLUNVWkI1Y19oMEJkTnYyc1FqUDRaMjVhYk83dS1NdlNETkNoRWZVU0FwbWt6QUtWTGQwdHNCNTNDUFVnQVRCclNIMFVzVFBuUWFXMGFYaXFpOGZoWVMyaG1abUZSQkJLcDQ5Y0o5YTRSODhGdTVVanAzbDhEdDRrWHc2VENyNVhNSGF4TU5GZUVn?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11T13:58:51Z",
+   "id": "0170ffa6f247",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "현관 보안부터 냉난방까지…애플이 집 안에 눈 돌리는 이유",
@@ -103,86 +543,6 @@
    "id": "fe98342e68af",
    "cat": "inst",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Tobacco Drying Machines Plant Setup Cost 2027: Manufacturing",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkVYMFdOd2lqWFBDLWFueWFPSmczM2xucGxsOW12bE04NTA4UVF3NUp4dFZhQmhnYy02WlJubUwxT0Jfb2drekN4dkRyUmNwalFNeGlyREhIZHlaRWZacWozRGc0b3pxLWhqcUJ0TXJIRXpyYjZXbjV2VUFWbDY0SlZVdjFPM0djM0hiMmFjQ0JuNEhpMDFXMng3aw?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-11T08:49:09Z",
-   "id": "db10d8143331",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Yokogawa India Opens New Analyser System Integration Facility in Bengaluru",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjZ5RXBuc1gyN1V5eS1XNUpPUFVoSVNIQk1UdnZtSFJxeUhJQkdhOE9aVmNZdDVsd3ZJN2hTblQzaFFaSjlpN0RFTDROM2Z0RE5OQzBlN08zcGtmVG1rNnNsS1h4OGYwRUdMMlYwZElTc1djSlBXMEJWdFF0NDExUWYzYW0yWVZSLVMzelVkNmw1bHZsZHFwRDNwVFRldWhvTXN1QUpMcFR1ZUpa?oc=5",
-   "source": "Machine Maker",
-   "date": "2026-12-11T08:36:51Z",
-   "id": "d57ca1434d98",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Ba–Co Catalyst Leads Dry Ammonia Cracking Tests, but Water Cuts Its Edge",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSW5BY1FDNlFiRVZYSE5BVFA5ZmplUmVFa1c3UlFKX0tBdWtWREozYVNybzRBSDFFc05BWXp1ck51dnJtMUNvS0owRWZyTGxPQUhHOHdrclVjUHJYZG10d2dOSEphM1lQUFcyYXI1M3VoTDZORGVMQ0RzbVJKeTE4NlZUbHVrX0ZISVp5RXAyaVF2SXZLc2NHaGFlb2U?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-11T08:23:41Z",
-   "id": "4c91943c1306",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Major order for Black Country manufacturer - “gives us a substantial platform from which to grow our nuclear business”",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeDJtODdSalRZQjBxY2ZlZGwwNE1FRmR5cnZ6NHFpVng3RXdEakpUTWRORUpHZE8xX0w3TDdsWThhOENjUzJXTFhXdGs1YWxybnR5VWtUNlpvd3g2UXRwQWp5eHNjTURCTVFpUnpqay1XRHowcmp1ajdlZ19kUGQyTkxfb3lPNGE0OFVJRVBxeTlpMmZ5QThXYlgzbF9xSXpOM1hjZWV0VFV0VG1KclVnbWktck9ldlV6Zmt5UmJWdFEyVldqUldRc25PV0ptak1ERHloUnc4ZGlKd1hDV0NOT2hlSEJ6eW5VczNwb2pB?oc=5",
-   "source": "Insider Media Ltd",
-   "date": "2026-12-11T08:22:47Z",
-   "id": "eab0790cd729",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "BSCCO Superconductor’s Vortex Dynamics Imaged With Quantum Sensors",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3pQbkVQekxIbk1oa0ItQVhZSEhpNG1hNjhYZlpGak03MWpJdlNHLXVhal9ONE8xLXIwVGVZRWNEUDFVZURJQWhQbTR2eHM0dVRRNVBONlZaQzEzeHNiTFhLZUJBa2pxR1RqM2RPR3NrNllZZ05NVm9wUV9XYy1nMjlmMi1YbHdN?oc=5",
-   "source": "Quantum Zeitgeist",
-   "date": "2026-12-11T08:03:37Z",
-   "id": "b089358618f8",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Molecular Spins on Boron Nitride Hold Coherence Up to Room Temperature",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzl1bWU1eXo0VTdSMXZCR2N1VzMtalhYTm4wR0tabUxlci1YTUQ0TTZveWdUU0xXUF9EN0Ezb1hUajRscFJNQXJTUkxLb1FYTFhvRllIeVN3ZzNhdEhQZE5haE5TLTFTWnVFazlzNkNHOE83QllpazYxSTFCRi1IdTNIWDFNd0lKQUdPYmRHLTYySmp5Z0hWdk5kQQ?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-11T07:33:37Z",
-   "id": "f1f5d2c6ecb6",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Material Handling Equipment Market to Reach USD 504.3 Billion by 2036: According to Transparency Market Research",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa3JzcE8zQWRTLXRIR2NMdlJoRVVHdHp6MmV0b0pfNEYwMnFPelFLS3hWcmhjSU5EbDFrY1IzRjVvWjBseWthcnZXMjMwU0xJVWVlQ0NORDhYblhsVzRETk9PSmVKTVFacWRBbnVXR0tOZi1Lbko4bWNSWnVwRlFxa0RvaWV5czB2NDZmODRMZXJZbFJTakNLNnpqRjk1VUdwN2pJcWpBS0pXYl95NXZIempPbHpFNV9tMnFiMDVZQURDUEdWbTR5NmhCdU9waDA0R0lyZTZJaVFjVXYwS2pxa3VLN2FpVnFqckQ1YmhXSQ?oc=5",
-   "source": "EIN Presswire",
-   "date": "2026-12-11T07:33:00Z",
-   "id": "99b21116ef4e",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Sumit Lale appointed as Chief Information Security Officer at UltraTech Cement.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWNqT24wdTVPcDg3Y3JNcTZtVllVV0ZfLUdqbjQ2NS0wUWYxWUxiNDVzWGVJLTdqLU0zVHpXbGdKMFEyOGNxZzBHV3c3NzhybkxKcTNNQVNTeHhjeVV6TjN2NTZ1RjNaYUNRN1k5bzl3TGtBdVNMcEVBV0x6U1k3ZXFHQ2VieUF2TjJjWXIzMmFPY0VwcjJaRnUxY0JqUngzSGVDUnUxRnpQRkUxTFV6Tg?oc=5",
-   "source": "CXO Digitalpulse",
-   "date": "2026-12-11T07:25:03Z",
-   "id": "167b7409c683",
-   "cat": "auto",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -196,16 +556,6 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "Does NVIDIA AI Partnership Change The Bull Case For Rockwell Automation (ROK)?",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc25NQ3JMbTlRaEZmdDNDQ0RySUpXZVRkUUd6ejJnT0wxMk13c2ZpWmMxdFBNVFFjSzBBS1h1ckVheHlRSnAzXzMzN0E5OW1lblNIODJVLUdleWItLUZVUU9fc2ZPQW5PTGtBcnN0MnpQWHVUMHFydnhqR2otX19DN1hSSUtXM2RoZTFSV0szY0lkc002NzlfaHRkU2o0eTlLMmNSOURhTnJaWEZQUmpsYlE5N0VsX1VsYzNPNW5rRXBfX21WOW9UNl9pYVRnYU9qaHduWDZzTdIB3AFBVV95cUxNMHBQV3NpUWNBc3U0YnJweDhWOEI2bTRNaGNYX3k1bTJUcDFqbFlCZTVxU1F6ZF96WnE4RlpfVTNzN0VNSU9ZZ3N5ZTZNNmlSZFdGam9BMVZGaURVYUp6NEhMSHdDaVlUdk5QU2owVnFsbTZoRTRNbC12Z1ByOEdjX2FMU1c3X0lFNUsyNXg0SzN1TkxRZlM2dHVSVEc3NUlSbHZ1ay03TVF5ZjRqU0VaWTJnbnY4NkJLb2xxMUpEMDNPUGJfX1A4bGY0YnhKNlBlaW9wVjV5VE5lR3Iy?oc=5",
-   "source": "Simply Wall St",
-   "date": "2026-12-11T07:10:08Z",
-   "id": "60d114457daa",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
    "title": "에쓰씨엔지니어링, 자회사 셀론텍 지분 전량 510억원에 매각",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iWnhzMmt0WHNNTUdtZWNzSXFjZmpaVHJEUFJyNWI4bTZSWVY4Q2lzd0ZwXzgxSlA1MTFZRHk2dUNJRlR3SnpvcDF1UVp5NDRQck1HcVZnTFRNTnlF?oc=5",
    "source": "뉴스핌",
@@ -213,16 +563,6 @@
    "id": "990b9c238222",
    "cat": "rie",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEZGYkV5eHN5eGJDSW84azhzdEhZRHdKN1cxR3EyU24ya0d0Q0ctQm1ua0d4NWw5aTh1V0wzU3NKTC1rVmRzQ056NHRJZDc3aVBaU0tYU29QTHdZWVZvVVRZcUktbU9NUWRNMExaNG05T2hBRWxvdTJzVFNtTksxZGhPVkFuaUEyS2NtZzZmckNIVlA0SDQ2eXlBb2lQUVU?oc=5",
-   "source": "Caspian Post",
-   "date": "2026-12-11T06:40:46Z",
-   "id": "1e025a2f0dc4",
-   "cat": "auto",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -236,14 +576,14 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "GGG vs ROK",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ubW9nWm9rN1NmSHEzWENfZVY3UzEtNkg4OG9LSkJHbXZwRDk1Vi1OTXZtenBUT1owcnNXZFJ5eG9GUUtDQ0R1RWdSUXh3NUVCdlpJS0Q2cWg?oc=5",
-   "source": "Quantisnow",
-   "date": "2026-12-11T06:14:11Z",
-   "id": "0922e12599f6",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "title": "에쓰씨엔지니어링, 셀론텍 매각 계약",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdXdQYkRadEFGUF8zVGpNbVdoR1lCbXJCTVljZHNKU2ZEellnZkFYbjBnd0tvV3NBSzZicVp2ZTR4aVNyRDBjWnNNOXk1SC1yVlJaVDRqQmZ0Q3FMRi1sd3U1bkl0YmFCcXV1cA?oc=5",
+   "source": "한스경제",
+   "date": "2026-12-11T06:03:09Z",
+   "id": "bb5c1ab195c0",
+   "cat": "rie",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "에쓰씨엔지니어링, 셀론텍 지분 매각 결정…510억 규모",
@@ -253,16 +593,6 @@
    "id": "3c92c13d073a",
    "cat": "rie",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "A low-TCF SAW pressure sensor based on LN-on-insulator multilayer structure",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wUmVtTE9fVkVweGxYdWt4cW9TV0xjanJQU21PVThYMFJVT050YTZKVVczQWQ3TWYtZThtR2Z5czI3Z2JmQzg3UGVWRm5LaWdLSm42M1pKRGdlZUVnYlJN?oc=5",
-   "source": "Nature",
-   "date": "2026-12-11T05:54:50Z",
-   "id": "248a2f485261",
-   "cat": "inst",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -276,34 +606,34 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "How Does Your Car Know The Weather?",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZGFKWTFEYUlFYk52eHNNd1Bxa1ozd2pCS083VUdXRXMyNUNxRHJuTUVMRUdpdlFkOU5TTldWSW1RdFFKYnEtdzBGUkxraG9sM3lzbXZxZXRrdVZ2TXVBckFjN240Y29XVzdfYXkwUFg1YTdIM0RId3ZB?oc=5",
-   "source": "Motor1.com",
-   "date": "2026-12-11T05:33:08Z",
-   "id": "f4369d91289f",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "title": "툼스톤 슬롯 - 올인 토토 | 바카라 사이트 | 온라인 카지노",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmJTcFhseU1ueXM3QkE5WjhVXzlmU3FKaG1xdUI3NlhMUU5qaUFqX1FCTjVsRGhxdUxNS3JFaXRDSEhhTVNtdHJpQWNfNG50YlBiaFhyU2NIRkFhZFdxZ3BnckZtelJodnZPbDNTTmRtRUZxQUgwRUR4S0dNQUVLREhScElUcjlRRTVEekc4dEZZVlQ1NU1Idnl3TUU5OW9aUG1FMmtGbUliN3JNbnItbHhLMW42VEtvUFE?oc=5",
+   "source": "oquefazercuritiba.com.br",
+   "date": "2026-12-11T05:15:00Z",
+   "id": "bdff9c699c50",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "3 Japanese Automation Stocks For Labor Shortages and Rising Wages",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUTFQU0RLUzE2a1RNYmRlWTdvSnpFODdYLXBYcUxPckpJN0NRMHpSQlI2ZDZSdGRjVmdOMlRZNkV4WU1NTmxoZnhJT0JUYkxiX19BTFVrUzR1SjR2UkdpcXNZVi10TDRvY0kzR0NsbERuUEZuWjhLeW9UOFRkTjZCRFp2SXQwRjJkVTUxZU5GdmdndFROYnh0clNKbkhBWmxa?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-11T04:28:00Z",
-   "id": "e80b02823c58",
+   "title": "로크웰 오토메이션, CompactLogix 5390 컨트롤러로 Integrated Architecture 포트폴리오 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RWpLUVlvd0padk1ya3hfb0tUSUtaRFJ3UnJJMk04Yk1lb3FTSDV0bkE1MHlHS0FpNlNLRGY4ZUVNUndfV21hOTBWUWdXYTJFVVhOLUszcHBoMExPdkRxWXNSR2RyTks1WEVLUg?oc=5",
+   "source": "일간제주",
+   "date": "2026-12-11T04:19:12Z",
+   "id": "0aea2b7b2a04",
    "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
-   "title": "Curtin and Rockwell Automation partner to advance mining automation",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXRHMUNSbUsyN0pjeXZuTWphVTF0eGs5Y1RkZmZsYnFqOW1NWDl5cXd2NllTeVNwc2VJeFJDcGJ4RkdmMFZfQU9oeXB0anI3eldvVGlramFJR2RTYXY1RWg2ZnZ4MGN1QTVqbFl2U1paN0FRX1ZsWEtnUlJLZzc1QkN5OEt0M3JONVd3WmtINWtVVGhndUQxV3NoRDBsekRkWFJhUGdLY0kxdw?oc=5",
-   "source": "Industry Update",
-   "date": "2026-12-11T03:29:54Z",
-   "id": "3d049e0e9dd6",
+   "title": "\"토스트 굽는 영상 하나로 2700만 뷰 대박\" 전국 이삭토스트 난리, 무슨 일?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiN0FjYnc5N0pnRlhXWWZLRnYzM0xXS1RtbkFBVzYyeXVLLXdEU0VKLVRaTG5ybUFVZUhQOXpLR3F5N0Q0b3lnTUM0a2ZKQl9KaWdENUlLT0diX1FXM21mRHRBVDd2QlFyVHVN?oc=5",
+   "source": "1분뉴스",
+   "date": "2026-12-11T04:00:00Z",
+   "id": "b7162bce89b1",
    "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "일일이 돌아보던 저온창고…장치 50대로 관리 방식 바꾼 스타트업",
@@ -313,16 +643,6 @@
    "id": "9c587b97cd2b",
    "cat": "inst",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "AirGuard: Smart Indoor Air Quality Monitoring System",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWdxOEtNQ3M5eHF4UDZXalpOa0tzc2JZZnJvNnpaUzM0RUxsc0VBaFliTUMwczZ2cVlwZ3ZValdwTF9MSTFfakdmTVc0SkNrTHYwMHR3XzFvLVZrRVRXeGVLdW5NWXBYLUJGQ2k5eWw4cC1PejllaXU3V1RuaGg0UEt4QVRCakg4OUxwTVo1Y0xyTE1hOGRmdkl0cVU?oc=5",
-   "source": "Hackster.io",
-   "date": "2026-12-11T02:43:19Z",
-   "id": "9263726507d3",
-   "cat": "inst",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -336,94 +656,14 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "a16z: Factories don't lack automation. What's missing is AI that can think like engineers.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhpUjVqRUxLZVhYRUUxM0dDZy1LMzhfNl9ackNWQmxrdlpiS0M5WVE5NEN4NlRFQjRmTFFYVGgyLXpMLXV1cDVGRjJlT08zTVZPai00Y2Q4ZFAyRUd4Q1NZZm91NjJtbUZYM25yZ19ZZjg5NC1OUGN2elpEZ09zekVib0IzUTY3ZEVWdHVDNk5yTFlab2c?oc=5",
-   "source": "深潮TechFlow",
-   "date": "2026-12-11T02:35:33Z",
-   "id": "323f2c388a9d",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-11T02:14:00Z",
-   "id": "4a9e89362ac8",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Vendor spotlights from Automation Fair 2026",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmpXWDlnODlFa0RfcEFMRzcxTkpOTUpEeU1BdXVrOTdIZDFSUXFQYW00YkJiRFRrb1M0Mi1jcEZaTnV6YXR1ano2ajhWMkl0RlJZUlJCRk45dEw3dFpSU0JMLTROYjN1Yl9wSmdydzdSTzNha3EzVFhBMWYtQng5RDhkVDFMd25ybGk0blNZUy1kNkJBbWJodFc1cFdsYjRaV0d0NEI1Ty1KXzBmSGMwbDVfV3dzSjdCLXFkSk9JSk5ZV1FSRWxjcFVyMkpleEJzWnJFck5hblZYeEFfMkVfZmctLTNkR1g1SW9YbG53?oc=5",
-   "source": "Putman Media",
-   "date": "2026-12-11T02:01:45Z",
-   "id": "63b920168a69",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "A little bend, a big breakthrough: Engg students build USD 36 temperature sensor",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcG0zMERHdlNfNVhDbmtCNnotd2tKY3lSYWJBNXgwNzhzam8zTFJXQi0xM09DYm1FYWozekE3bWpjTENUR2xNb3E5MmtEWVlqbTQ0U1hPOFlEY1dycVEyLUhJek1pOWVldnVJOFRSaDZhd0xFVFNUWGh5Ykx4a0E4cmdDV2NXWXNPRGw5SFJxUXhlZTI0bklOS2o5V19xbHJmXzg2ODNQendoMWRMWjFSUVZBbGphLVRERWgxUENzbFdpdEIyV2FXS1JPQ0JQZTg0TDRjTzE3VDZiMlZ4b0ZfRzhB0gHnAUFVX3lxTE1sMVBfMmd2QmF4UVkwdWUxSzluZjhhTGcxeGczRm9pNlFJMTFvVTNOUldKQWpjNUVzYnNidjV1VGdub3M0Z0M1NzB4b3dPR2JPMThINEh6c2NPQkNLWnhtZm1GU2ZmRGl2LTJQWk16QTg5NDBFZzVkcWg4UHVuR3BuVExZN3pBTU1VdG9URnVvVEhULXJqaUhJOTR0TUZWbk5KbGgtaHVMOGxJdVFESWRDYTA3TkljdVlEdjNmRFRnQWtNMG5CdVF5VGFZVExhSmNHdGkxdE1oXzFnMzhvTkRGWWhNM1dvRQ?oc=5",
-   "source": "India Today",
-   "date": "2026-12-11T02:00:00Z",
-   "id": "cb94a9959dc8",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Rockwell Automation brings AI-assisted tools to remote support",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGdpNFNNQmlhR3p6ak1iZ19uajRvSTFZQjB4dlJKcC1WTVZBeWo0blN2Si1OMDdsQ2VhelJUN2luVXdQQXdhSzVSQ0hZYnJNOEdta0N1dVAwRUVZdDFuXzhzVmhIQWoxSjgyZ2VWUUNHME1aeXdockJLaE9XV2tyUFJRYmp0cy1XTWpicjBUZWpuWTlBOXMxNUgzOUFLZw?oc=5",
-   "source": "Design World",
-   "date": "2026-12-11T01:56:56Z",
-   "id": "1ad8b9aa2abc",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Deuterated Pentacene Qubit Reaches 214 μs Coherence at 4 K with Decoupling",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1RoRWc4d1Z4cG94RGRzcGcxZEFyQklLS2JwRFpnWlFTYl9iUFd6eUxtOWRoTmlwZHhSZmdhalZlMG4wNVlkMzRDdFNpNDZ5RjRQRy16R2tIaENJM0Q2RlNjWTBCV1N0X3lLTnk4UFlCUG5fQ016ZDVzaGEwbThoUlFZMEVsb2ktM1pfTDdqcTJUZ05iX0E0Z1VkcF9xcl9LN3RMclMwMA?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-11T01:28:40Z",
-   "id": "4f8cf83a7087",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "UC Merced and UC Davis Researchers Develop AI Home Monitoring for Older Adults With $1.1 Million Grant",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEZwSklrc1NsNl9YZFJoTVM4QzZ2VXd5bzhrVnpjVE1VXzMtdUZBZnBYZDJLczV0NjNqV1lfaXJTOEpubUdoQXRTLVFaMGl3U3pJUmFMZWkxSDhFOE5jbVdsZUhFck9kd2F3QU90YW5iTExNWkVnUkotVkdRSDZZci1mQWJCeC1ERTVCX2ItNFdoV2g0QzMxZA?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-11T01:26:00Z",
-   "id": "5ad5082c4081",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "a16z Investors Outline AI Operators for Continuous-Run Manufacturing Plants",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTendPS0N5aU04T093eGVKUDBnZW9LbmY1SGs3TUdlTDFoV0gxMk1NTmhOZ0UzcDN5ZTU5RWhGVS1GRjJXQzhIUGUwcVRJTGhGVVMxUjMxTWtZQmM?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-11T01:26:00Z",
-   "id": "fdfe9c5a5a91",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Lizards prefer to poop seeds in sunny spots",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HYk95UmpVdFVDdTktYldNWXI3X3dEdno3bFVyVk9BM1c5T3lIMjlsMndLWW52dTBZenByZXhqbHI4Y1UxN2RzbXhVcUhQOXl2cnE4UTB6MjRVbmJf?oc=5",
-   "source": "EurekAlert!",
-   "date": "2026-12-11T01:25:13Z",
-   "id": "f7130aec1d70",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "title": "[단독] 세아STX엔테크 끝내 파산…회생채권 4249억",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUGE3dTEwV3BlbDNJM0dXYXVWc1loQ3ItcDNqR2Fta0JEdEk3dTk5TVFVd19Oc3pqdUxwVDNpUGpYQXRBY051SGRBdUxxNTl1U1VCT1BYcGlWUDltV21IaUhWREpCa3BvVUQ0SElR?oc=5",
+   "source": "아시아투데이",
+   "date": "2026-12-11T01:41:44Z",
+   "id": "db18977b7d4d",
+   "cat": "rie",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "브릴스 주가, 급등세... 무슨 회사길래?",
@@ -446,16 +686,6 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "Lamma 2027: Latest new kit to look out for – part two",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjF4SkVqdE8yU1ZmUHNKSGlpNG9FYnJQTWIyZDY3UC04RU5LR0JSdzdWb0NnU0RaYmpJRVRoRG1vZVlIOWJnQnRpQnZ1MXo2THFfY05iUERPbjhtZlVVcmI1NWJXRFhZdWE3SGxRNjVubHBFNjlnWmtmSGkycFlTeHk5S1JzRFV0RGJpdlVrWXhvdndoZjBjOVFnb09uYlZSSzI3YnRNZzdTUGM?oc=5",
-   "source": "Farmers Weekly",
-   "date": "2026-12-11T01:02:51Z",
-   "id": "f87dd68a8b0c",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
    "title": "심플랫폼, 국제학술대회 연구 논문 2편 채택",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OcEkwNXA2WWRKWFlEOGNOWmplMTRZR3VCQjA3QUgwaG1feEpSYjljanhOdnh2Q01DVU5wVHZqc3FSOF9UZHhJanV6ajc4WExkWk9DRWVTeXJhQnVjQno5StIBeEFVX3lxTE9PVG12eU9fUVFvdFU2V3duMTluNTNVQ2dlNmJFaDRtTm9zVUdBRTJYMUF0MEZ1Yk40eTZEU2gwVUtIV3EyRm1fWjlKY21LQjdrbTF5bXJrbVo5TERXdmdacHRFRUhxVnl1OW1aVkdKTUJfOHNMZzdGcQ?oc=5",
    "source": "뉴시스",
@@ -463,16 +693,6 @@
    "id": "68fc8f34d4e2",
    "cat": "inst",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Met Office issues '2027' warning - new record 'by a large margin'",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeE9WbnlNc3ZZMzdEUkZJSEpZX2F4aDdPR2pCT0tJTGJBX3hhazVBbkxfOHZSeU9idS1ldVZTZHVYWWs1ODlFRGRGYVRVZjd0UHh6VnpkQXZxcGhCVGFIaTJhZlpNU2NueTNWSjBtTUlVRGpud2hDd3F0bnFxNVVXVk9R?oc=5",
-   "source": "AOL.co.uk",
-   "date": "2026-12-10T22:14:28Z",
-   "id": "e2aed2b35cc2",
-   "cat": "inst",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -486,26 +706,6 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "Along a Karnataka river, a reactor shut down for 600 days got every one of its 306 fuel channels replaced, and it restarted faster than any unit India has rebuilt",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FMGY1Y1ZCUWVJTER2R3E4NVJRdFpNNUdrbEpmQ1N4bGMyZXJKbnRWVjNaWXRHcFZYelpqMVg4bktxRE50UWdvYktWbEFNUmRHcDVSNUMtbGtfWGJkUndqaGd4QlFEU1NXZHVHNmNqaFYtMTJs?oc=5",
-   "source": "Energies Media",
-   "date": "2026-12-10T20:50:00Z",
-   "id": "8147f14dac32",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Fitbit Air gets three upgrades and 12 new workouts in December update",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0zYTdnY2FkWk9qcUpKcDlEUU1zSzJIR3UyRWtHd0RtV1E5ZXFvejAwRkl1bTBQUkZidU12YnJuLWNDRFo1Wk9FNDJybWtsaVI0R0sxUXhwbWdDMkVsUjRjUkp0cEsyQ3Y2V0dlakljaXdPdmtfX090R2JLRGxuVVhTRnBvSjUySGEwZnoxcUZmX1BWSWx1UnNrM3FoQ01HNGlRMHh0NU9SalppdExZRGZSWUo?oc=5",
-   "source": "Notebookcheck",
-   "date": "2026-12-10T20:24:00Z",
-   "id": "0aa3cad7a1d1",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
    "title": "로봇·가상공장 도입 늘리는 K조선…해킹 불안에 '사이버 방패' 강화 총력",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSHgxZmt4ZkZXQ25zMzVEbTd1VnI0ZFNRakdVYzdxWWNacmhsenRHLW9tVTZlbm5ZenBqNGl6SnJ1YUF5QXBVQ0E5cEpZcmJvalRuNUl5WEJwLXZuNHZQSdIBeEFVX3lxTE05czlydGpFelp1Y2k3NlFORkVRejl0WVd1RF9iaG9obWdBSFMzaHh2emRLT21FMVZtU3Z2MElXaXl4VU1vYTdVTGNEREJGQVoyWkc5SEM2R0JCczZKbEN4TVZHaG9BcFVWaC03Z0tCSmJXam45NV9iNA?oc=5",
    "source": "뉴시스",
@@ -513,16 +713,6 @@
    "id": "f9b17de08ba5",
    "cat": "auto",
    "region": "kr",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
-   "title": "Don't Call the Plumber Just Yet—Why Fixing a Dripping Faucet Can Cost More Than Leaving It Be",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3RKZW9WRUN5LVRMX2hWRVo3cjBMbHZUVEtzNXdhU0VWN2FVdm5qV1VKYWVteFU5Z0FDOUNEaW14ZTdZOFJuZHBralFNUFVPZVh6c3ROUTRaRzlYcGVJT3dldTY3Ti1RM2I4eVhDSkl3N1pEZTFxMTJOVFJqdFIySW1YWjRjQzcxQlFTd0NENk4?oc=5",
-   "source": "Realtor.com",
-   "date": "2026-12-10T19:42:04Z",
-   "id": "c23f2e797656",
-   "cat": "inst",
-   "region": "en",
    "first": "2026-12-11T11:15:38Z"
   },
   {
@@ -536,16 +726,6 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "FDA Codifies Five Devices, Including Fitbit Body Temperature Software, as Class II",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzJtX1pTU0gzY0hRd2x2RUJRM3pQZm1MSElZSmFVcVdCOXFsc183VzFhMTdrbDR1WGdOendqV0RYUnI5NG5FX1BCWUZ3eEhQQmdQaXJvTnZtRExsMEhzVG95aFBONHB2LXBXcGVEdjhsbDRkcTJ4eEVSZ3pDMF9zVG93?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-10T19:10:00Z",
-   "id": "b9b66aa0f977",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
-  },
-  {
    "title": "노동 무게 덜어줄 입는 로봇… 대중화 속도",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02eFEwTmQ1bThGbzFfeXNGTFdmSmc5M2RrZ3JjZ2thQi1uRFdhLTNsYXJFS2RqUmRodjV1QnFjMlFvczhxZ0ZGaDdzZ1hfanZub2c3RjRIQ0JDTnUwS0ZOekN5N3haNHFrU0HSAW9BVV95cUxOTTFBV2t2MGoyN2x3eGtsVFpzZDRldzBCTkZCcEhuNTdHVkZpeHZhcFZZUWJlRmF6Y2xnRjFpdVc0SUZkZFR4RTNkMHR2VnBjQkhGQXZWell3bjg1dUhabllXcW92cnhKNkRCOUI3M28?oc=5",
    "source": "머니투데이",
@@ -556,14 +736,14 @@
    "first": "2026-12-11T11:15:38Z"
   },
   {
-   "title": "2026 Salary and Career Survey",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcXI0eElsaVhEa3kwNGxmQ3pNbGFRZEpJTWJKam93YnA1Rm1aN2ppMnBTZXFUY0RHeTR4RUVHaXBEeUFrcHdRVy1jcUwzNVBXN0UzMmZoTF9mU1l6ZUFzRmltcnl1aHktaEhKajNmNUw4NkN0dURHSERJNnd0UVFwckJrWldhNnFZ?oc=5",
-   "source": "Putman Media",
-   "date": "2026-12-10T17:20:05Z",
-   "id": "dbd02045c0bf",
-   "cat": "inst",
-   "region": "en",
-   "first": "2026-12-11T11:15:38Z"
+   "title": "로크웰 오토메이션, 포티넷 방화벽 및 기존 고객 인프라 지원을 위해 SecureOT 관리형 서비스 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUzJfWldQaF81dzB3dzlZQzI1VkU0ak5lenppWlFZSGhWT0tKX3FNWEtCWnF3UlExb1FxX1lzaS1uY2FQbERFOTZfSjY0TFNqZkhQWWVaeVVieEF5Z2FFelVIS3JXSXkxNzFWMA?oc=5",
+   "source": "일간제주",
+   "date": "2026-12-10T16:53:25Z",
+   "id": "7bbae14f4aed",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "Técnicas Reunidas begins development of the Voerde hydrogen-ready combined-cycle gas power station for RWE in Germany",
@@ -604,6 +784,16 @@
    "cat": "rie",
    "region": "kr",
    "first": "2026-12-11T11:15:38Z"
+  },
+  {
+   "title": "Midea 에어컨, 손대지 않고 원하는 때 끄는 방법",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRS1ETGhMTE13dG81dllqV19qdHlyNHFramszT09DUTdqNHRtdE04NUYyUE1peEh0cmhET1l6LTF0UjJpU3UyX3FUZ01oZXotM2p3Y3BWQVFuVWhIODBhNlZiNUpJQ2k4Y1RCbHVrc243XzBMS0VMNVRLeG9aYUU?oc=5",
+   "source": "remio",
+   "date": "2026-12-10T13:25:25Z",
+   "id": "b6a09b397a54",
+   "cat": "inst",
+   "region": "kr",
+   "first": "2026-12-12T11:36:25Z"
   },
   {
    "title": "한국네트웍스, IBM과 손잡고 AI 사업 확장…IT 운영·보안 공략",
@@ -706,172 +896,12 @@
    "first": "2026-12-10T10:04:29Z"
   },
   {
-   "title": "빅웨이브로보틱스, 디트로이트 거점으로 美 공략 본격화",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QV0ZYalRwTzg3N1g1dTRhVlVuNDZUZzBGQzFaOVM1eHZheXBNMXZ3ZU5ZelR2TnpfMTIwYWtsTl9iZ01WLWlBUzdXQWRNcFM1b25lZlln?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-10T06:31:40Z",
-   "id": "dc9aa0e64bf0",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "최유순 B&R 산업 자동화 코리아 대표 “AI 기반 제로 엔지니어링, 스마트 팩토리의 미래 바꾼다”",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZbktfdEk3RmdXaFRNOE85dkxxQ3J1WU5CT1czWmlQUXBOallYQTR6Q1p5b2ZWOWRyX0RBNHdVZDk1TWstZXZZT25GTXgtZENTV2dLWEF1VGdzTjlOTU44aWJQWlUxU1hiN05MMWJ6OA?oc=5",
-   "source": "테크데일리",
-   "date": "2026-12-10T06:14:50Z",
-   "id": "250a71789883",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "코닉오토메이션·오픈에스지, '다크팩토리' 사업화 추진",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yU3AwWTU4TFpkeGhPQ1pXc3ZvazllaXFXamU4Zk42ekM2TXBkTF9XQU9wc0Z2MmVvbFBFVXQ3MzNKVEZ4bzFWRFZfSFJxOTktWVJZTjh1MFhJZl9v?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-10T06:14:00Z",
-   "id": "9003c53e514f",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "스마트팩토리 넘어 AI 공장으로…삼성SDS·LG씨엔에스 ‘실적 훈풍’",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVXB0MEc2NlBFUWpkWEFGdXlPa1Vsa0dORENoeGlpcElvU3hKSGNqS3pHZXowSm0ycGJEWkNsblZXNE5BbDZFeXZIU2F5bEFZdlZtNURFQ0k2SXhYY1lmUW9TRTlVX3lFVVhUakc5VGlnQXZ2M0Nr0gF3QVVfeXFMTU1VcHQwRzY2UEVRamRYQUZ1eU9rVWxrR05EQ2h4aWlwSW9TeEpIY2pLekdlejBKbTJwYkRaQ2xuVlc0TkFsNkV5dkhTYXlsQVl2Vm01REVDSTZJeFhjWWZRb1NFOVVfeUVVWFRqRzlUaWdBdnYzQ2s?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-10T06:01:53Z",
-   "id": "8225c493ea1c",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "“제조·물류 현장 노하우에 IBM의 AI 기술 더한다”…한국네트웍스, 한국IBM 컨설팅과 전략적 사업제휴",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rLUxWbVN4WGkwSkNyMjV6ZXJUMUlZdVdBajh4UXhTLXJlRGZrZ3hFd0VVQ2ZSSFZZNmxfS2tOOXNZb2pJMmdoY1d4Tk9YaElyVXg5VHZqVTByNV9NSVZ3QzhJTEQ1Q2FWdWfSAWxBVV95cUxNMkVmb054azJNS1hIRzJSTjlnc1J2b19nWmVKQTlQbWVsUGNJY2w4bjZvdVdhUjFhUEsyUUpScGdQd2FheWNUX2FfVFJaSlNoR0ZFNXpoU1hOVGJGc2JmdU1CNDJnMnN6clR6aUk?oc=5",
-   "source": "더게이트",
-   "date": "2026-12-10T06:00:00Z",
-   "id": "0a25df453852",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "센시리온, 샤오미 스마트 온습도계에 CO₂ 센서 공급",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wVHFwb0dRUGgzR21JU0tNS1FXenlUWENIb1ZycGVNM21SR3ZlTV9acUZ5c2piZ3RNRXpsN0hNT3E5eW91bDM5bHh1VDMzT0RsM0NqOWF6bUNTUVU4ZHlIUkRJQXZHdw?oc=5",
-   "source": "디일렉",
-   "date": "2026-12-10T05:58:43Z",
-   "id": "5522aeb4d6c7",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "한국네트웍스-IBM, AI 기반 IT서비스 사업 확대 `맞손`",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10Tkg4Nm1RMDlwbDBmTkJUN1hHdEE5aVdLNjBlS2tkTzZwSHRXZGNTYS1oZU0ybThEb3NTTDYtM2g2TjRjS0ZtdWJsTXRJTWZsTWVSOWU0dWhWbkNqSTU0WnN5VFo?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-10T05:43:01Z",
-   "id": "a76f3fbb288d",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "한국네트웍스, 한국IBM 컨설팅과 맞손…AI 기반 IT서비스 사업 확대",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVeDBOVGpHZHdtVHJPXy1NUVdMekd2cnY4T1R2T0JaOUhteGg5RkZUbVBrRTd0aG1FdXBoWVpvZ3lGcVdiT1Z5V296alVFd1dOVEgxeW1DMnlXd1BUNzE4dmtDLUxqZ1NmUnA1aE1Hb214UQ?oc=5",
-   "source": "중앙이코노미뉴스",
-   "date": "2026-12-10T05:30:00Z",
-   "id": "c62ac385e385",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "한국네트웍스·한국IBM 컨설팅, AI 기반 IT서비스 사업 확대 협력",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoT1V5cFNDN0hJa3Z2cTFBU1hibFBNWE1YQTRYMFVSTzJnNjZYcjgtQjEyOFJvTWsyMUtMamZyek1oeVZZLWlJZTI1bXRXdU81dHBLYy1vaHBFMTJVNWd1aGQ4R09tSHZtdzRR?oc=5",
-   "source": "서울타임즈뉴스",
-   "date": "2026-12-10T05:24:42Z",
-   "id": "610b3dda7670",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
    "title": "삼성E&A 수주 후보 61%, 기본설계 연계…발주처 '절감' 파장",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Rnh2TUdCVWhKWUVfODJBOFQ0dWRneC1TX0RrYW5QbHVwT21wNzdneXFjTzZDc3c1dl9fVjl1eXFteHg1S3JpeW1MVG43b2lvS3J4dWM0UlM5d2UtT0NMYWEzS2pRckZVNWttadIBbEFVX3lxTE83Rnh2TUdCVWhKWUVfODJBOFQ0dWRneC1TX0RrYW5QbHVwT21wNzdneXFjTzZDc3c1dl9fVjl1eXFteHg1S3JpeW1MVG43b2lvS3J4dWM0UlM5d2UtT0NMYWEzS2pRckZVNWttaQ?oc=5",
    "source": "블로터",
    "date": "2026-12-10T05:00:23Z",
    "id": "62beac0e3417",
    "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "성균관대·캘리포니아공대(Caltech) 공동연구팀, 붙이기만 하면 식품 품질 분석하는 '스마트 패치' 개발",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ajBlRk5EV2FWcXhSMWVMcE1XTDZmd1BBdnNkMHRlZnpKTXFJOGs0R0xlLUpMcWhzbE5VMEVfUUhCelZqY3duQ2ZseXJsZw?oc=5",
-   "source": "전자신문",
-   "date": "2026-12-10T04:32:38Z",
-   "id": "ca773ee2765e",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "허태정 “대전을 차세대 반도체 선도도시로…국가 R&D 거점 구축하겠다”",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5mTEhweGY5UE5mNjA0cF93aURxQlcxYS16dk53RlFCZjg5SFRPOGtvX2J6X2wtNW5vR3Z0bzd2OHJoN1FB?oc=5",
-   "source": "뉴스파고",
-   "date": "2026-12-10T01:12:00Z",
-   "id": "079261e9c403",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "겨울 계사서 닭이 벽·송풍기 쪽에 몰리면 환기 점검",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kTzF1aU84Y3V2MTVsY1hCUEYwbkJMeDZqaW9hVnI1WGoxb1lPLXgtS09xQXdHNkQ4UTd1WTBNcFh1U3FZS2daYWMzSU1PemlGWVMxMTFqbFFzTmpoNlNYUFJyT0RoZw?oc=5",
-   "source": "비건뉴스",
-   "date": "2026-12-09T22:49:35Z",
-   "id": "076cb777d348",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "“잠 잘 잤는데 워치는 수면 부족?”…내 손목의 건강 점수, 믿어도 될까",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9wMVI3RHFLQVdCUktmckVDdDlKdzNsZmdNWVhHTWZ6UGxmWjg2SG16V2xTV3ZWbF92eEFoNkxYcm8zQQ?oc=5",
-   "source": "코메디닷컴",
-   "date": "2026-12-09T22:09:00Z",
-   "id": "926040f685a3",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "고연소도 핵연료 1,000℃ 견뎠다…OECD NEA 본시험 성큼",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wcm9pS0JBZGF3TW5BbEhJT2J4bmlvUUF4ajlOWFA3eVh5bjYxYnJKbzhQUV9sLWZuMldTYk9NYjZ0ZVhHQXRnRURGOEhaXzhLbHB5Rk5nYVBaWi1LNGlUaTBRMWw?oc=5",
-   "source": "에너지안전신문",
-   "date": "2026-12-09T20:31:56Z",
-   "id": "4f8e1f219224",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "객실 공기질 규제 강화에 힘입은 항공기 객실 환경 센서 시장, 2035년 전망",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWE2MnpzazBoSnhoYmlRbVRCR3NfLWF3UGVkdDNkVVJOY1lZNnVldzhsUjVVcmZHVk9Ma2xkdVo1dnhCM2ZpUWdyeFkwZlhEaDRJVVl1Wl9sZ2hSckNXdzN1U3JteVVyeVRGMmJYR1hxcU0wMzBuUGlQZTcwMXFZaVNlZkZVdzd2LUFGRUlFMTYxeFQ2VzV1Q1BSUFFDekdtZGVwdHpJczBhWHYybjBWOGdIMEZUbjZ6QzZMNmNpbW1wVUNBRnN4RmdDS2w1Zk0?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-09T18:36:08Z",
-   "id": "1e78060b637f",
-   "cat": "inst",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "대한민국 반도체용 TDMAT 시장: 규모, 동향 및 2035까지의 예측",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUZ1ZDg5aXBEd0thVGpXZk1FdkF6QWpCMUUyU3dnVTQ5QnUyQXJrZEk1WjdtQTVGVXBJWlBfX3NuUlBUYVc4NHNXSC1GSEtUVnk4WHJqZFNsb0VhT3FkZkFYVWotVUl6VnItdGVLdGZVNGs0NWlCbENvN3VKdU02clhlejFkRTVkc29aWVlaaXpYVkZJWW4yd3huZ1p4OG1qU2Q3OHRMN25SYW1PSkpVandwazJYZw?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-09T17:42:25Z",
-   "id": "b4741c5a1260",
-   "cat": "inst",
    "region": "kr",
    "first": "2026-12-10T10:04:29Z"
   },
@@ -1044,36 +1074,6 @@
    "cat": "rie",
    "region": "kr",
    "first": "2026-12-08T07:20:41Z"
-  },
-  {
-   "title": "남부발전, 해외 플랜트 수주 기여 공로로 '산업부 장관' 표창",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZYzFhY2JOTWswOXFPdmdtYzg3RVUxYlJ6SFVSWkJvcldaa0EyT19jaWkycHZCWkVPaEx0MzcwODkxS2pLVklvb3RpcE9vUmdpUEs0cUIxYW5qRXNhLWhhZjRyQlpFT25uX29aNTZB?oc=5",
-   "source": "국제뉴스",
-   "date": "2026-12-07T04:51:12Z",
-   "id": "2436aa00b5d4",
-   "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-08T07:20:41Z"
-  },
-  {
-   "title": "제10차 플랜트 EPC 상생협력 포럼 개최",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUTlmM09KQkdIaWNfNDZfbmR4bU1RaHlPRHFkVVdjMGFlVmZwWHljTGJjR2R2WWdJZGlUcllnUUl5MVJleDZTSlRMaHV5WDJuN3ljWkw3dU1TQlBvTllLNGtqcUNoMFBJTU9fNQ?oc=5",
-   "source": "산업통상부",
-   "date": "2026-12-07T00:08:46Z",
-   "id": "91e2d565434d",
-   "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-07T02:56:29Z"
-  },
-  {
-   "title": "연간 300억달러, 해외 플랜트 수주 확대 ‘머리 맞댄다’",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lNElpaGhSMUFqVUp4WlJ2VjQ3bmMwRE1zeTZ4eHltWTdRVVo2UG5XbnNiREFUUGt1STAyMDJBNktqNjBLY1Z4U2NBUmx5X1hMYktBSG90NWdVMmpINGtXTnpEQQ?oc=5",
-   "source": "에너지경제신문",
-   "date": "2026-12-06T23:33:35Z",
-   "id": "9891c6a72ac2",
-   "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-07T02:56:29Z"
   },
   {
    "title": "Instrument Enclosures Market To 2035: Automation and Energy Demand Support Forward Growth - News and Statistics",
