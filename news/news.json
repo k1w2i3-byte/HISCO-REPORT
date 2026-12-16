@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:51:30Z",
+ "updated": "2026-12-16T09:40:14Z",
  "categories": [
   {
    "id": "inst",
@@ -16,194 +16,334 @@
  ],
  "items": [
   {
-   "title": "Rockwell Automation (NYSE:ROK) Stock Gets Price Target Trim from Wells Fargo & Company",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQejliWVgta01RNHprbXp3RDNNbzNZUWVFaHp1QTVHMXZYMmZYbDlQQ0toaGh2RXNYS0FDRDRJUEdpN1d1YWV6em9yUVJyRk1vc1hHTjNlcENSSUZxWjhiQllVcEZsdWlaWjVNLXNSOXk1WE92dTdnOHlGckF5OWs2anBaZl9MRmlEVnpkMldZcFg5aWhzZEdncHNtVWUyeERaNFhjeWFyTFVhZktLMzJtV0ljSGJfVnNfYlhmLW01ZG9DSDhqTHhfRFFwMTB6VFh0VzRaQ0ZTMkNHaGZB?oc=5",
-   "source": "MarketBeat",
-   "date": "2026-12-15T15:44:54Z",
-   "id": "f0924c9cbf5a",
+   "title": "The Medicine Maker Innovation Awards 2026: #6",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGFuQzdfWEhuN1R2Nm5VYk9zV1JZcFhJZk1qWjE4UUh5ZVFoaHIzTHpCOGdsWnNRZ2N6aUFRN1A2c2c2STdnUTEwZ1d3RXZMRy1maWNKQU5UcjFBWmJ3N1d2bno0RlVYcm9mYVhyb0l2cTFBQUxjWXh0b2poTVFpdGNCeFBkOFZmNTNYUXBKdnVOUWJTb0JIOGd1bWlZdWZMUE1mbEF3?oc=5",
+   "source": "The Medicine Maker",
+   "date": "2026-12-16T09:15:34Z",
+   "id": "5ddf1cbb7d9d",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Estun and HKUST Establish Industrial Physical AI Joint Laboratory",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUpHbWxmRkRpX0J2YlFmWTZhTFVnRlhqcWNxRlFaX0tZelVSRGl6NVEzUlB2TVcwZlpjV2tXQjVlZE9ldDQwMHd4eDZpb1ZFY2x1clVZd1pLYmU1SUdZSkxaVUdzektZdFhXZFhxeG82REd3U1BTYUV5V3YyN3NjTWFWdkRwa2VyZ2M1Rm9hT0Q?oc=5",
-   "source": "Unite.AI",
-   "date": "2026-12-15T15:40:04Z",
-   "id": "bde889c0d1a1",
+   "title": "Censys validates TURNTAG attacks against industrial PLCs, traces exposed Rockwell controller targets across countries",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNVlkdl9uUHRDVHZKVU5kc1lHOGQ5ZlIxSDRBZTdaQWctZS1pVG5BTldITGxCVy1RZy0yOXpDQnZEanJYRWZQYlV6TkJxUzdMbERsQWxLZThMTjQ2SXQ5N2hIOE8xSDhLV2cteHlzTThNaUVCLVl5aGgyMnRkNXJCTXhoQl9oYkJMbTdFV04yRVBnMk45TGlZSW96WXZuNWd6YUl3TWpKcmltNUVkSGxtY0VIY1kzOFRtX0RHSmw4dmw1N2VLOXZBd2hRR0psd2JkZ04xRHI0cjVEX1hDWVg4aDV6c0V4ZFpIeTFaSlc4eVNvT05DcE8zWmVSR0RoQQ?oc=5",
+   "source": "Industrial Cyber",
+   "date": "2026-12-16T09:12:39Z",
+   "id": "46eb49913e1c",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Kawasaki Heavy Industries and Beckhoff team on control technologies for industrial robots",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDdubDl0czVDaDVkOXhqVFpwQWNxOGd4OHdTeFdJWURRZk9YaXpiY1RFSU90X2xRR0ZKVUdtTFJZSzBueTBrSUZUc3Q0SkQ4NTdCU25XTEJieE9kX1hIbzdRY0Z1VTJpWmh2cDFjbEtIRXF1bFM4eFFSazNpWEhfZkI1UDZFeVBncjJnU19xNlRIbjhOM3gxVWFYSWlNR3FMMWR1X29lUlNkZDZ5V094RDJkLURWVnB5?oc=5",
-   "source": "Modern Materials Handling",
-   "date": "2026-12-15T15:28:21Z",
-   "id": "9fa4b1c36525",
+   "title": "[AW 2027 프리뷰] 아이에이에스, 제조 현장과 경영 잇는 통합 비즈니스 솔루션 선보인다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGRU1yZnloRm1tc0tYUnQ4UGpuSW1ZQVc3dms4c1ZISE0yNFozUXJBenRaZlhTQU0xZ2djSFRnOUQ2OWMzbWNVUkc5MVd1NGFCZVlpM0RIT2FBMnRsTmlZ?oc=5",
+   "source": "헬로티",
+   "date": "2026-12-16T08:58:20Z",
+   "id": "48aaf2f2bf98",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "[AW 2027 프리뷰] 에이딘로보틱스, 힘·촉각 센싱 기반 휴머노이드 자동화 솔루션 선보인다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wUTFtRm8ybURWYzhnelBiZ0hXRXJMWmx2Tkh4ZGlSNFZqQ0JnMlNTQXYwWDRPeTNpTzJyM0kzUzFfUzhERVhxVW55N2RERGZwT3dkejdyUnVrNFRzZmM0?oc=5",
+   "source": "헬로티",
+   "date": "2026-12-16T08:50:45Z",
+   "id": "9b2837f61c61",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Industrial Rubber Products Market to Reach USD 278.3 Billion",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1d1SC1sbGdPdjE1Z0RpcC16bmdNUXVsUUo3dDllV0I3XzhLZWRNczIyT3g1SDZDY0RoYWdOeE1tY04zZlFZU1gzLW11UXhJbHk4UTdZZV9hM18ydzZvMXdIZG9wWFRUX3pac0EzclQxTnY4bmV6MEFFZmpMNXNLUHpvNzMybXlYOXNFdUFGLTVRU1ZpLTZUUmpCajY?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-16T08:44:02Z",
+   "id": "8dd618e9123c",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Wells Fargo maintains Rockwell Automation at Equal-Weight, lowers price target to $390 from $426",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcVhZX2Q1bm53aHNPU0NVMEdMVTRYbmdvaUhVd1V6MUdlNXQwMGNEakVqQ1J1OC1kVnlwZmVQT3lLU0FNNEVNb1cyRjhjRzBsbHdCSUsxZlltRnhNWVI0ZlhZNzVkZjZxUkJDN1lBcjJfbUZWUkFpMVROdWVMUE9mMHRBUHFaQjE5bW4yVHotUm5kUVFuNFJxVTNyMWNuRGRSdURvSVVzd2U1Y2hwODJGZnFwZm1jNGwyb2dOMF9CaE9SNHh4LUdhMDJTTWRHOG9UUEhwU1JvUGJDREpoWFBaMFM1LWxHQW1FSEYw?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-15T15:08:55Z",
-   "id": "898b1b4da703",
+   "title": "20℃부터 1,500℃까지 ‘한 컷’에… 텔레다인플리어, IR6 출시",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zcktWRk5JbDlNTUVVc24tODVKVlk1LXdyU3pKN092VUtIaFV3X0NMT21SRmNoc0RrLXIxWUNxZnRmTF9jRDhPV0tyMkFlWlBKVWpWYkNySS1Gb0dSalo1VUx3VlZmLV9OdWJyOUdnRWpOdw?oc=5",
+   "source": "인더스트리뉴스",
+   "date": "2026-12-16T08:42:08Z",
+   "id": "a648014e7d85",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "[AW 2027 프리뷰] 맥슨모터코리아, 차세대 로봇 위한 고효율 액추에이터 선보인다",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUUYyTVFYcEppZDV1WE92ODRmb2tqc2lzTTR1NGZIZHliMm1UU2lIbHQwYjB0TmNqcDVVZkVBeTF5NEdvNkRYSkg5aEs0ZzlCaWt4SnFMSHlBb1Bmb0dz?oc=5",
+   "source": "헬로티",
+   "date": "2026-12-16T08:27:35Z",
+   "id": "5c9c72c0d494",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Rochester extends availability of Neuron processors",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzBwLWRkNG1vVU1WSldkcVdzcVFJUm02OXozOGZlWjFjeTFFRFRUTDdOMXcyZ3R6OVlhV2VOcXAteGRCc3kwZzFCY0xVcUVFbEl4UHRGUUxJNFYtM1hrelZTRXYtdlNseDVURFNreVdHbGtrWEZQb256MllqelN4cmRKdl9lY2M?oc=5",
+   "source": "Engineering.com",
+   "date": "2026-12-16T08:04:30Z",
+   "id": "1d4d892b7e84",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Electronic Drives and Controls Earns Third CSIA Recertification, Marking Four Consecutive Successful Audits",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdGtwdFRYUkxaOGtXY1lPVFk5Wi1sVkhQdDVhOXptSmk1bXhfejd4SW9WNEhDazhNZHFpMURHUEl5UlZaLXhTMmNfcUZfbzBlcUxLM1ZzZzhCY09FN0NDang5OThxSzY0dDl4MHRnek1pUGFUVWlndXVvTUZRRnpTcy1EVjBFTy1rNnVmZHZfTjVITGY0Z2NEcWN2NVpZbEd6bDdEckQwYmFyQ3R4cG95Q3loVVByaUwyUEpXX0J5V3JXODJaNHhrZkkySlFDMU9iRHdFX0Q3bWQzVUw1VFZtWm1yb2xVUWM5TWwzbjU2VUg5dm5E?oc=5",
-   "source": "PR Newswire",
-   "date": "2026-12-15T15:08:00Z",
-   "id": "8c0da3962dcf",
+   "title": "David Lefevbre, Rockwell Automation France’s New Managing Director: “We Need to Help Manufacturers Take the Next Step in Technology”",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNHVqcnlGcWw1RXJzblpzLVhOU0gxWW0tUEpkWmVQWTQ1NWljLWRpOXJCMXJuemRMMEhnXzhBemhmUk9KVDdJMHRMbHBsanVxVGQ5WVpuQy1mZjc1LXhXdlpxRWFHNVpHcnBQOGxRWHJrUjlvNWMtS182MGV0Vm81MXNrOG1wbkVXNFoxbXkwNXhMcExEZTBUYVhTUlBrcE5HVlpzdnhqckVRemZDSkEwNWpPOTEzRzlkZHFZTXNpR1M4ZW9wUGMwUFhqamlXZlFlRFpQdGp3MlllN0hSWjdSU2ZPeF8xUHRsLVM0TGpPZU1XaGFuZXNOT0M1dnZ2dUFv?oc=5",
+   "source": "DirectIndustry e-Magazine",
+   "date": "2026-12-16T07:37:00Z",
+   "id": "7dcd314f300e",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Turbine Control System Market worth $18.23 billion by 2031 | MarketsandMarkets™",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2RjbW1uRWJPN1k1dzN4US10Vnp0VzFEeVVxM3BnUE9yM0pwNEw0WnVfaFdvT05SS2ExZGxFbmhqZEVxWDZnWUhMZDgtRDkyNmlfMF8zNUNMMjI1ZzNHNFJrVUR4bV96UmdSanQzR21ZTXhXeTFRVWpnN0t1anQwRE9hc0R5SnV1OXNOSzVMS1YwUnhTUFZrNFFlS0hvY2pTN1RkYVprV0w5bUpRREROZklyWmtxWmRma1lNVWxJaWVMQlNvLVVqNGhjd2g?oc=5",
-   "source": "PR Newswire",
-   "date": "2026-12-15T15:01:00Z",
-   "id": "52b19904cc04",
+   "title": "Warehouse Robots Market to Reach US$ 27.54 Billion by 2035;",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFVXWHBCbGpBMGgzY0NJWi10eklFTWVPcW5mZVh2S1pEQjNDVktHcDE3TGJTTERWUEFCUU5XUlZIT0Y3d0ZndG5GamlrT3lHT2hyUUtpTVh0UjV4QkdwcWZFVTlHcGNXb3lVcjZYa3lsUDFVdElnNHpfYW9jc29DOTFLenJLa2VQdHM1VzBuaDBCd1lHc0tjUQ?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-16T07:33:27Z",
+   "id": "c40ffbbe17e5",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "DECT Forum launches Industrial Interest Group for DECT NR+ to set common benchmark for wireless in industrial automation",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOUE5bEFQWTlia1NoQmhFUmJQSmlHVV9HVUQ3XzRZZ2NqYXBSWkVRODUtN1VZSFd6Wm9oNzJUempMeUFRSGhTNlA0b25jbnYxQ1ZxRDFNVmQxcVlmWnhYVXg3aGl2bjk0ZzdqUEhudTNIc2p6WDFWZkp1SWJ4NmZ2SWk1SU5ydHJ4ZkhqZEdxdGYtQVlLZDVQVGU3VGRsWFNXLW56Y0VIdUp0SklWNWdLT0ZPVUM2Z3pCZmhXbGY3Vm9BeWo5cWpsV3V2ZlZFc01QYnhkZURSZkhvaVdpRW55X1FCbnp0cU1KREJabTRrbE9kTkk?oc=5",
-   "source": "EIN News",
-   "date": "2026-12-15T15:00:00Z",
-   "id": "32acb9b59853",
+   "title": "Low Voltage (LV) and Medium Voltage (MV) Switchgear Market",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWjRlRFRhenVWWVMxU01sTllIb1BZTk1aemFKOG9ZM0tCU2FRRWpYMmNFR2J3THZyY3UzZF9nMVBaQXFtenIxNU5qalhqQnpmbGhRSGZpcFlHdnVycGYwVEU0YXFfMGt5NVZ3bVFTOVNUdGxFVGlGM1JHTy11OUFrSTFHRjdtaFE3ZHFwMmxSUkJHeFp4?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-16T07:22:59Z",
+   "id": "cb309ddec04f",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Automatic Tray Formers Market Advances Toward 2035 as Packaging Automation Supports Demand",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3NZX0UxTEFOb1A0dzAydnpLekpfbFpIY1pDQ0tuOG41bkxmZFotcWlPcFRyTU5kMlFSelBGckcyd0EwREFSbl9XT0tveVRHa0xUYm5xOVRMY0hNX2JReDJWTVNtOU82YmZzU1dLMHkyY0dqMm92QVJraTRZOFpsUjdUOEF4V2RvQm9xbzV4bjRJSjhFNU14VlM2SE4wWkpZNlEyclFwZlkxQTJWTEU5VEcxcndnZnV2akZGaw?oc=5",
+   "title": "[K건설의 글로벌 생존 전략]②플랜트에서 첨단 제조시설까지…수주 영토 넓히는 건설사들",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KNTRZUDBJTmQxVEE1ZGdpQmdibG55U3lUVnc4V1B6SHYzb0J3MkRVZ3NqWGJSRkFGNEJ0TGRpVVF6cW4ydEpJSFlwMEFlVlNnSjVpQUp1X0JLczRLMzIxc2ZnYkhXZ3ZlMnctY25YdDFNR1HSAXdBVV95cUxNekdWbkdYcHNsZnd1TmFITWxBdHFzTzBuNkxBQTZsY3FYSXdseFh0bXR2UUVfaXJCS3hMZ0g1R2gxWEtVMnZLSlVuTkN2UFBHbHBBWHp6REZIMVVlRUh4LUluOC1reDhYTXpDdDRvLWpyR1Yza2xSUQ?oc=5",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-16T06:40:25Z",
+   "id": "14441d091333",
+   "cat": "rie",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Level Detection Probe Market Growth Through 2035 Supported by Automation and Reliable Inventory Monitoring - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSlRnc2c1Xy1ka2E4U2tpTXdYOTJPWkJ0SGM5blJiOFNvUVZveU1mSGdXS1JfSkFxSllSTHQ0Mm80QzNyR0N2OEwtekVjTlNYRXhFeDRwUUdOSkM2MUQyaGlmcnlWYURRbTZxNTBJZXpmYkZGNE5Pb1RuUUg3STlDQzQtNkVCN1JmZmhpSzVIQ2JUZ3FzMXVBSm5uaGZRSWhnODBpQkJ6MW5GdHJFVEFnalo4b3gtUUJ6a3FhNGpDTGRNRDVVNzMyUVR5OGMtSEc2M1h6MkZ0cVUzb3Rh?oc=5",
    "source": "IndexBox",
-   "date": "2026-12-15T14:06:10Z",
-   "id": "1945e04d8c0b",
+   "date": "2026-12-16T06:31:12Z",
+   "id": "ce3276495c3e",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Automation-as-a-Service Market to Reach US$64.5 Billion by 2033, Growing at 26.3% CAGR",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpmM3NKYlJkN1RrRzN0bzR5SWU1QmxPVjNHN25HaG9LZ0tBZ0J4OHl2T0pMRndFNlBDcUxkLXRKUHNUQmplTnhSWkJNZ3lYR0tlZ1JZTEo1UWNwbi1ka3VkejF0M2dINGtNUmY1TGFrM1lPVHZhSUJGcFo1NW9NY21HcEJqb2R1dTBaWW55T2Z2bjdjX2c?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-15T13:42:03Z",
-   "id": "b586e847f963",
+   "title": "Top 10 Best Industrial Pump Manufacturers In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVZHRERIcER2VjBuRFNJd2dOUFp6QU1mSzlHdm5pd0M2Q3ZRVUNBUzZVWU0xRVg5VmJTNXVpamwzcjhpV1JrYUdQUFBGaWF0VGo5b19iQ1VzY1QyaVJTdm03aWpCR1NaYkJ5UUxpMmZrUVNDXzN5ZUtWTEdqckVpQzUya05uc0tvR0hqNUVzdC13VVlsU1RtUDJB?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-16T06:30:10Z",
+   "id": "222662816e39",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Global Processor Market to Reach US$270.40 Billion by 2033, Growing at 8.7% CAGR",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEFVb2YtRnN4bFE5ZmtLVXg5NnZid1BqV2FfVmhFdmNEY0dtd09haVpvdjlDVFdVdzFGN2NZMEJIQjh1MmVVQ2VVMFJmUWNxMmY1U2pnbHNRMTRrZ0VCVHFjOHk1d2ExNG1WVDZjWk9ReW5Eb21GbWlyMlFuaGZzdDFmNnhHUVRVOFZwZmJkaW1hNk1NYVhJeHFR?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-15T13:41:33Z",
-   "id": "14349d080c3c",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "Wells Fargo Adjusts Price Target on Rockwell Automation to $390 From $426",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTFwVy1IbTZDbjJaNGNSUDE2c09fWGE2bXctUzJvOU9JMDgwOEFNb3IwaS1BM1pCYXQ4S3NaVUxJNHo4YllKN3NlRzF5UFlwLU5WMWNXVGtsYWZtNmxBMkdLc040X2hOS18wMEx4bUJWQWhVVFZiSDZuUUhxSEk5OEVrTVp2NnFtOHpMSDdqNkI1c0pWcUExWUc1TTZRdkZ0aXZydmJMN1IxOWt1STBZN21EZG5FNE91ajVjUXg4ZEFCUQ?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-15T13:37:49Z",
-   "id": "229681b56a78",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHJ1YUNFbnVsakZ3c0dnVnMzWThUN0xqMk9Ea1F0RTkxSThiU25wMV9EWDJiQW94VWFnZXhNZC0tMXA1bEpKRTVuWk10WnBVajlpRVM5TXVjRXlWeFUyb1N5NzNWdDdGNklZTnZPaHNVTERDcHFiTEtuQ3V6TkxxWWo2WFhMSzFoVjVDcVpjTG5DWkQwRlJLTE9kTTExdzBJ?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-12-15T13:37:00Z",
-   "id": "0c8bdd084835",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "Key Factors Driving the Cryogenic Vaporizer Market: Rising",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzQxaVp3RE1xYldyS19BQk8wOC0tSS1pSXlQcjZpa25tOHNhYmpVbjlISG9oTXBUYnhzdzJ0Ql96SXpMa0VpM0djS1gwd1l5R3VTU2pFYnNYWDNLTFppWFI4WjhTUV9TWFpVT3dTcWFTeGowUjkwMzFSQ1ZaeWJlbkZSR1F0am5XVXlpeTVhUzczLWE5V0xXeA?oc=5",
-   "source": "openPR.com",
-   "date": "2026-12-15T13:25:01Z",
-   "id": "91642aeb8a4c",
-   "cat": "auto",
-   "region": "en",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "Drive Wire Market Growth Through 2035 Supported by Industrial Automation and Equipment Demand",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWtlSkFjalRRTXpzNTlmZk8wamI2bTlsaGx3UkxUSzF4cG9XNWs1U1hpS01qVDNfTzN6OHAxTHR3N1NlclYyZmxlTTFxUVlKd012YzliR0FqWjJPVmdfOTBHVXQ5cFpQVC05dWI4a2NHZzVvSmV1WnRNTU0xMnlnbVpaODN6dkx3NFFVcHl6ejN0VDBoYThONFNTNUp3Q0RLX1hvN3lSd2FNa05GVG9md0hoaS0wbkF5eEFyeENnWkI?oc=5",
+   "title": "Freeze-Drying Sample Preparation Systems Market Outlook to 2035",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3RFeGlpV1V4djNJRldvZUt2eWt5VEl3RGtlbFREanVYWmQ4ZGlJamlhLXdzTGVjaVpZaWpfLVprelBMZGwyb0JPV293eXgyWl9rQ2JQdllFU0R5VHUzeWg1NEdhVEcyM1NzNVlpWEczWFVNTFBDMEJyYVlCbThoOHd2dUVwTVpRRXd3UW9CTUdOM0ZGMTJTXw?oc=5",
    "source": "IndexBox",
-   "date": "2026-12-15T13:21:07Z",
-   "id": "910fa7baaf30",
+   "date": "2026-12-16T06:26:14Z",
+   "id": "b4b1014e9392",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Graphic Card Plant Setup Cost 2027: Manufacturing Business Plan, Startup Investment & Profitability Analysis",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFdrYzJYYTFPUUdnQThETlFwQ0p5LWxTR2d1TXRLZHdUTkJFNF8yc0NjWXpGcC1DY1h0Yk1PeUUwejZNa2k1aHVqbTJwSUdwRnRMSV96NjZ4cFEya0o3ajRTQ1RERFU0RmxtRElXTUtFVUxIUUpBZDZXb0lZRHNNUmppX3VPNmNUWldqVzVPSFBtUko2UVlYTw?oc=5",
+   "title": "ENRELY Presents Electrical Safety Solutions as a Global Leading electrical safety system management technology Company",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYVgwYmVlWWtTM2xtWnlZekdXZTZuc3JMd05SQzBJaXlDN1RXVmNTX3dRdHVKTlJhc1NSenhmZ081cUNzWGh4QmhoWGhaakdFbFBjTUJ0d3N0UEdhV2Y4OUxGNnlEd3BGRTlvakhjaVo3U3RwSWZBUGhGalJvdFZ1U183MmtNeEUzSFhEVUFmT2dKY0ZKRkFrWkVEQl9vbERJSVI4a19LUUhjamoyYkhtTTR1Nm44aTA0NVBFZmdNUlBDMHVxcGF0bjdPajFDQ3RuQVhHVndadjMyUGdKYVVSTHdENmRtUmpCa0t3NjNFSEZOek0wb2NJbQ?oc=5",
+   "source": "EIN Presswire",
+   "date": "2026-12-16T06:08:00Z",
+   "id": "87124b624d74",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Industrial Control Systems Security Market to Reach USD 27.90",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3hVU0poUjREaTk1bHZpRm9tVHJMOUE3ZlIwTWRmWmNuNUttMnVYaGFDSlRjWU92ODBEOHRtRDVmV281Ym4yUW9OR3JkaUVnSnZrUVRzZ3pwSmZGQWNlaXoxaTRESDA4Ym9odm1NUWJ5Z0l1SHV3eFlhdXZROTJNZ0RvWGNXcmVnbXZLOEJXbmpFN25jdGk3TWxvekI2UQ?oc=5",
    "source": "openPR.com",
-   "date": "2026-12-15T13:19:26Z",
-   "id": "660834cb242d",
+   "date": "2026-12-16T05:53:19Z",
+   "id": "4b203c04a0a7",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnBSdXJ2YjNuc0lieFpWTmJsU3NRQXJVQTRJY3RZM1F0NHUydWZFTzZuMDE0b0ljeTgyZDJaQ0xHR2RpRW16UkV5dGxIUDVJRkRzcVotX1YyelN5TzI2bzN5WEZiU3FTUExNaXdnVjFEb2xwbDd3U3R0N2VsOFlfcy1CUmFKMXRFLURQeTZZVE1iSkFxQjQ1V21zMXh2QnpRMVE?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-12-15T13:02:00Z",
-   "id": "0f939f83c3ab",
+   "title": "TE Connectivity plc (TEL) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Y1h3S3pmSGVLa3BEQ0FRTUFkb2o5am5nYk9oaEpWQmVtdkNvMnFwa1kxWW9JeGQ0RUszejROSHZfSUVUYWhSWmtDOFg2emky?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-16T05:50:06Z",
+   "id": "3d99b1beedf7",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "From Measurement and Control to Industrial AI: What JEMIMA's Mid-Term Outlook Reveals About the Future of Industrial Automation",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2I4OGVGcUdMUFhORkwtbEJJY0dqR2ZiZUVQM2NvVEsxbE5wbmdiRmtWRmZoM3N4NDBKbWIxa2ZlSVJIRmZHWnlpcjM4OVJfNlB6T0Q1OHE5dWhyajRLVF9vVXdyOVhadDRRMnRqUGs0bmJnbUtqdS05QWZYQ0hnemd1TXFvTjB2dkp6ZzVFSF8zZTFTUXk3Unk0NklVU0F5YjNpUUFPYkx3MC1Sd3FWSEF3?oc=5",
-   "source": "ARC Advisory",
-   "date": "2026-12-15T12:00:00Z",
-   "id": "fcaa77a26452",
+   "title": "LG CNS, 스마트팜 확장 전략 美 확대…텍사스 투자 '기웃'",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11OGpGaFc2WXQzNWozSzd0YXJBbHJYZnhQNkhuSXBFZnpPYzVFVG9ESjhBaEFmZ2k1YXllSWFLVU92NlhHTHpmdEtXWFNHbUtJRDhERlE5dFpSZXVWbFR6Y1ZzSQ?oc=5",
+   "source": "더구루",
+   "date": "2026-12-16T05:44:10Z",
+   "id": "0130f0065569",
    "cat": "auto",
-   "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Goldman Sachs Maintains Rockwell Automation(ROK.US) With Hold Rating, Maintains Target Price $447",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObjNwck9NdS1FOHdTcjdWTHJ1OUxUdWkxR3RDSHhIRXluT3NzTnIyRXlOejI1QnhFeTJOcFMwbW51TUt2Yjd1d1pPdmVTZU4telZLOUJwb1F3VzM3QjM5MUxLQjRJcWlHWUtiZ2lZWXJMYmRTeEhkTGNhZG0tU2UxMVBTVkdZWFlUSWlRV210S2hRblowLUtONk5CaDduUXVyUU1FdEJsY0RBV1FKTlhsNWJmY2d5RU51YnA4VA?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-15T11:37:23Z",
-   "id": "434a2005a7e5",
+   "title": "United States Air Quality Control Systems Market Shifts Toward",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEpvOGtGYkJjYW5RbUk2OGFwQkY4MFdyY2g1d0VWdFgzMS1tU05WX3FMYzJjNm52bDdmTkhfalQ0V01Zdk1SMUxMb3hnanBwSzJ5d0xFdGp3Y3NuSkhWS0FPRmpNWDVDaTZYZURmeGJ3TnQ4YTd3dVZZWmFZdDg4OXJFX2I3YnFfSVZWMG54Qk1yOWdWWHJWZmxjVXR1UUU?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-16T05:41:32Z",
+   "id": "6ea04a7bf6e8",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
   },
   {
-   "title": "Interview: Cisco’s Jeremy Foster on the infrastructure gap in manufacturing physical AI",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWcwMVJtVEpRUTdjYkZCeUpkRE84LVdEX212QVFobVp2TVVVRHRkWEp4YjZ1ZDRiVEZ6QzNwUzFLV0FJVTFFN0dqb0IxMFEzT0NqbWVIVTF0dWJaX2hwWjc0RlRhRk9sQjgwUUxJU3B2UmNuWGdkOTV4c2ROQVJUWW5ESkh6WVZnTEZvUGRlVmRnZEF5OFREakE2UEVOVU5Ud2JmblNERk9VMjVIX1JhRzRVanctZHB4RGRhTndxcEdBUFkxOW5JVnE1MzNBVVVXUGYtMmYxZlVyQQ?oc=5",
-   "source": "Robotics & Automation News",
-   "date": "2026-12-15T11:10:29Z",
-   "id": "328f1053b00c",
+   "title": "UP Board plans 11 new-age technology courses for classes 9 to 12; check full list of proposed trades",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS1dxbDFwSmxtdjVYSlM4M2cxR2JsVVBuR2FBdG5EcXYzMzNJaE5BYnA1a0gxQ2JNNGxXUXM5Z1BNVjFRX05RZW8zQVZoUDdmY3NySE1ZRF9RcDQySUxMc1RSRTNKZGg0V2hJclBFRnBLVl9lQUFWUjJwQ3I1S1J6RkhPNGFEWWs5YnJ5MDV4R1NucGRhd0tWVk4tV1FES2hvMno3RVdMeGRNS2V4QVpuQjllSlR2WXl0SWtHcWlTNjNEX3ZUXzFiYkdNVFFRdkd6aVhQOE5SazhGcGoxeUtCbGgzM0pWWXhETnRDSFd1Szc2aFM3NVBN0gH3AUFVX3lxTE9LV3FsMXBKbG12NVhKUzgzZzFHYmxVUG5HYUF0bkRxdjMzM0loTkFicDVrSDFDYk00bFdRczlnUE1WMVFfTlFlbzNBVmhQN2Zjc3JITVlEX1FwNDJJTExzVFJFM0pkaDRXaElyUEVGcEtWX2VBQVZSMnBDcjVLUnpGSE80YURZazlicnkwNXhHU25wZGF3S1ZWTi1XUURLaG8yejdFV0x4ZE1LZXhBWm5COWVKVHZZeXRJa0dxaVM2M0RfdlRfMWJiR01UUVF2R3ppWFA4TlJrOEZwajF5S0JsaDMzSlZZeEROdENIV3VLNzZoUzc1UE0?oc=5",
+   "source": "Moneycontrol.com",
+   "date": "2026-12-16T05:27:47Z",
+   "id": "db146beb22c9",
    "cat": "auto",
    "region": "en",
-   "first": "2026-12-15T15:51:30Z"
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Braskem Strengthens Industrial Cybersecurity with SecureOT Platform by Rockwell Automation",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelo2Q1FuT21SRXBWejZTTWVRVmJsVlFJMGtJYng4WTdMMzdodGY0aVVmaE9FdjI4QllXZUxZUWM3NVF0WjlQcFlhek4zNmNnQ2Z0anZqVFVpVDlQeGxZdHRFZkdDcUlESEZ3TmFqalY5OVc3OHJXYk9PVm1SVkNya3FvSmlReGZIWUduUnZDUGJmUHZtcEpaWF9IelUwZHBSMF9KNm1sZm44bzBoNGpZeDFiVS05OGtnY0E?oc=5",
+   "source": "Process and Control Today",
+   "date": "2026-12-16T05:05:01Z",
+   "id": "e6937e7f8d24",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Top 10 Best Industrial Maintenance Companies In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2x6SHNyZ1ozVWZkZHBUdWxyOGpQSWczUW9USHRpRFVUYzBPZFFYUk1vYzZXb2pHVjVIQWdad2JLTFFFVlRlOEFDYUlwR1lKUmNRX2l4Y1dQUXdkYVRxZW51aGRPZFhidzFaM2ZiY3hMV2U1UDBUeDktd3hleERGcFpYTzh0LU12OWxLbm5FSHhfTWlPcDdDRFhvM3lvQQ?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-16T05:00:42Z",
+   "id": "37a8cf2805af",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Top 10 Best Industrial IoT Companies In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1ZsUzYzOGVoWVJfaHZNRjFiNmdoMFU2cHc2OHFLQ0FaUjhLZEgtQk9YR2s2ZEdBa2l2Q3p2Smdha2hkSTNiWTgtblZiYnNUaVpsbHlyUXQ2bUFrNG9JUjFGQTB5cDk3NHhQdFlXVjVxNUtyUkhFblNsTUFjcE1hSkNSNGZ5N0N0NEF5ZkJ3Q0lUMzA?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-16T04:53:22Z",
+   "id": "ace84d98104c",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Top 10 Best Industrial Equipment Manufacturers In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONk9SVlltVnRNc3k5MU53blIxam91cXNick16R2pFek96NURMcWtMRFA2cnpCZmp3VTkybndSRGFNRS04aFlyVm1WN0RXbGVQU2lrU3d1UUhSY3NqZU9ZLThOam1tcXpGa0VqcVF0dFhfQUFWNGZMVEJYa3RNcHBEZGI4SFBnaG1Oa3NjRDBGeEc4OF9XS0xFOS0waDZiVGt1?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-16T04:46:48Z",
+   "id": "7c235dc595ff",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "Top 10 Best Industrial Cooling Companies In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVS10b2JFUGVhNWl0X0NuM2RKZExvai1EeFpzQ3pvSjdRd1JWdlg0NV9KTmtBU3p2SWViLWQ2X05mOWpyYzhTVE5HMmJDRWJTbU1lUVI5eUNuV0JyS1pfV25aTWtoaVhhOHRMODNPYlFMdl9QWEdZTHJLbWI1aXkxZnU5akZrWkFqWjhFOVZwdlVRcENhMFA2MA?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-16T04:39:15Z",
+   "id": "91aca4ab75aa",
+   "cat": "auto",
+   "region": "en",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "공장 자동화·생산라인 검사 확대로 2035년까지 성장하는 광학 문자 인식 시스템 시장 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkx6V1ljM2hTcFVUampBMjZ5ZkVLVUJsc0ZPamxXNlMwYkc2bXZjaUYzUVlnYm1OckZuakxyQ21YSXhsWUl3UmN6c3c5bU04Vkt4ODVUMkk3b0dUUmczSFlOZ21oaHpGUjEyN1N6bV9TcTc0WWtiWWhFb0psSlpSMnc1Z2dFdV9sWWVrWC1PZGE3cW5aUGpzakVRdzlfcnRlOW04Y3J0Ml9QbUViZng4UkduTFlJQm9hUGR6NDQyTFFwMUhJVEJnTThBQ2hIRXNCRi1TR2s4eXpKSDA?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-16T03:36:14Z",
+   "id": "28c49e47b127",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "[AW 2027 프리뷰-인터뷰] “안전을 생산성의 기반으로…세펙트, 통합 산업안전 솔루션 강화”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMHlmWGt4RktlUnVmTXRrUkRmLS1aYThrWWVpQVIyWnMxX0RXeVVhNkhOUk9ZNDhSY3h2MlBsekozY3ZoRFozQnhoMUdoMm45TEJWYmh6LXlBbnJxNnZN?oc=5",
+   "source": "헬로티",
+   "date": "2026-12-16T01:31:22Z",
+   "id": "50e257d5fecb",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "먹기만 한다고요? ‘플라스틱’도 됩니다…나프타 품귀에 ‘이것’ 주목",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LMUs3ZlZqTFBzcmJTUWladHMyN2tHVTlyV0NYLVBVcFpmWnVUQXgta3hjQXR1X3FKZ1R2Vlh2SGE2YllCamFRSklJRGFnTElTU21RN2VIV3BnVHR1Nmw2VU1VSQ?oc=5",
+   "source": "한겨레",
+   "date": "2026-12-15T23:46:00Z",
+   "id": "1bd2fa6b1e3d",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "\"AI가 약 만드는 시대…제약 공장도 자율제조 진화\"",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pVkROdHJjUGUxNXFVQUtTNC0zdWRNWmlnOU96QTlmSmpVbEc3X0NLR0lhVS04VDdIbFdtLVNxdWU3QUgwQWQ3QnQ5WlQ0am02dHZnR0ZsQXotWXVSdFZZMjNYUkNhcU56bjVsQjZn?oc=5",
+   "source": "팜이데일리",
+   "date": "2026-12-15T22:00:05Z",
+   "id": "255e9c70bffe",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "삼성E&A, 올해 신규 수주 17조원 돌파…창사 이래 최대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZSktKNWNDcTFlcFpNakRmYWN1MVN4QVBzT3Z3clViT2g4NFdhMWhaaElFUmxqWXZuSnBjOEhoYTU0YzJOWTFMcHlCQk1ZVjdIUDNXWloxNGZ6OS1DenBaS1I2Wm41YzJfYXZv?oc=5",
+   "source": "CEO스코어데일리",
+   "date": "2026-12-15T22:00:00Z",
+   "id": "0c864efd8ba0",
+   "cat": "rie",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5",
+   "source": "뉴스밸류",
+   "date": "2026-12-15T21:00:00Z",
+   "id": "d576e6073730",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
+  },
+  {
+   "title": "퍼시픽은 스마트 공장 건설 프로젝트 34건을 완료했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlpka3NVNU9fbFJ6VmN6bzloTnRNM3dmd0o1SUFJdndyMWJLa1psTmV3SHJIclRwZ3dDb2Rrd0NoOTZPVVJQMjA1TkFaelFSZkNyWHVtLU1lelpSTnFqSVU3VlVpcG1tcTdHdG85VW1TTzNWODRFQVRhTVlOaUJDc1czZlNrOU9JeHJNeTdmOFJjd043R3Jr?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-15T20:33:29Z",
+   "id": "a74965015e56",
+   "cat": "auto",
+   "region": "kr",
+   "first": "2026-12-16T09:40:14Z"
   },
   {
    "title": "인천 송도 바이오클러스터 생산시설 증설 주춤… 삼성바이오·셀트리온 “추진 계획 변함없어”",
@@ -223,16 +363,6 @@
    "id": "31aee4f405fc",
    "cat": "auto",
    "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "Advancing aluminum casting technology: How Almex USA achieved 1,320mm billet and automation",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2trdTU4WnA1YnpKWHlFTXVXcGt0LVJSblFMWUxlS3dfU1lmMDRnRlRxOG5WOGRiQXVyZlpYaU5rQ19aNk9HTXFxcmhmS1VBc00zZVQ4Mmo3SmxaeFNHVmhYLWFPckZTZDk0N2RBZDhqdjNwRVRtdWFPOWpqbFBHVFFJWVlBNFRoeHBvQlJiNXBaYnZDQmQwNUdvTkk0UXp0SEFDWm1rYmtvLUV1SUlvbEVVa2ROMkM3YzhPU2h1TlRVVUxQRGc?oc=5",
-   "source": "AL Circle",
-   "date": "2026-12-15T10:15:18Z",
-   "id": "da7dbe97cc33",
-   "cat": "auto",
-   "region": "en",
    "first": "2026-12-15T15:51:30Z"
   },
   {
@@ -306,82 +436,12 @@
    "first": "2026-12-15T15:51:30Z"
   },
   {
-   "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] 나우리, '보급형 로컬 LLM' 객관적 입증",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pWlFJQlVsc2dCQVUtaTJsQkpFYnZQYjJzVXQ1SUVPRnRVZHVhMkFKQkhPcDJkdVJORGN0anl5S0llVEhaRFZ6TjVTWll1UQ?oc=5",
-   "source": "전자신문",
-   "date": "2026-12-15T05:00:00Z",
-   "id": "d652be221915",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "IT서비스 차익 매물 출회와 핀테크 매수 교차…더즌·쿠콘 수급 집중",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ubTJ3b0xaT1ZWLTBCbkE3S3ZrdkVzOVF4X0VZWHAzRGFRRG02amkyRHBVa1FBZFl3SjBRM3Z6WlFlcTNGczR0S253N2lrbm5rWndJeE5WYXowaVdVSE4xNXZQcndaUktQNDRyaDF4Qnl6dTDSAXdBVV95cUxOczBHOFYtYXk1NTgzbG13RDdZNnBqSUptal9KZE9oZUQ0Tk5jNzJlaXVUMWVodUswYWhCMWx0X1FPU2FZUHVQOF9MdDRLeU1iRDMtZ0xiM0kzZjFJdkJWOW5wdzZYSnFkZktzbjlLRUJ6cGlnUnhHUQ?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-15T04:46:50Z",
-   "id": "ddfd73a29a27",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "[AW 2027 프리뷰] 모벤시스, 하드웨어 교체 대신 라이선스 업그레이드로 기능 넓히는 모션 제어 선봬",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2bi1SUzJhUFVOX2RKQzZyR0FJdGZNQWZpVXFodVQ1VWRpS01JejRKRFVGWnNHYVFQNjRjeExYX0pMUEtxbU9JNGV6UTdOekdvTkdtamx3OFA0QlA3SHhj?oc=5",
-   "source": "헬로티",
-   "date": "2026-12-15T04:32:30Z",
-   "id": "7c81736e185e",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "[AW 2027 프리뷰] 브이넷코리아, 서버 거치지 않고 디바이스에서 AI 이상 탐지...엣지 NPU 기반 예지보전 공개",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBldDh6NDVzbFdmMERZVlhqbVF4TEprYzJzZUZPRzduUDJEa2JXNjRQN1JZR3Y5ZVRVUWZJRFNRSEp3SVRSWlZxVzhUZjZDTE9wd0otV2lOSzQ5TEVfS19j?oc=5",
-   "source": "헬로티",
-   "date": "2026-12-15T04:27:28Z",
-   "id": "c450bbddc590",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
    "title": "[현대코퍼레이션50년-9]미국 서부 발전소 변압기 수주",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vbnVmdkt2U0V5R2k5dGlUTTk5bjBqTE5tc2NwdzltTjFEZHQzbmJuV01Hb3hzQzVIdHRKOTBwdk1IX3BKQ0paSnAzMGpwWkMwU2JrMlEya0JCcTVNZkUybkstWG9QS0ZUd2NfZC1OQnVYN1ZkSkxDYjlmQjI?oc=5",
    "source": "빅데이터뉴스",
    "date": "2026-12-15T02:51:57Z",
    "id": "55288d414aee",
    "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "전력 인프라 숨 고르기 속 비츠로시스 독주…단기 수급 이동 왜 생겼나",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xT0I5Sy1MMUlOendGRjBjT2tCa1BFbjRUcktNcm9OUW5ZWVctaXdGTDduNUc5UjBKN2p0cUZLVzNoYUowUFl2Z21kNmYya082SjR3ZUJzeWVwV294ektsRTh6OVd3SXBDWVlXWkQ0dkFfclXSAXdBVV95cUxPLWpYaXFXUDZ6RGF4QXBTZjY5amJ1SGc4LW1iZG5mWkRELThZNEtDeGpsSjZaN0lLUjM4dFNNZnVwNjQyakxzck11NV81SGx5cEZuSmVUUmFqMnJCSG5sRUR6T1hRVG03VVVIQ0V1Y3d4OWM5LXdEZw?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-15T01:37:50Z",
-   "id": "2a3db53f0c81",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "월간 프린팅 코리아 2026년 12월호 통권 294호",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmJlWllxZ2JIclMzYXNaLWJLSERJTGY5dnp6UkNwLXViVF9aZzMxRmJBam43My1wdXZPb0xSVG1hOWlaUWJZR0NRaFJheVB3eFZ0bDBFc0I5UnUydm1HemZ1RjF3LTY0QVJLWXUzS01PbkplVFJzWWZSNDJHeTlWWmt3aWd4Q2JQMUdyTlRNNU1vQVFvSzRwcnhFeHRfVU9oakFNcWxSVXJXcnZfcklVcmtsQnhoOGM?oc=5",
-   "source": "프린팅코리아",
-   "date": "2026-12-15T00:37:15Z",
-   "id": "793837456edf",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "히타치(6501 JP), 디지털 트윈으로 공장 사이버 공격 모의훈련…방어책 수립 2시간 내 목표",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqQ0MxSF9VU0hWVHB6TWRqTTVTTDNNbWo0LWJLYTAteFpDTW84QTdDc0xoSW1oYzNjSVpxVE4zenZhVFdhbnlwNFVhV3ZvVmM1Y0k1a3ZJc0ViaFl5eW1FblZnbC1HSkpNTjd2bWh3?oc=5",
-   "source": "알파경제",
-   "date": "2026-12-14T23:55:26Z",
-   "id": "9511e02fe260",
-   "cat": "auto",
    "region": "kr",
    "first": "2026-12-15T15:51:30Z"
   },
@@ -396,16 +456,6 @@
    "first": "2026-12-15T15:51:30Z"
   },
   {
-   "title": "[Tomorrow is decacorn] [나비프라] 로봇 재위치 인식용 VPS 개발…무인지게차 본격 적용",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieE5aUHMzc0YxaG83ZTRDaVh0MkRfbWE5R2RtTmhkcVNOY0k2dEhLd1VKb0lwNFozbjJPYXRoLTUyTU5FSTZFM0s2SFM1dWpMS2dLSEdXOFh6WVp6X0ZJbTY4MVFlWnVYRFY1dlhMYw?oc=5",
-   "source": "비즈니스리포트",
-   "date": "2026-12-14T21:25:00Z",
-   "id": "545cd9834288",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
    "title": "[중국 특징주] 中 'BOMESC', 9320억원 규모 해외 플랜트 2건 잇단 수주",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjZVVJeFB5WjI4Zm84X2ttV2ZJVnhBdTJxNTFoYWZYLWEyOGV6N3drVHlDYUVkZm9oVWdRY3p5dzZiQTQwVXM4ZWdzUzdFMUdLTzZDRzZIc1dlY1p6?oc=5",
    "source": "뉴스핌",
@@ -416,42 +466,12 @@
    "first": "2026-12-15T15:51:30Z"
   },
   {
-   "title": "셀 케이스 실링 장비 시장 2035년 전망: 기가팩토리 수요와 셀 포맷 진화가 성장 견인 - 뉴스 및 통계",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS3ltM3BHZ3dwTG9MM1ZHSjlUdWlRSkU5Q1dNeXk1TnBuT1dtTGU4VVNiMkVnUVloTWFRSUNCNWQzb0FXZU5YaC1heERybGdUTTZadFJvLWNsRUFObVBGdFZhV2JOYWdWaFBqS3FXYlZ1WkNPX1FGT19QdGswbmNBWm0xaWxlUTY0eW5OWjhISVh4S3BwcVdmSUpkLUpOVXIxUFlQblFrX2FNX2JuVzRtcG1PdVl3bnMzU3hjLTl6Q1M2SThjREM4em9QakhYb29RZC1qTXlUWkhLSmY2NGxYbVFyQjNCdWU3NEE?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-14T12:36:07Z",
-   "id": "b79ffc58298c",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
    "title": "에이쓰리, 산업특화 ‘AI 에이전트’로 중기부 장관상",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Kd2M2TVBWbkU5WFRBRVBLWkhFcy03VjdzUzFYSDJZNi01dHVUeTdBNWN1aXE1ajMtcEV3dVZOV1dFN1Nlb2IyQTVjcEZfVXM2djgtQzBBRW92QVpNMlBCZHVoemVlaWJnNndIYw?oc=5",
    "source": "게임톡",
    "date": "2026-12-14T12:04:41Z",
    "id": "1ce23175bc8c",
    "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQkd6OWo2V0dfOUhfNkVzZHFSaVB4djFFd0s5Y3RyVkF6Ry1va0VYMk9YMkJ4U0lKWnpsc0IwejhPMWVFV2pBNkhJVldrSmk1RDVqMmFR?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-14T09:24:58Z",
-   "id": "f4620c66d977",
-   "cat": "auto",
-   "region": "kr",
-   "first": "2026-12-15T15:51:30Z"
-  },
-  {
-   "title": "中 ‘디지털화’ 속도전… 韓 ‘스마트 야드’ 지지부진 [초호황 K조선 기로에 서다]",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hbEpLdkptMEQ1QUNhaFVDTUZRUzZsSHVBNUwwTWNicWZySVNhazJpY1hHT0g4MFpkNXhXVjZvby0wNTVvdEk1cmRwWTdRQ0lnWFVrUHRYa0tVaGRzTHMya2pabWo3OTh4d0RlYjlOcDBlVUZCakJlalFTWQ?oc=5",
-   "source": "부산일보",
-   "date": "2026-12-14T09:18:24Z",
-   "id": "c9394cb38c83",
-   "cat": "auto",
    "region": "kr",
    "first": "2026-12-15T15:51:30Z"
   },
@@ -616,26 +636,6 @@
    "first": "2026-12-09T06:16:41Z"
   },
   {
-   "title": "[어바웃 삼성重] 해양플랜트 베테랑 윤균중 복귀…FLNG 실력 발휘하나",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93TkFUSFZXOTVZMGk1M1VwTFJOS1h6UE0tcFFwT3VDcjg3RXJkNlJaaWN6YmlnTE0wTU5ZZE9yamxXYWlUR2szekdRMm4yZnl1VXNEUFNrSGQ3MUJ3S3VINFEyTVFDUGJYaDl1LdIBbEFVX3lxTE93TkFUSFZXOTVZMGk1M1VwTFJOS1h6UE0tcFFwT3VDcjg3RXJkNlJaaWN6YmlnTE0wTU5ZZE9yamxXYWlUR2szekdRMm4yZnl1VXNEUFNrSGQ3MUJ3S3VINFEyTVFDUGJYaDl1LQ?oc=5",
-   "source": "블로터",
-   "date": "2026-12-09T02:25:37Z",
-   "id": "94b0521995a6",
-   "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-10T10:04:29Z"
-  },
-  {
-   "title": "'HD현대·삼성중공업 수주 경쟁' 호주 최대 가스전 해양플랜트 초기연구 업체 2곳 압축",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CYnU4TWVUY1Q5S0llaGsxVExlWTZpY3FhMG9JTWFfZDZNc2hlcy1pNHd2YTNKclY4WWdXM1U3VFYtS3RrNXVjUzJHamk0OU9MZHNKdHczb1VaRGttbjFoa0lKMA?oc=5",
-   "source": "더구루",
-   "date": "2026-12-09T01:10:06Z",
-   "id": "26e93df97dc5",
-   "cat": "rie",
-   "region": "kr",
-   "first": "2026-12-09T06:16:41Z"
-  },
-  {
    "title": "Mexico's CFE seals contracts for 1,538MW of new gas-fired capacity",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUV1QndyLXNMelBQRS1RSE9FcW9ONnRhTUhaQ1EwNzlBWWR0TVFmRWxyRExUZ1AxUEx0WHBLa284T3NPTVl0am12SjMzdVo1TEtVanpOeHNSWF80Y0VRZHczZzBUclkzVG5EU0pBcmpveUFnU2NTal9pRy1USDhhM1FrRGhPTm1VNEwtNVN3NTM2aHdsYzRnandCRi1zbFpG?oc=5",
    "source": "BNamericas",
@@ -714,16 +714,6 @@
    "cat": "rie",
    "region": "en",
    "first": "2026-12-03T21:16:20Z"
-  },
-  {
-   "title": "GlobalData: oil and gas contractors turn to niche growth avenues as their core market shrinks",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaDRyOVNHcXJQNHIxRkV3QU1TSHhObzFLeTl1M3Z0d2hCcndMcVVkdFdVZGtoUnE1QWRQcHVEc3Z4Z1hUNzgtX2I0NVhDSDBEZ0dOR1pGWWNIdmRXRk41VXZTZHIxaG5DcFVOdlY5WS1kQWEyVFVoOV9jQXI3ZFlvdTV4dFZXY0Iwemp1TGNxUWtTMlFVWk13M0kzQXFmNTVfOXhadXUxdGNSSmxISVF0SExraEpxWnVDZTRLUmtLVWVYZjM2Nl9LUGhFWVZraUxyd2hVS2FaekVaU2lHSW5XMERSWGE0TXdBaV9DcmdR?oc=5",
-   "source": "Hydrocarbon Engineering",
-   "date": "2026-12-02T09:00:22Z",
-   "id": "b103a59ada82",
-   "cat": "rie",
-   "region": "en",
-   "first": "2026-12-02T17:07:46Z"
   }
  ]
 }
