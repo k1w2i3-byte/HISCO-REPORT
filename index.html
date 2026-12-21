@@ -390,6 +390,32 @@ table.ikv tr:last-child th,table.ikv tr:last-child td{border-bottom:0}
 .top .sub{flex:1 1 0;min-width:0;height:2.6em;overflow:hidden;display:flex;flex-wrap:wrap;align-content:flex-start}
 .top .sub::before{content:"";flex:none;width:0;height:2.6em}
 .top .sub span{flex:none;display:block;height:2.6em;white-space:nowrap}
+/* 사업계획서 */
+.pbox{display:flex;flex-direction:column;gap:14px}
+.pvs{font-size:14px;font-weight:700}
+.kcard.pk h3,.note.pk,.slist.pk small,.slist.pk b{word-break:keep-all}
+table.stab.pk td.w{color:var(--muted);font-weight:600;font-size:12px}
+table.stab.pk td.pup{color:var(--pos);font-weight:700}
+table.stab.pk td.neg{color:var(--neg);font-weight:700}
+table.stab.pk tbody th{overflow-wrap:normal;word-break:keep-all}
+table.stab.pk th,table.stab.pk td{padding-left:6px}
+table.stab.pk th:first-child{padding-left:0}
+table.stab.pk tr.grp th:first-child{padding-left:8px}
+table.stab.pk tr.mem th:first-child{padding-left:18px}
+@media (min-width:390px){table.stab.pk tr.mem th{white-space:nowrap}}
+@media (max-width:339px){table.stab.pk th,table.stab.pk td{font-size:12.5px;padding-left:4px}table.stab.pk tr.mem th:first-child{padding-left:10px}table.stab.pk thead th{font-size:11px}}
+.pseg{gap:6px;flex-wrap:nowrap;flex:none}
+.pseg .chip{position:relative;padding:4px 12px;font-size:12.5px}
+.pseg .chip::before{content:"";position:absolute;left:-2px;right:-2px;top:-9px;bottom:-9px}
+.slist .v.pv2{font-weight:600}
+.pbd{display:inline-block;min-width:38px;text-align:center;font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 7px;line-height:1.5}
+.pbd.a{background:var(--navy);color:#fff}
+.pbd.b{background:var(--tint);color:var(--accent)}
+.pbd.c{background:var(--bg);color:var(--muted)}
+.pul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6;word-break:keep-all}
+.pul li{margin:2px 0}
+.pkey{background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;font-weight:700;line-height:1.5;word-break:keep-all}
+.icard.pwait{opacity:.62}
 </style>
 </head>
 <body>
@@ -402,7 +428,6 @@ table.ikv tr:last-child th,table.ikv tr:last-child td{border-bottom:0}
   </header>
   <div id="khead" hidden></div>
   <main id="view"><div class="msg">불러오는 중입니다.</div></main>
-  <nav class="tabs" id="ntabs" aria-label="최신뉴스 분류" hidden></nav>
   <nav class="tabs" id="ktabs" aria-label="KR2사업부 보고 구분" hidden></nav>
   <nav class="tabs" id="btabs" aria-label="경영실적 메뉴">
     <button type="button" id="tab-reports" data-tab="reports">보고서</button>
@@ -426,7 +451,7 @@ table.ikv tr:last-child th,table.ikv tr:last-child td{border-bottom:0}
 <script>
 (function(){
 "use strict";
-var SCOPE="ALL";var VAULT={"salt":"wE72PWt5P2cr4S9WVVO7WA==","iter":600000,"sets":["a","b","c","d"]};var locked=true,aesKey=null,lockMsg="",lockBusy=false;
+var SCOPE="ALL";var VAULT={"salt":"wE72PWt5P2cr4S9WVVO7WA==","iter":600000,"sets":["a","b","c","d"],"plan":["a","b","c"]};var locked=true,aesKey=null,lockMsg="",lockBusy=false;
 var SCOPES={
   ALL:{name:"전사",divs:["ALL","FI","SI","KR2"],pages:null},
   FI:{name:"계측기",divs:["FI"],pages:["cover","prod","goods"]},
@@ -442,7 +467,7 @@ var ROWS=[["rev","매출액","main"],["cogs","매출원가","main"],["mat","재�
   ["sga","판관비","main"],["sP","직접인건비","sub"],["sE","직접관리비","sub"],["sIP","간접인건비","sub"],["sIE","간접관리비","sub"],["op","영업이익","total"]];
 var ALLOWED={};SC.divs.forEach(function(d){TREE[d].forEach(function(u){ALLOWED[u]=1})});
 
-var state={tab:"reports",open:false,newsOpen:false,divOpen:false,f:{view:"list",id:null},k:{sec:"stock",sv:"sum",view:"month",date:null,rep:null,det:null,dk:0},news:null,newsErr:false,newsBusy:false,nregion:"kr",ntab:"inst",reports:[],ry:null,py:null,pv:"range",ym:"rev",loaded:false,stale:false,err:"",from:null,to:null,div:SC.divs[0],unit:SC.divs[0],canEdit:false,log:[]};
+var state={tab:"reports",open:false,divOpen:false,planOpen:false,p:{y:null,doc:null,view:null,sw:{}},f:{view:"list",id:null},k:{sec:"stock",sv:"sum",view:"month",date:null,rep:null,det:null,dk:0},reports:[],ry:null,py:null,pv:"range",ym:"rev",loaded:false,stale:false,err:"",from:null,to:null,div:SC.divs[0],unit:SC.divs[0],canEdit:false,log:[]};
 var cap={db:null,user:null,assets:null,downloads:null};
 var cur={bytes:null,name:"",token:0};
 var base=[],dbDocs=[],baseDone=false;
@@ -468,18 +493,18 @@ function unitOf(r,u){var x=r.units&&r.units[u];return (x&&typeof x==="object")?x
 function render(){
   $("badge").textContent=locked?"잠김":(SC.name+(SCOPE==="ALL"?"":" 부문")+" · 잠금");
   $("home").hidden=locked;
-  var onHome=state.tab==="reports",inK=state.tab==="kr2",inF=state.tab==="fi";
-  $("btabs").hidden=locked||inK||inF||(onHome&&!state.open);
-  $("ntabs").hidden=locked||!(onHome&&state.newsOpen);
-  $("khead").hidden=locked||!(inK||inF);$("ktabs").hidden=locked||!inK;
-  if(!$("ntabs").hidden)renderNewsTabs();
+  if(state.tab==="plan"&&(locked||!pDoc()))state.tab="reports";
+  var onHome=state.tab==="reports",inK=state.tab==="kr2",inF=state.tab==="fi",inP=state.tab==="plan";
+  $("btabs").hidden=locked||inK||inF||inP||(onHome&&!state.open);
+  $("khead").hidden=locked||!(inK||inF||inP);$("ktabs").hidden=locked||!inK;
   if(!locked&&inK){renderKHead();renderKTabs()}
   if(!locked&&inF)renderFHead();
+  if(!locked&&inP)renderPHead();
   if(locked){var lv=$("view");lv.textContent="";renderLock(lv);return}
   ["reports","pl","fin","admin"].forEach(function(t){var b=$("tab-"+t);if(state.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   $("tab-admin").hidden=true;
   var v=$("view");v.textContent="";
-  if(inF)renderFi(v);else if(inK)renderKr2(v);else if(state.tab==="pl")renderPL(v);else if(state.tab==="fin")renderFin(v);else renderReports(v);
+  if(inP)renderPlan(v);else if(inF)renderFi(v);else if(inK)renderKr2(v);else if(state.tab==="pl")renderPL(v);else if(state.tab==="fin")renderFin(v);else renderReports(v);
 }
 function statusMsg(){
   if(state.err)return el("div",{class:"msg",text:state.err});
@@ -489,57 +514,16 @@ function statusMsg(){
 
 var ICONS={
  chart:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="4" y="27" width="8" height="15" rx="1.5" fill="#6ea3ff"/><rect x="15" y="19" width="8" height="23" rx="1.5" fill="#9cc0ff"/><rect x="26" y="23" width="8" height="19" rx="1.5" fill="#6ea3ff"/><rect x="37" y="12" width="8" height="30" rx="1.5" fill="#ffffff"/><polyline points="8,21 19,12 30,16 41,5" fill="none" stroke="#ef2b2d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="5" r="2.6" fill="#ef2b2d"/></svg>',
- news:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="5" y="8" width="32" height="34" rx="3" fill="#ffffff"/><path d="M37 16h4a3 3 0 0 1 3 3v19a4 4 0 0 1-4 4h-3z" fill="#9cc0ff"/><rect x="9" y="12" width="24" height="5" rx="1" fill="#0b2a5b"/><rect x="9" y="21" width="11" height="9" rx="1" fill="#6ea3ff"/><rect x="23" y="21" width="10" height="2.4" rx="1" fill="#8a9bbd"/><rect x="23" y="26" width="10" height="2.4" rx="1" fill="#8a9bbd"/><rect x="9" y="33" width="24" height="2.4" rx="1" fill="#8a9bbd"/><rect x="9" y="37.5" width="16" height="2.4" rx="1" fill="#8a9bbd"/><circle cx="38" cy="9" r="5" fill="#ef2b2d"/></svg>',
  org:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="17" y="5" width="14" height="11" rx="2" fill="#ffffff"/><path d="M24 16v12M9 28v-6h30v6" fill="none" stroke="#9cc0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="28" width="12" height="13" rx="2" fill="#6ea3ff"/><rect x="18" y="28" width="12" height="13" rx="2" fill="#9cc0ff"/><rect x="33" y="28" width="12" height="13" rx="2" fill="#6ea3ff"/><circle cx="42" cy="27" r="3.4" fill="#ef2b2d"/></svg>',
  fi:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="21" y="3" width="6" height="7" rx="1" fill="#9cc0ff"/><circle cx="24" cy="27" r="17" fill="#ffffff"/><path d="M12 27a12 12 0 0 1 24 0" fill="none" stroke="#8a9bbd" stroke-width="2.4" stroke-linecap="round"/><path d="M24 27l8-10" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="27" r="3.2" fill="#0b2a5b"/></svg>',
  eng:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><circle cx="21" cy="27" r="13.5" fill="none" stroke="#9cc0ff" stroke-width="7" stroke-dasharray="5.3 5.3"/><circle cx="21" cy="27" r="12" fill="#ffffff"/><circle cx="21" cy="27" r="4.6" fill="#0b2a5b"/><circle cx="37" cy="12" r="6" fill="none" stroke="#6ea3ff" stroke-width="4" stroke-dasharray="3.14 3.14"/><circle cx="37" cy="12" r="5" fill="#6ea3ff"/><circle cx="37" cy="12" r="1.9" fill="#ef2b2d"/></svg>',
  psi:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><path d="M4 20 24 7l20 13z" fill="#9cc0ff"/><rect x="8" y="20" width="32" height="21" rx="1.5" fill="#ffffff"/><rect x="20" y="27" width="8" height="14" rx="1" fill="#0b2a5b"/><rect x="11" y="24" width="6" height="6" rx="1" fill="#6ea3ff"/><rect x="31" y="24" width="6" height="6" rx="1" fill="#6ea3ff"/><rect x="31" y="34" width="6" height="3" rx="1" fill="#ef2b2d"/></svg>',
  kr2:'<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><rect x="5" y="10" width="38" height="27" rx="3" fill="#ffffff"/><rect x="9" y="14" width="6" height="19" rx="1" fill="#6ea3ff"/><rect x="17" y="14" width="6" height="19" rx="1" fill="#9cc0ff"/><rect x="25" y="14" width="6" height="19" rx="1" fill="#6ea3ff"/><rect x="33" y="14" width="6" height="19" rx="1" fill="#0b2a5b"/><circle cx="36" cy="18" r="2" fill="#ef2b2d"/><rect x="3" y="38" width="42" height="3.5" rx="1.7" fill="#9cc0ff"/></svg>'};
 function ico(k){var s=el("span",{class:"tico"});s.innerHTML=ICONS[k];return s}
-var NEWS_RAW="https://raw.githubusercontent.com/k1w2i3-byte/HISCO-REPORT/main/news/news.json",NEWS_KEY="hisco-news-read";
-var NCATS=[{id:"inst",name:"계측기기"},{id:"rie",name:"RIE·엔지니어링"},{id:"auto",name:"자동화시스템"}];
-function newsRead(){try{return JSON.parse(localStorage.getItem(NEWS_KEY)||"{}")||{}}catch(e){return {}}}
-function newsMark(ids,on){var r=newsRead();ids.forEach(function(id){if(on)r[id]=Date.now();else delete r[id]});try{localStorage.setItem(NEWS_KEY,JSON.stringify(r))}catch(e){}render()}
-function ago(iso){var d=new Date(iso);if(isNaN(d))return "";var h=(Date.now()-d.getTime())/36e5;if(h<1)return "방금";if(h<24)return Math.floor(h)+"시간 전";if(h<168)return Math.floor(h/24)+"일 전";return (d.getMonth()+1)+"월 "+d.getDate()+"일"}
-function loadNews(){
-  if(state.news||state.newsBusy)return;state.newsBusy=true;state.newsErr=false;
-  function get(u){return fetch(u+"?t="+Math.floor(Date.now()/6e5),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("http");return r.json()}).then(function(j){
-    if(!j||!Array.isArray(j.items))throw new Error("format");
-    return {updated:String(j.updated||""),items:j.items.filter(function(a){return a&&typeof a.id==="string"&&typeof a.title==="string"&&/^https:\/\//.test(String(a.link))}).map(function(a){
-      return {id:a.id,title:a.title.slice(0,200),link:a.link,source:String(a.source||"").slice(0,60),cat:String(a.cat),region:a.region==="en"?"en":"kr",first:String(a.first||""),date:String(a.date||"")}})}})}
-  get(NEWS_RAW).catch(function(){return get("news/news.json")}).then(function(d){state.news=d;state.newsBusy=false;render()}).catch(function(){state.newsErr=true;state.newsBusy=false;render()})}
-function newsUnread(cat){if(!state.news)return 0;var read=newsRead();return state.news.items.filter(function(a){return a.cat===cat&&a.region===state.nregion&&!read[a.id]}).length}
-function newsBlock(){
-  var wrap=el("div",{class:"list",id:"nlist"});
-  wrap.appendChild(el("div",{class:"chips"},[["kr","국내뉴스"],["en","해외뉴스"]].map(function(x){return el("button",{type:"button",class:"chip","aria-pressed":state.nregion===x[0]?"true":"false",text:x[1],onclick:function(){state.nregion=x[0];render()}})})));
-  if(state.newsErr){wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오지 못했습니다. 네트워크를 확인해 주세요."}));return wrap}
-  if(!state.news){wrap.appendChild(el("div",{class:"msg",text:"뉴스를 불러오는 중입니다."}));return wrap}
-  if(!state.news.items.length){wrap.appendChild(el("div",{class:"msg",text:"아직 수집된 뉴스가 없습니다. 매일 오전 7시에 자동으로 수집합니다."}));return wrap}
-  var cat=NCATS.filter(function(c){return c.id===state.ntab})[0]||NCATS[0],read=newsRead();
-  var all=state.news.items.filter(function(a){return a.cat===cat.id&&a.region===state.nregion}),items=all.filter(function(a){return !read[a.id]});
-  wrap.appendChild(el("p",{class:"note",text:cat.name+" · 안 읽은 기사 "+items.length+"건"}));
-  if(!items.length)wrap.appendChild(el("div",{class:"msg",text:"안 읽은 새 기사가 없습니다."}));
-  items.forEach(function(a){var isNew=a.first===state.news.updated;
-    wrap.appendChild(el("div",{class:"item",style:"grid-template-columns:1fr auto"},
-      el("a",{href:a.link,target:"_blank",rel:"noopener noreferrer",style:"text-decoration:none;color:inherit;min-width:0",onclick:function(){setTimeout(function(){newsMark([a.id],true)},300)}},
-        el("div",{class:"t"},el("span",{class:"nb "+(isNew?"new":"un"),text:isNew?"NEW":"안읽음"}),a.title),
-        el("div",{class:"d",text:[a.source,ago(a.date)].filter(Boolean).join(" · ")})),
-      el("button",{type:"button",class:"btn ghost",style:"padding:8px 10px;font-size:12px","aria-label":"읽음 처리: "+a.title,text:"읽음",onclick:function(){newsMark([a.id],true)}})))});
-  var hidden=all.length-items.length;
-  wrap.appendChild(el("div",{class:"row"},
-    items.length?el("button",{type:"button",class:"btn ghost",style:"font-size:12px",text:"이 분류 모두 읽음",onclick:function(){newsMark(items.map(function(a){return a.id}),true)}}):null,
-    hidden?el("button",{type:"button",class:"btn ghost",style:"font-size:12px",text:"읽은 기사 "+hidden+"건 다시 보기",onclick:function(){newsMark(all.map(function(a){return a.id}),false)}}):null));
-  wrap.appendChild(el("p",{class:"note",text:"제목을 누르면 원문이 열리고 목록에서 사라집니다. 아래 탭에서 분류를 바꿉니다."}));
-  return wrap}
-function renderNewsTabs(){
-  var nav=$("ntabs");nav.textContent="";
-  NCATS.forEach(function(c){var n=newsUnread(c.id);
-    var b=el("button",{type:"button",text:c.name+(n?" "+n:""),onclick:function(){state.ntab=c.id;render();$("view").scrollTop=0}});
-    if(state.ntab===c.id)b.setAttribute("aria-current","page");nav.appendChild(b)})}
 function renderReports(v){
   var rs=sorted();
   var latest=rs[0];
-  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;if(state.open){state.newsOpen=false;state.divOpen=false}render()}},
+  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.open?"true":"false","aria-controls":"rlist",onclick:function(){state.open=!state.open;if(state.open){state.divOpen=false;state.planOpen=false}render()}},
     ico("chart"),el("div",null,el("h1",{text:"경영실적보고서"})),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
   if(state.open){
@@ -555,14 +539,11 @@ function renderReports(v){
           el("div",null,el("div",{class:"t",text:label(r)+" 손익보고"}),el("div",{class:"d",text:(r.date?"보고일 "+r.date:"")+((r.pdf||r.file)?"":" · PDF 미등록")})),
           u?el("div",{class:"n"},el("div",{text:"매출 "+num(u.rev)}),el("div",{class:sign(u.op),text:"영업이익 "+num(u.op)})):null)})));
       v.appendChild(el("p",{class:"note",text:"금액 단위 백만원. 월을 누르면 보고서 원문을 보고 저장하거나 공유할 수 있습니다."}))}}
-  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.divOpen?"true":"false","aria-controls":"dlist",onclick:function(){state.divOpen=!state.divOpen;if(state.divOpen){state.open=false;state.newsOpen=false;loadKr2()}render()}},
+  if(pShow()){v.appendChild(pCard());if(state.planOpen)pHome(v)}
+  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.divOpen?"true":"false","aria-controls":"dlist",onclick:function(){state.divOpen=!state.divOpen;if(state.divOpen){state.open=false;state.planOpen=false;loadKr2()}render()}},
     ico("org"),el("div",{class:"tt"},el("h1",{text:"사업부별 보고"}),el("span",{class:"pill",text:"TEST"})),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
   if(state.divOpen)v.appendChild(divBlock());
-  v.appendChild(el("button",{type:"button",class:"titlecard","aria-expanded":state.newsOpen?"true":"false","aria-controls":"nlist",onclick:function(){state.newsOpen=!state.newsOpen;if(state.newsOpen){state.open=false;state.divOpen=false;loadNews()}render()}},
-    ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템"})),
-    el("span",{class:"chev","aria-hidden":"true",text:"▾"})));
-  if(state.newsOpen)v.appendChild(newsBlock());
 }
 
 /* 연도 선택 · 전년 대비 */
@@ -825,7 +806,7 @@ function kMil1(v){if(!v)return "-";return (Math.round(v/1e5)/10).toLocaleString(
 function kQty(q){return Math.round(q).toLocaleString("ko-KR")+"개"}
 function kName(t,i){var a=K.d.names[t];return (typeof i==="number"&&i>=0&&a&&typeof a[i]==="string"&&a[i])?a[i]:"-"}
 function kValid(j){return !!(j&&typeof j.base==="number"&&typeof j.first==="number"&&Array.isArray(j.dates)&&j.dates.length&&j.dates.every(function(x){return typeof x==="number"})&&j.names&&typeof j.names==="object"&&Array.isArray(j.rows)&&j.rows.every(function(r){return Array.isArray(r)&&r.length>=7}))}
-function kReset(){iReset();K.tk++;K.d=null;K.busy=false;K.none=false;K.err=false;K.memo={};ksReset();state.divOpen=false;state.k={sec:"stock",sv:"sum",view:"month",date:null,rep:null,det:null,dk:0}}
+function kReset(){iReset();pReset();K.tk++;K.d=null;K.busy=false;K.none=false;K.err=false;K.memo={};ksReset();state.divOpen=false;state.k={sec:"stock",sv:"sum",view:"month",date:null,rep:null,det:null,dk:0}}
 function loadKr2(){
   loadKr2s();loadIws();
   if(locked||K.d||K.busy||K.none)return;K.busy=true;K.err=false;var tk=++K.tk;
@@ -886,7 +867,7 @@ function kGo(view){state.k.view=view;state.k.det=null;state.k.rep=null;render();
 function renderKHead(){
   var h=$("khead");h.textContent="";var stock=state.k.sec==="stock",S=stock?null:KS.d;
   h.appendChild(el("div",{class:"kbar"},
-    el("button",{type:"button",class:"kback","aria-label":"사업부 목록으로",onclick:function(){state.tab="reports";state.open=false;state.newsOpen=false;state.divOpen=true;state.k.det=null;render();$("view").scrollTop=0}},svgNode(CHV.l)),
+    el("button",{type:"button",class:"kback","aria-label":"사업부 목록으로",onclick:function(){state.tab="reports";state.open=false;state.divOpen=true;state.k.det=null;render();$("view").scrollTop=0}},svgNode(CHV.l)),
     icoS("kr2","kico",28),
     el("div",{class:"kttl"},el("span",{class:"a"},el("b",{text:"KR2사업부"}),el("span",{class:"pill",text:"TEST"})),el("span",{class:"s",text:stock?"재고현황":"영업보고"})),
     (stock&&K.d)?el("button",{type:"button",class:"kdate","aria-label":"기준일 "+kFmt(state.k.date)+", 월말 조회 열기",onclick:function(){kGo("month")}},
@@ -1406,7 +1387,7 @@ function renderFHead(){
   var e=state.f.view==="list"?null:iCur();
   if(!e){state.f={view:"list",id:null};
     h.appendChild(el("div",{class:"kbar"},
-      el("button",{type:"button",class:"kback","aria-label":"사업부 목록으로",onclick:function(){state.tab="reports";state.open=false;state.newsOpen=false;state.divOpen=true;render();$("view").scrollTop=0}},svgNode(CHV.l)),
+      el("button",{type:"button",class:"kback","aria-label":"사업부 목록으로",onclick:function(){state.tab="reports";state.open=false;state.divOpen=true;render();$("view").scrollTop=0}},svgNode(CHV.l)),
       icoS("fi","kico",28),
       el("div",{class:"kttl"},el("span",{class:"a"},el("b",{text:"FI사업본부"}),el("span",{class:"pill",text:"TEST"})),el("span",{class:"s",text:"IWS"}))));
     return}
@@ -1541,10 +1522,162 @@ function iInfo(v,e){
   v.appendChild(el("section",{class:"kcard"},el("h3",{text:"프로젝트"}),el("table",{class:"ikv"},el("tbody",null,rows.map(function(r){
     return el("tr",null,el("th",{scope:"row",text:r[0]}),el("td",{class:r[1]?null:"na",text:r[1]||"미기재"}))})))));
   [iChk("서류 요청 사항",e.docs),iChk("물품의 종류",e.goods,true),iChk("구매사유",e.reason)].forEach(function(n){if(n)v.appendChild(n)})}
+
+/* 사업계획서. 자료는 권한별 enc/<폴더>/plan.txt, 원본 계획서는 enc/<폴더>/plan-*.txt (경영실적보고서와 같은 방식으로 암호화).
+   화면은 자료에 적힌 블록(제목, 타일, 표, 막대, 목록 등)을 순서대로 그린다. 계획서가 늘어도 index.html 은 바꾸지 않는다. */
+ICONS.plan='<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><circle cx="21" cy="27" r="17" fill="#ffffff"/><circle cx="21" cy="27" r="11.6" fill="#9cc0ff"/><circle cx="21" cy="27" r="6.4" fill="#ffffff"/><circle cx="21" cy="27" r="2.8" fill="#0b2a5b"/><path d="M22.5 25.5 39 9" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/><path d="M39 9h5.5M39 9V3.5" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/></svg>';
+var P={d:null,busy:false,none:false,err:false,tk:0};
+var P_TAG="집계중";   /* 타이틀 옆 표시(첫 화면과 상세 화면 머리). 계획서를 모으는 동안의 표시 */
+function pStr(x){return typeof x==="string"?x:(typeof x==="number"&&isFinite(x)?String(x):"")}
+function pArr(x){return Array.isArray(x)?x:[]}
+function pHas(){return !!(VAULT.plan&&VAULT.plan.indexOf(encDir)>=0)}
+function pShow(){return pHas()&&!P.none}
+function pValid(j){return !!(j&&j.v===1&&Array.isArray(j.years)&&j.years.length&&j.years.every(function(y){return !!y&&typeof y.y==="number"&&Array.isArray(y.blocks)})&&j.docs&&typeof j.docs==="object")}
+function pReset(){P.tk++;P.d=null;P.busy=false;P.none=false;P.err=false;state.planOpen=false;state.p={y:null,doc:null,view:null,sw:{}}}
+function loadPlan(){
+  if(locked||!pHas()||P.d||P.busy||P.none)return;P.busy=true;P.err=false;var tk=++P.tk;
+  fetch("enc/"+encDir+"/plan.txt",{cache:"no-store"}).then(function(r){
+    if(r.status===404)return null;if(!r.ok)throw new Error("http");return r.text()
+  }).then(function(t){
+    if(t==null)return null;return dec(b64(t.trim())).then(function(buf){return JSON.parse(new TextDecoder().decode(buf))})
+  }).then(function(j){
+    if(tk!==P.tk)return;P.busy=false;
+    if(j==null)P.none=true;else if(!pValid(j))P.err=true;else P.d=j;
+    render()
+  }).catch(function(){if(tk!==P.tk)return;P.busy=false;P.err=true;render()})}
+
+/* 첫 화면: 타이틀과 연도별 요약 */
+function pCard(){
+  return el("button",{type:"button",class:"titlecard","aria-expanded":state.planOpen?"true":"false","aria-controls":"pbox",onclick:function(){
+      state.planOpen=!state.planOpen;if(state.planOpen){state.open=false;state.divOpen=false;P.err=false;loadPlan()}render()}},
+    ico("plan"),el("div",{class:"tt"},el("h1",{text:"사업계획서"}),el("span",{class:"pill",text:P_TAG})),
+    el("span",{class:"chev","aria-hidden":"true",text:"▾"}))}
+function pYear(){var ys=P.d.years.map(function(y){return y.y});if(ys.indexOf(state.p.y)<0)state.p.y=ys[0];return P.d.years[ys.indexOf(state.p.y)]}
+function pHome(v){
+  var box=el("div",{class:"pbox",id:"pbox"});v.appendChild(box);
+  if(!P.d){box.appendChild(kMissing(P,"사업계획서",function(){P.err=false;loadPlan();render()}));return}
+  var Y=pYear(),ys=P.d.years.map(function(y){return y.y});
+  box.appendChild(el("div",{class:"ybar"},yearChips(ys,Y.y,function(y){state.p.y=y;render()}),el("span",{class:"ycnt",text:pStr(Y.cnt)})));
+  pBlocks(box,Y.blocks,null)}
+
+/* 사업부 계획서 상세 */
+function pDoc(){var d=P.d&&P.d.docs[state.p.doc];return (d&&typeof d==="object"&&Array.isArray(d.views)&&d.views.length)?d:null}
+function pOpen(id){if(!P.d||!P.d.docs[id])return;state.p.doc=id;state.p.view=null;state.tab="plan";render();$("view").scrollTop=0}
+function pBack(){state.tab="reports";state.open=false;state.divOpen=false;state.planOpen=true;render();$("view").scrollTop=0}
+function pGo(view){state.p.view=view;render();$("view").scrollTop=0}
+function pView(d){var c=d.views.filter(function(x){return x&&x.id===state.p.view})[0]||d.views[0];state.p.view=c.id;return c}
+function renderPHead(){
+  var h=$("khead");h.textContent="";var d=pDoc();if(!d)return;var cv=pView(d);
+  h.appendChild(el("div",{class:"kbar"},
+    el("button",{type:"button",class:"kback","aria-label":"사업계획서 목록으로",onclick:pBack},svgNode(CHV.l)),
+    icoS("plan","kico",28),
+    el("div",{class:"kttl"},el("span",{class:"a"},el("b",{text:pStr(d.n)}),el("span",{class:"pill",text:P_TAG})),el("span",{class:"s",text:pStr(d.s)})),
+    (d.rev||d.date)?el("div",{class:"kdate ksb"},el("span",null,el("small",{text:pStr(d.rev)}),el("b",{text:pStr(d.date)}))):null));
+  var chips=d.views.map(function(x){
+    var b=el("button",{type:"button",text:pStr(x.n),onclick:function(){pGo(x.id)}});if(x.id===cv.id)b.setAttribute("aria-current","page");return b});
+  if(pFileOk(d.file))chips.push(el("button",{type:"button",text:"원본",onclick:function(){pFile(d.file,d)}}));
+  var nav=el("nav",{class:"kchips","aria-label":"계획서 보기"},chips);nav.style.gridTemplateColumns="repeat("+chips.length+",minmax(0,1fr))";h.appendChild(nav)}
+function renderPlan(v){var d=pDoc();if(!d){v.appendChild(kMissing(P,"사업계획서",function(){P.err=false;loadPlan();render()}));return}pBlocks(v,pView(d).blocks,d)}
+
+/* 블록 그리기 */
+function pBlocks(parent,blocks,doc){pArr(blocks).forEach(function(b){var n=pBlock(b,doc);if(n)parent.appendChild(n)})}
+function pBlock(b,doc){
+  if(!b||typeof b!=="object")return null;
+  if(b.t==="hd")return kHd(pStr(b.h),pStr(b.s));
+  if(b.t==="tiles")return pTiles(b);
+  if(b.t==="card"){var c=el("section",{class:"kcard pk"},b.h?el("h3",{text:pStr(b.h)}):null);pBlocks(c,b.blocks,doc);return c}
+  if(b.t==="sw")return pSwitch(b,doc);
+  if(b.t==="table")return pTable(b);
+  if(b.t==="bars")return pBars(b);
+  if(b.t==="plist")return pList(b);
+  if(b.t==="ul")return el("ul",{class:"pul"},pArr(b.items).map(function(x){return el("li",{text:pStr(x)})}));
+  if(b.t==="key")return el("div",{class:"pkey",text:pStr(b.x)});
+  if(b.t==="note")return el("p",{class:"note pk",text:pStr(b.x)});
+  if(b.t==="doc")return pDocCard(b);
+  if(b.t==="wait")return el("div",{class:"icard pwait"},el("span",{class:"r1"},el("b",{class:"code",text:pStr(b.n)}),el("small",{text:pStr(b.s)})),b.d?el("small",{class:"r4",text:pStr(b.d)}):null);
+  if(b.t==="dash")return el("div",{class:"sdash inote"},el("span",{text:pStr(b.x)}));
+  if(b.t==="link")return pLink(b,doc);
+  return null}
+function pTiles(b){
+  var two=b.c===2;
+  return el("div",{class:two?"itiles":"tiles ktiles stl"},pArr(b.items).map(function(x){
+    var val=pStr(x.v);
+    return el("div",{class:"tile"+(x.nv?" nv":"")+((!two&&(val+pStr(x.vs)).length>=7)?" sm":"")},
+      el("div",{class:"k",text:pStr(x.k)}),el("div",{class:"v"},val,x.vs?el("small",{class:"pvs",text:pStr(x.vs)}):null),el("div",{class:"u",text:pStr(x.u)}))}))}
+function pSwitch(b,doc){
+  var opts=pArr(b.opts);if(!opts.length)return null;
+  var id=pStr(b.id),sel=state.p.sw[id]||0;if(sel>=opts.length)sel=0;var o=opts[sel];
+  var c=el("section",{class:"kcard pk"},el("div",{class:"kcap"},el("h3",{text:pStr(o.h)}),
+    el("div",{class:"chips pseg",role:"group","aria-label":"보기 선택"},opts.map(function(x,i){
+      return el("button",{type:"button",class:"chip","aria-pressed":i===sel?"true":"false",text:pStr(x.l),onclick:function(){
+        var st=$("view").scrollTop;state.p.sw[id]=i;render();$("view").scrollTop=st}})}))));
+  pBlocks(c,o.blocks,doc);return c}
+function pCell(c){return (c&&typeof c==="object")?{t:pStr(c.t),cls:/^[a-z]+$/.test(pStr(c.c))?c.c:""}:{t:pStr(c),cls:""}}
+function pTable(b){
+  var t=el("table",{class:"stab pk"});if(b.cap)t.appendChild(el("caption",{class:"sr",text:pStr(b.cap)}));
+  t.appendChild(el("thead",null,el("tr",null,pArr(b.head).map(function(h){return el("th",{scope:"col",text:pStr(h)})}))));
+  t.appendChild(el("tbody",null,pArr(b.rows).map(function(r){
+    return el("tr",{class:/^[a-z]*$/.test(pStr(r.c))?pStr(r.c):""},pArr(r.v).map(pCell).map(function(c,i){
+      if(i===0)return el("th",{scope:"row"},el("span",null,c.t,r.sub?" ":null,r.sub?el("small",{text:pStr(r.sub)}):null));
+      return el("td",{class:c.cls,text:c.t})}))})));
+  return t}
+function pBars(b){
+  var hs=pArr(b.heads),g=el("div",{class:"sgrid",style:"grid-template-columns:auto minmax(0,1fr) auto auto"},
+    el("h3",{style:"grid-column:1/3",text:pStr(b.h)}),el("span",{class:"h",text:pStr(hs[0])}),el("span",{class:"h",text:pStr(hs[1])}));
+  pArr(b.rows).forEach(function(r){
+    g.appendChild(el("span",{class:"wl",text:pStr(r.l)}));g.appendChild(sTrack(sN(r.r)));
+    g.appendChild(el("span",{class:"r b n1",text:pStr(r.a)}));g.appendChild(el("span",{class:"r m n1",text:pStr(r.b)}))});
+  return g}
+function pList(b){
+  var f=document.createDocumentFragment(),hs=pArr(b.heads),cols="minmax(0,1fr) 44px 44px 48px";
+  f.appendChild(el("div",{class:"shead",style:"grid-template-columns:"+cols},el("h3",{text:pStr(b.h)}),
+    el("span",{class:"h v",text:pStr(hs[0])}),el("span",{class:"h v",text:pStr(hs[1])}),el("span",{class:"h p",text:pStr(hs[2])})));
+  f.appendChild(el("ol",{class:"slist pk"},pArr(b.rows).map(function(r,i){
+    return el("li",{style:"grid-template-columns:16px "+cols},el("span",{class:"rk",text:String(i+1)}),sNameCell(pStr(r.n),pStr(r.s)),
+      el("span",{class:"v",text:pStr(r.a)}),el("span",{class:"v pv2",text:pStr(r.b)}),
+      el("span",{class:"p"},el("span",{class:"pbd "+(/^[abc]$/.test(pStr(r.pc))?r.pc:"c"),text:pStr(r.p)})))})));
+  return f}
+function pDocCard(b){
+  var d=P.d.docs[b.id];if(!d||typeof d!=="object")return null;
+  return el("button",{type:"button",class:"icard",onclick:function(){pOpen(b.id)}},
+    el("span",{class:"r1"},el("b",{class:"code",text:pStr(d.n)}),el("small",{text:[pStr(d.rev),pStr(d.date)].filter(function(x){return x}).join(" · ")})),
+    el("span",{class:"r2"},el("b",{text:pStr(d.title)}),svgNode(CHV.r)),
+    pArr(d.kv).length?el("span",{class:"r3"},d.kv.map(function(x){x=pArr(x);return el("span",{class:"kv"},el("small",{text:pStr(x[0])}),el("b",{text:pStr(x[1])}))})):null,
+    d.desc?el("small",{class:"r4",text:pStr(d.desc)}):null)}
+function pLink(b,doc){
+  var fn=null,fs=P.d.files||{};
+  if(b.to&&doc)fn=function(){pGo(b.to)};
+  else if(b.src&&doc&&pFileOk(doc.file))fn=function(){pFile(doc.file,doc)};
+  else if(pFileOk(b.file)&&fs[b.file])fn=function(){pFile(b.file,fs[b.file])};
+  if(!fn)return null;
+  return el("button",{type:"button",class:"slink",onclick:fn},sNameCell(pStr(b.h),pStr(b.s)),el("span",{class:"go"},pStr(b.go),svgNode(CHV.r)))}
+
+/* 원본 계획서 보기: 경영실적보고서 원문 보기와 같은 창을 쓴다 */
+function pFileOk(id){return typeof id==="string"&&/^plan-[a-z0-9-]{1,40}$/.test(id)}
+function pFile(id,meta){
+  if(!pFileOk(id))return;meta=meta||{};
+  var tk=++cur.token;cur.bytes=null;cur.name=(pStr(meta.fname).replace(/[\\\/:*?"<>|]/g,"_"))||"HISCO_사업계획서.pdf";
+  $("sheet-title").textContent=pStr(meta.ftitle)||"사업계획서";$("sheet-save").disabled=true;$("sheet-share").disabled=true;$("sheet-hint").textContent="";
+  var body=$("sheet-body");body.textContent="";$("sheet").hidden=false;$("sheet-close").focus();
+  body.appendChild(el("div",{class:"msg",text:"계획서를 여는 중입니다."}));
+  getEnc("enc/"+encDir+"/"+id+".txt").then(function(buf){
+    if(tk!==cur.token)return;cur.bytes=buf.slice(0);$("sheet-save").disabled=false;$("sheet-share").disabled=false;$("sheet-share").hidden=!canShare();
+    return window.pdfjsLib.getDocument({data:new Uint8Array(buf),disableFontFace:true,isEvalSupported:false}).promise.then(function(doc){
+      if(tk!==cur.token)return;body.textContent="";
+      var w=Math.min(body.clientWidth-20,900),dpr=Math.min(window.devicePixelRatio||1,2.5);
+      var chain=Promise.resolve();
+      for(var p=1;p<=doc.numPages;p++)(function(p){chain=chain.then(function(){return doc.getPage(p)}).then(function(page){
+        if(tk!==cur.token)return;var vp0=page.getViewport({scale:1});var vp=page.getViewport({scale:w/vp0.width*dpr});
+        var c=el("canvas",{"aria-label":p+"쪽"});c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=w+"px";body.appendChild(c);
+        return page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise})})(p);
+      return chain})
+  }).catch(function(){if(tk!==cur.token)return;if(!cur.bytes){body.textContent="";body.appendChild(el("div",{class:"msg",text:"계획서를 불러오지 못했습니다. 잠시 후 다시 열어 주세요."}))}
+    else if(!body.querySelector("canvas")){body.textContent="";body.appendChild(el("div",{class:"msg",text:"미리보기를 표시하지 못했습니다. 저장·공유 버튼으로 파일을 받아 열어 주세요."}))}});
+}
 /* 시작 */
 document.querySelectorAll("#btabs button").forEach(function(b){b.addEventListener("click",function(){state.tab=b.getAttribute("data-tab");try{history.replaceState(null,"","#"+state.tab)}catch(e){}render()})});
 $("sheet-close").addEventListener("click",closeSheet);
-$("home").addEventListener("click",function(){if(locked)return;if(!$("sheet").hidden)closeSheet();state.tab="reports";state.open=false;state.newsOpen=false;state.divOpen=false;state.k.det=null;render();$("view").scrollTop=0});
+$("home").addEventListener("click",function(){if(locked)return;if(!$("sheet").hidden)closeSheet();state.tab="reports";state.open=false;state.divOpen=false;state.planOpen=false;state.k.det=null;render();$("view").scrollTop=0});
 $("sheet-save").addEventListener("click",saveCurrent);
 $("sheet-share").addEventListener("click",shareCurrent);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("sheet").hidden)closeSheet()});
@@ -1572,7 +1705,7 @@ function unlock(pw,silent){
     if(!found||!SCOPES[found.json.scope]){aesKey=null;lockMsg=silent?"":"비밀번호가 맞지 않습니다.";try{localStorage.removeItem("hisco-pw")}catch(e){}render();return}
     SCOPE=found.json.scope;SC=SCOPES[SCOPE];encDir=found.dir;state.div=SC.divs[0];state.unit=SC.divs[0];state.from=null;state.to=null;state.ry=null;state.py=null;state.pv="range";state.ym="rev";
     var l=[];Object.keys(found.json.reports||{}).forEach(function(k){var c=clean(k,found.json.reports[k]);if(c)l.push(c)});
-    kReset();state.open=false;state.newsOpen=false;state.reports=l;state.fin=(found.json.fin&&typeof found.json.fin==="object")?found.json.fin:null;state.loaded=true;locked=false;lockMsg="";state.tab="reports";render();loadKr2();
+    kReset();state.open=false;state.reports=l;state.fin=(found.json.fin&&typeof found.json.fin==="object")?found.json.fin:null;state.loaded=true;locked=false;lockMsg="";state.tab="reports";render();loadKr2();loadPlan();
   }).catch(function(e){lockBusy=false;aesKey=null;lockMsg=(e&&e.message==="net")?"데이터를 불러오지 못했습니다. 네트워크를 확인하고 다시 시도해 주세요.":"열지 못했습니다. 다시 시도해 주세요.";render()});
 }
 function relock(){locked=true;aesKey=null;kReset();state.tab="reports";state.reports=[];state.fin=null;cur.bytes=null;try{localStorage.removeItem("hisco-pw")}catch(e){}lockMsg="";render()}
@@ -1588,11 +1721,11 @@ function renderLock(v){
     lockMsg?el("p",{class:"note "+(lockBusy?"":"warn"),role:"status",text:lockMsg}):null);
   v.appendChild(form);
   v.appendChild(el("p",{class:"note",text:"CONFIDENTIAL. 비밀번호와 자료를 외부에 전달하지 마십시오."}));
-  v.appendChild(el("a",{class:"titlecard",href:"news/",style:"text-decoration:none"},ico("news"),el("div",null,el("h1",{text:"최신뉴스"}),el("p",{text:"계측기기 · RIE·엔지니어링 · 자동화시스템"})),el("span",{class:"chev","aria-hidden":"true",style:"transform:rotate(-90deg)",text:"▾"})));
 }
 var encDir="";
 function boot(){
   $("badge").addEventListener("click",function(){if(!locked)relock()});
+  try{localStorage.removeItem("hisco-news-read")}catch(e){}
   var saved=null;try{saved=localStorage.getItem("hisco-pw")}catch(e){}
   if(saved)unlock(saved,true);
 }
