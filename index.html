@@ -416,6 +416,11 @@ table.stab.pk tr.mem th:first-child{padding-left:18px}
 .pul li{margin:2px 0}
 .pkey{background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;font-weight:700;line-height:1.5;word-break:keep-all}
 .icard.pwait{opacity:.62}
+.icard.pdoc{border:2px solid var(--accent);padding:11px}
+.pcta{display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;margin-top:2px;border-radius:10px;background:var(--accent);color:#fff;font-size:15px;font-weight:800}
+.pcta svg{flex:none}
+:root[data-theme="dark"] .pcta{color:#06122a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pcta{color:#06122a}}
 </style>
 </head>
 <body>
@@ -1528,6 +1533,7 @@ function iInfo(v,e){
 ICONS.plan='<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><circle cx="21" cy="27" r="17" fill="#ffffff"/><circle cx="21" cy="27" r="11.6" fill="#9cc0ff"/><circle cx="21" cy="27" r="6.4" fill="#ffffff"/><circle cx="21" cy="27" r="2.8" fill="#0b2a5b"/><path d="M22.5 25.5 39 9" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/><path d="M39 9h5.5M39 9V3.5" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/></svg>';
 var P={d:null,busy:false,none:false,err:false,tk:0};
 var P_TAG="집계중";   /* 타이틀 옆 표시(첫 화면과 상세 화면 머리). 계획서를 모으는 동안의 표시 */
+var P_GO="상세 보기";  /* 사업부별 계획서 카드 아래쪽 띠에 쓰는 글자 */
 function pStr(x){return typeof x==="string"?x:(typeof x==="number"&&isFinite(x)?String(x):"")}
 function pArr(x){return Array.isArray(x)?x:[]}
 function pHas(){return !!(VAULT.plan&&VAULT.plan.indexOf(encDir)>=0)}
@@ -1639,11 +1645,13 @@ function pList(b){
   return f}
 function pDocCard(b){
   var d=P.d.docs[b.id];if(!d||typeof d!=="object")return null;
-  return el("button",{type:"button",class:"icard",onclick:function(){pOpen(b.id)}},
+  /* 카드 전체가 버튼이다. 누를 수 있다는 것이 한눈에 보이도록 파란 테두리와 아래쪽 '상세 보기' 띠를 둔다 */
+  return el("button",{type:"button",class:"icard pdoc",onclick:function(){pOpen(b.id)}},
     el("span",{class:"r1"},el("b",{class:"code",text:pStr(d.n)}),el("small",{text:[pStr(d.rev),pStr(d.date)].filter(function(x){return x}).join(" · ")})),
-    el("span",{class:"r2"},el("b",{text:pStr(d.title)}),svgNode(CHV.r)),
+    el("span",{class:"r2"},el("b",{text:pStr(d.title)})),
     pArr(d.kv).length?el("span",{class:"r3"},d.kv.map(function(x){x=pArr(x);return el("span",{class:"kv"},el("small",{text:pStr(x[0])}),el("b",{text:pStr(x[1])}))})):null,
-    d.desc?el("small",{class:"r4",text:pStr(d.desc)}):null)}
+    d.desc?el("small",{class:"r4",text:pStr(d.desc)}):null,
+    el("span",{class:"pcta"},P_GO,svgNode(CHV.r)))}
 function pLink(b,doc){
   var fn=null,fs=P.d.files||{};
   if(b.to&&doc)fn=function(){pGo(b.to)};
