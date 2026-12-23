@@ -402,8 +402,8 @@ table.stab.pk th,table.stab.pk td{padding-left:6px}
 table.stab.pk th:first-child{padding-left:0}
 table.stab.pk tr.grp th:first-child{padding-left:8px}
 table.stab.pk tr.mem th:first-child{padding-left:18px}
-@media (min-width:390px){table.stab.pk tr.mem th{white-space:nowrap}}
-@media (max-width:339px){table.stab.pk th,table.stab.pk td{font-size:12.5px;padding-left:4px}table.stab.pk tr.mem th:first-child{padding-left:10px}table.stab.pk thead th{font-size:11px}}
+@media (min-width:400px){table.stab.pk tr.mem th{white-space:nowrap}}
+@media (max-width:359px){table.stab.pk th,table.stab.pk td{font-size:12.5px;padding-left:4px}table.stab.pk tr.mem th:first-child{padding-left:10px}table.stab.pk thead th{font-size:11px}}
 .pseg{gap:6px;flex-wrap:nowrap;flex:none}
 .pseg .chip{position:relative;padding:4px 12px;font-size:12.5px}
 .pseg .chip::before{content:"";position:absolute;left:-2px;right:-2px;top:-9px;bottom:-9px}
@@ -1532,7 +1532,7 @@ function iInfo(v,e){
    화면은 자료에 적힌 블록(제목, 타일, 표, 막대, 목록 등)을 순서대로 그린다. 계획서가 늘어도 index.html 은 바꾸지 않는다. */
 ICONS.plan='<svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><circle cx="21" cy="27" r="17" fill="#ffffff"/><circle cx="21" cy="27" r="11.6" fill="#9cc0ff"/><circle cx="21" cy="27" r="6.4" fill="#ffffff"/><circle cx="21" cy="27" r="2.8" fill="#0b2a5b"/><path d="M22.5 25.5 39 9" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/><path d="M39 9h5.5M39 9V3.5" fill="none" stroke="#ef2b2d" stroke-width="3" stroke-linecap="round"/></svg>';
 var P={d:null,busy:false,none:false,err:false,tk:0};
-var P_TAG="집계중";   /* 타이틀 옆 표시(첫 화면과 상세 화면 머리). 계획서를 모으는 동안의 표시 */
+var P_TAG="";   /* 타이틀 옆 표시(첫 화면과 상세 화면 머리). 비워 두면 표시하지 않는다 */
 var P_GO="상세 보기";  /* 사업부별 계획서 카드 아래쪽 띠에 쓰는 글자 */
 function pStr(x){return typeof x==="string"?x:(typeof x==="number"&&isFinite(x)?String(x):"")}
 function pArr(x){return Array.isArray(x)?x:[]}
@@ -1556,7 +1556,7 @@ function loadPlan(){
 function pCard(){
   return el("button",{type:"button",class:"titlecard","aria-expanded":state.planOpen?"true":"false","aria-controls":"pbox",onclick:function(){
       state.planOpen=!state.planOpen;if(state.planOpen){state.open=false;state.divOpen=false;P.err=false;loadPlan()}render()}},
-    ico("plan"),el("div",{class:"tt"},el("h1",{text:"사업계획서"}),el("span",{class:"pill",text:P_TAG})),
+    ico("plan"),el("div",{class:"tt"},el("h1",{text:"사업계획서"}),P_TAG?el("span",{class:"pill",text:P_TAG}):null),
     el("span",{class:"chev","aria-hidden":"true",text:"▾"}))}
 function pYear(){var ys=P.d.years.map(function(y){return y.y});if(ys.indexOf(state.p.y)<0)state.p.y=ys[0];return P.d.years[ys.indexOf(state.p.y)]}
 function pHome(v){
@@ -1577,7 +1577,7 @@ function renderPHead(){
   h.appendChild(el("div",{class:"kbar"},
     el("button",{type:"button",class:"kback","aria-label":"사업계획서 목록으로",onclick:pBack},svgNode(CHV.l)),
     icoS("plan","kico",28),
-    el("div",{class:"kttl"},el("span",{class:"a"},el("b",{text:pStr(d.n)}),el("span",{class:"pill",text:P_TAG})),el("span",{class:"s",text:pStr(d.s)})),
+    el("div",{class:"kttl"},el("span",{class:"a"},el("b",{text:pStr(d.n)}),P_TAG?el("span",{class:"pill",text:P_TAG}):null),el("span",{class:"s",text:pStr(d.s)})),
     (d.rev||d.date)?el("div",{class:"kdate ksb"},el("span",null,el("small",{text:pStr(d.rev)}),el("b",{text:pStr(d.date)}))):null));
   var chips=d.views.map(function(x){
     var b=el("button",{type:"button",text:pStr(x.n),onclick:function(){pGo(x.id)}});if(x.id===cv.id)b.setAttribute("aria-current","page");return b});
